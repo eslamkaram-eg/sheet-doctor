@@ -1,0 +1,2001 @@
+name,phone,email,company,city,service,weight_kg,requested_on
+Rana Mostafa,+201228033995,rana.mostafa@gmail.com,Tanta Traders,Aswan,Sea,1599.9,2026-11-06
+Mohamed Abdelaziz,+201566404566,mohamed.abdelaziz@yahoo.com,Tanta Traders,Suez,Air,178.96,2026-11-13
+Dina El-Sayed,+201513201049,dina.elsayed@yahoo.com,Mansoura Express,Alexandria,Sea,268.37,2026-11-08
+Youssef Kamel,+201088907806,youssef.kamel@yahoo.com,Cairo Cargo,Suez,Road,1903.69,2026-12-05
+Youssef Abdelaziz,+201147484738,youssef.abdelaziz@company.com.eg,Red Sea Shipping,Suez,Customs,2077.99,2026-11-15
+Mohamed El-Sayed,+201593008896,mohamed.elsayed@company.com.eg,Mansoura Express,Alexandria,Sea,672.54,2026-11-29
+Ahmed Sami,+201116319794,ahmed.sami@yahoo.com,Red Sea Shipping,Tanta,Sea,758.6,2026-11-23
+Hoda Fouad,+201242418762,hoda.fouad@yahoo.com,Delta Logistics,Giza,Sea,2311.26,2026-11-26
+Dina Kamel,+201023752564,dina.kamel@yahoo.com,Suez Lines,Aswan,Sea,,2026-11-06
+Rana El-Sayed,+201536756257,rana.elsayed@company.com.eg,Delta Logistics,Tanta,Road,837.01,2026-11-01
+Khaled El-Sayed,+201556094436,khaled.elsayed@yahoo.com,Alex Trans,Aswan,Customs,904.42,2026-11-10
+Nour Kamel,+201501058497,nour.kamel@company.com.eg,Aswan Air Cargo,Suez,Sea,966.75,2026-11-03
+Mahmoud Kamel,+201215305628,mahmoud.kamel@yahoo.com,Delta Logistics,Port Said,Air,956.51,2026-11-05
+Mahmoud Mostafa,+201541480295,mahmoud.mostafa@company.com.eg,Nile Freight,Alexandria,Sea,,2026-12-11
+Dina Fouad,+201003434004,dina.fouad@gmail.com,Aswan Air Cargo,Suez,Customs,829.68,2026-11-15
+Nour Kamel,+201082912645,nour.kamel@yahoo.com,Giza Movers,Giza,Road,1803.73,2026-11-12
+Ali Abdelaziz,+201109565495,ali.abdelaziz@company.com.eg,Giza Movers,Giza,Sea,1466.5,2026-12-01
+Khaled Abdelaziz,+201562580131,khaled.abdelaziz@yahoo.com,Delta Logistics,Suez,Customs,1414.44,2026-12-08
+Nour Sami,+201236107941,nour.sami@company.com.eg,Giza Movers,Port Said,Road,207.34,2026-11-13
+Ahmed Fathy,+201163310697,ahmed.fathy@gmail.com,Cairo Cargo,Tanta,Sea,2311.48,2026-12-10
+Sara Kamel,+201096476251,sara.kamel@gmail.com,Mansoura Express,Aswan,Sea,447.87,2026-11-27
+Rana Rashad,+201007814030,rana.rashad@company.com.eg,Red Sea Shipping,Cairo,Sea,1093.45,2026-11-17
+Sara Hassan,+201531202492,sara.hassan@gmail.com,Red Sea Shipping,Damietta,Road,2088.85,2026-11-29
+Mahmoud Hassan,+201072731244,mahmoud.hassan@gmail.com,Suez Lines,Alexandria,Sea,1921.13,2026-11-30
+Nour Sami,+201118764924,nour.sami@yahoo.com,Aswan Air Cargo,Giza,Air,1381.87,2026-11-01
+Rana Abdelaziz,+201252514416,rana.abdelaziz@company.com.eg,Alex Trans,Cairo,Customs,1168.63,2026-11-13
+Nour El-Sayed,+201187093445,nour.elsayed@gmail.com,Giza Movers,Suez,Sea,1795.52,2026-11-07
+Mohamed Kamel,+201089625891,mohamed.kamel@company.com.eg,Tanta Traders,Giza,Sea,619.46,2026-11-20
+Khaled Fouad,+201015323043,khaled.fouad@yahoo.com,Tanta Traders,Alexandria,Road,2125.63,2026-11-25
+Ahmed Abdelaziz,+201524092072,ahmed.abdelaziz@company.com.eg,Alex Trans,Aswan,Road,1641.06,2026-11-28
+Mona El-Sayed,+201065081784,mona.elsayed@gmail.com,Red Sea Shipping,Damietta,Sea,1768.02,2026-11-02
+Nour Ibrahim,+201110662410,nour.ibrahim@company.com.eg,Nile Freight,Giza,Sea,844.46,2026-11-08
+Khaled El-Sayed,+201126613853,khaled.elsayed@yahoo.com,Nile Freight,Aswan,Road,1414.32,2026-11-28
+Hoda Fouad,+201238668104,hoda.fouad@gmail.com,Mansoura Express,Damietta,Customs,370.52,2026-11-08
+Mahmoud Hassan,+201214164203,mahmoud.hassan@gmail.com,Aswan Air Cargo,Cairo,Air,421.52,2026-11-02
+Khaled El-Sayed,+201229928649,khaled.elsayed@company.com.eg,Red Sea Shipping,Alexandria,Sea,2234.88,2026-11-11
+Mohamed Sami,+201196953104,mohamed.sami@gmail.com,Cairo Cargo,Port Said,Air,177.38,2026-11-02
+Mahmoud Rashad,+201547320387,mahmoud.rashad@gmail.com,Cairo Cargo,Giza,Sea,1104.6,2026-12-05
+Ali Rashad,+201144938990,ali.rashad@yahoo.com,Red Sea Shipping,Aswan,Road,942.77,2026-12-05
+Mohamed Ibrahim,+201162431858,mohamed.ibrahim@yahoo.com,Giza Movers,Giza,Customs,2263.23,2026-11-26
+Khaled Ibrahim,+201099622272,khaled.ibrahim@yahoo.com,Tanta Traders,Port Said,Road,1758.91,2026-11-11
+Hoda Fathy,+201557207844,hoda.fathy@gmail.com,Aswan Air Cargo,Tanta,Sea,1155.89,2026-11-27
+Mona Ibrahim,+201024239035,mona.ibrahim@company.com.eg,Red Sea Shipping,Suez,Customs,312.05,2026-12-09
+Ali Sami,+201064637343,ali.sami@yahoo.com,Suez Lines,Tanta,Air,1953.17,2026-11-19
+Ali Fathy,+201148107521,ali.fathy@company.com.eg,Red Sea Shipping,Suez,Air,1175.86,2026-11-30
+Mona Fathy,+201561173916,mona.fathy@gmail.com,Cairo Cargo,Damietta,Sea,778.45,2026-12-10
+Mona Hassan,+201165049288,mona.hassan@yahoo.com,Delta Logistics,Port Said,Sea,1160.07,2026-11-23
+Mona Mostafa,+201215269462,mona.mostafa@gmail.com,Giza Movers,Aswan,Air,151.54,2026-11-30
+Ali Mostafa,+201501456352,ali.mostafa@yahoo.com,Giza Movers,Tanta,Sea,1298.74,2026-11-28
+Nour Abdelaziz,+201206695171,nour.abdelaziz@gmail.com,Alex Trans,Aswan,Air,1104.32,2026-12-11
+Rana Rashad,+201224886858,rana.rashad@gmail.com,Giza Movers,Damietta,Customs,927.18,2026-12-02
+Hoda Abdelaziz,+201574485324,hoda.abdelaziz@company.com.eg,Tanta Traders,Tanta,Customs,325.6,2026-12-04
+Rana Rashad,+201001526175,rana.rashad@yahoo.com,Giza Movers,Giza,Customs,838.54,2026-11-03
+Nour Abdelaziz,+201078850912,nour.abdelaziz@company.com.eg,Suez Lines,Cairo,Sea,1227.3,2026-11-10
+Mona Mostafa,+201007538777,mona.mostafa@yahoo.com,Giza Movers,Alexandria,Air,2006.56,2026-11-22
+Mohamed Rashad,+201574598324,mohamed.rashad@gmail.com,Nile Freight,Aswan,Customs,2292.14,2026-11-12
+Mohamed Rashad,+201516828931,mohamed.rashad@yahoo.com,Suez Lines,Giza,Road,2068.59,2026-12-10
+Rana Fathy,+201228501740,rana.fathy@gmail.com,Red Sea Shipping,Port Said,Customs,993.57,2026-11-15
+Mohamed Fouad,+201557087980,mohamed.fouad@yahoo.com,Mansoura Express,Port Said,Air,1286.84,2026-11-03
+Khaled Sami,+201213890262,khaled.sami@company.com.eg,Cairo Cargo,Cairo,Road,1189.45,2026-11-02
+Mohamed Kamel,+201126499361,mohamed.kamel@company.com.eg,Tanta Traders,Aswan,Road,1595.9,2026-11-17
+Mohamed El-Sayed,+201006063626,mohamed.elsayed@yahoo.com,Giza Movers,Giza,Air,2168.17,2026-11-15
+Sara Ibrahim,+201103962371,sara.ibrahim@yahoo.com,Red Sea Shipping,Alexandria,Customs,278.19,2026-11-04
+Mahmoud Sami,+201206695576,mahmoud.sami@yahoo.com,Suez Lines,Suez,Sea,499.93,2026-11-09
+Ahmed Mostafa,+201150537172,ahmed.mostafa@yahoo.com,Alex Trans,Aswan,Air,2369.9,2026-11-11
+Mohamed Ibrahim,+201075420774,mohamed.ibrahim@company.com.eg,Cairo Cargo,Suez,Customs,2259.93,2026-12-04
+Dina Hassan,+201543490839,dina.hassan@gmail.com,Cairo Cargo,Alexandria,Air,2129.74,2026-11-17
+Mona Fouad,+201012700147,mona.fouad@company.com.eg,Giza Movers,Port Said,Customs,1061.16,2026-12-01
+Mohamed Abdelaziz,+201218740683,mohamed.abdelaziz@company.com.eg,Alex Trans,Tanta,Sea,1576.06,2026-12-09
+Youssef Abdelaziz,+201235104508,youssef.abdelaziz@yahoo.com,Suez Lines,Alexandria,Sea,957.21,2026-11-25
+Mona Abdelaziz,+201540792049,mona.abdelaziz@company.com.eg,Delta Logistics,Suez,Air,1125.43,2026-11-22
+Youssef Rashad,+201155622948,youssef.rashad@yahoo.com,Suez Lines,Alexandria,Sea,1821.34,2026-12-07
+Mahmoud Fathy,+201244050181,mahmoud.fathy@gmail.com,Delta Logistics,Giza,Customs,2117.63,2026-11-07
+Mahmoud Fathy,+201586146979,mahmoud.fathy@gmail.com,Alex Trans,Port Said,Sea,11.85,2026-12-02
+Nour Fathy,+201206681242,nour.fathy@gmail.com,Alex Trans,Damietta,Sea,619.03,2026-11-12
+Dina Hassan,+201089204964,dina.hassan@company.com.eg,Tanta Traders,Port Said,Customs,1705.26,2026-11-14
+Khaled Ibrahim,+201006217489,khaled.ibrahim@yahoo.com,Aswan Air Cargo,Alexandria,Sea,1034.51,2026-12-03
+Nour Ibrahim,+201237621311,nour.ibrahim@company.com.eg,Aswan Air Cargo,Port Said,Road,987.09,2026-11-14
+Youssef Rashad,+201059359941,youssef.rashad@company.com.eg,Nile Freight,Giza,Sea,1965.35,2026-12-10
+Ali Fathy,+201217335802,ali.fathy@company.com.eg,Mansoura Express,Giza,Air,1133.75,2026-11-24
+Mona Kamel,+201072503557,mona.kamel@yahoo.com,Mansoura Express,Alexandria,Sea,827.36,2026-11-28
+Khaled Fathy,+201547872127,khaled.fathy@yahoo.com,Tanta Traders,Alexandria,Air,,2026-11-14
+Youssef Fouad,+201067049489,youssef.fouad@gmail.com,Suez Lines,Suez,Customs,870.8,2026-11-16
+Dina Mostafa,+201547510733,dina.mostafa@gmail.com,Nile Freight,Alexandria,Air,415.66,2026-11-06
+Nour Hassan,+201211294085,nour.hassan@company.com.eg,Alex Trans,Tanta,Customs,2010.67,2026-11-03
+Ahmed Kamel,+201231236476,ahmed.kamel@yahoo.com,Red Sea Shipping,Cairo,Customs,2337.11,2026-11-08
+Mona Mostafa,+201297549766,mona.mostafa@company.com.eg,Alex Trans,Tanta,Road,426.55,2026-11-18
+Mahmoud Sami,+201200305031,mahmoud.sami@gmail.com,Tanta Traders,Alexandria,Customs,1396.9,2026-12-07
+Ali Hassan,+201274448696,ali.hassan@company.com.eg,Cairo Cargo,Port Said,Customs,1174.17,2026-12-08
+Ahmed Hassan,+201515852162,ahmed.hassan@gmail.com,Cairo Cargo,Cairo,Air,523.89,2026-11-21
+Sara El-Sayed,+201284804769,sara.elsayed@company.com.eg,Nile Freight,Aswan,Sea,1500.28,2026-11-18
+Mohamed Kamel,+201023816508,mohamed.kamel@gmail.com,Red Sea Shipping,Aswan,Customs,1235.14,2026-11-15
+Youssef El-Sayed,+201286774189,youssef.elsayed@yahoo.com,Giza Movers,Suez,Road,994.67,2026-11-16
+Mohamed Abdelaziz,+201026317280,mohamed.abdelaziz@company.com.eg,Red Sea Shipping,Giza,Air,125.99,2026-12-02
+Khaled Hassan,+201269056755,khaled.hassan@gmail.com,Red Sea Shipping,Aswan,Road,1656.88,2026-12-05
+Sara Sami,+201031914829,sara.sami@yahoo.com,Tanta Traders,Alexandria,Road,,2026-11-11
+Mahmoud Sami,+201202204145,mahmoud.sami@yahoo.com,Mansoura Express,Damietta,Air,263.51,2026-12-02
+Mohamed Fouad,+201556642798,mohamed.fouad@yahoo.com,Giza Movers,Giza,Air,2275.09,2026-12-11
+Sara Mostafa,+201549922398,sara.mostafa@yahoo.com,Delta Logistics,Cairo,Sea,1242.51,2026-12-10
+Mahmoud Mostafa,+201158381398,mahmoud.mostafa@gmail.com,Tanta Traders,Alexandria,Road,657.49,2026-11-09
+Mahmoud Ibrahim,+201105798361,mahmoud.ibrahim@gmail.com,Suez Lines,Alexandria,Road,751.78,2026-12-07
+Ali El-Sayed,+201182999038,ali.elsayed@company.com.eg,Suez Lines,Alexandria,Road,,2026-12-07
+Ahmed Kamel,+201581531333,ahmed.kamel@yahoo.com,Tanta Traders,Giza,Air,1738.29,2026-12-09
+Sara Fouad,+201206681793,sara.fouad@company.com.eg,Alex Trans,Cairo,Customs,609.73,2026-11-14
+Rana Sami,+201567895258,rana.sami@company.com.eg,Tanta Traders,Port Said,Sea,1516.02,2026-11-18
+Mohamed Fathy,+201569488805,mohamed.fathy@gmail.com,Giza Movers,Alexandria,Air,1585.66,2026-11-27
+Khaled Ibrahim,+201170652429,khaled.ibrahim@gmail.com,Nile Freight,Aswan,Customs,,2026-11-29
+Sara Hassan,+201153864685,sara.hassan@company.com.eg,Suez Lines,Damietta,Air,554.76,2026-12-05
+Mohamed Fouad,+201266519287,mohamed.fouad@company.com.eg,Cairo Cargo,Tanta,Customs,,2026-11-17
+Ali Hassan,+201035852455,ali.hassan@gmail.com,Mansoura Express,Damietta,Sea,967.37,2026-11-27
+Ahmed Hassan,+201208640947,ahmed.hassan@company.com.eg,Suez Lines,Tanta,Road,1324.58,2026-11-26
+Ali Rashad,+201096045939,ali.rashad@company.com.eg,Alex Trans,Damietta,Road,1891.49,2026-11-25
+Sara El-Sayed,+201542017258,sara.elsayed@company.com.eg,Alex Trans,Cairo,Road,,2026-11-28
+Hoda Rashad,+201111808403,hoda.rashad@gmail.com,Delta Logistics,Giza,Road,134.74,2026-11-06
+Dina Fouad,+201216860860,dina.fouad@yahoo.com,Nile Freight,Aswan,Air,2129.91,2026-12-01
+Youssef Hassan,+201108722905,youssef.hassan@yahoo.com,Mansoura Express,Suez,Road,414.0,2026-11-22
+Ahmed Abdelaziz,+201170056725,ahmed.abdelaziz@company.com.eg,Alex Trans,Damietta,Air,1842.82,2026-11-11
+Rana Kamel,+201504821716,rana.kamel@company.com.eg,Cairo Cargo,Cairo,Customs,2130.7,2026-11-10
+Sara Fouad,+201206493282,sara.fouad@yahoo.com,Nile Freight,Aswan,Air,2305.35,2026-12-11
+Ahmed Rashad,+201104062270,ahmed.rashad@company.com.eg,Delta Logistics,Suez,Customs,65.18,2026-11-23
+Ahmed Ibrahim,+201033487053,ahmed.ibrahim@yahoo.com,Giza Movers,Port Said,Road,175.72,2026-12-05
+Sara Sami,+201217398429,sara.sami@gmail.com,Delta Logistics,Port Said,Sea,1278.45,2026-11-11
+Dina Abdelaziz,+201597608800,dina.abdelaziz@yahoo.com,Cairo Cargo,Giza,Air,1290.26,2026-11-15
+Dina Abdelaziz,+201259357544,dina.abdelaziz@company.com.eg,Giza Movers,Port Said,Air,,2026-12-09
+Rana El-Sayed,+201221699764,rana.elsayed@company.com.eg,Delta Logistics,Alexandria,Road,1364.56,2026-11-04
+Mona Sami,+201287601893,mona.sami@gmail.com,Delta Logistics,Suez,Road,637.93,2026-11-10
+Hoda Rashad,+201563437029,hoda.rashad@gmail.com,Cairo Cargo,Aswan,Sea,,2026-11-27
+Ahmed Abdelaziz,+201297396397,ahmed.abdelaziz@company.com.eg,Nile Freight,Tanta,Sea,580.5,2026-12-07
+Mona El-Sayed,+201073998138,mona.elsayed@yahoo.com,Red Sea Shipping,Damietta,Air,446.24,2026-11-01
+Sara Rashad,+201109535717,sara.rashad@company.com.eg,Delta Logistics,Damietta,Air,574.29,2026-12-11
+Khaled Kamel,+201181336843,khaled.kamel@company.com.eg,Aswan Air Cargo,Cairo,Sea,1048.38,2026-12-03
+Rana Ibrahim,+201232141924,rana.ibrahim@company.com.eg,Tanta Traders,Cairo,Road,1587.61,2026-11-13
+Nour Ibrahim,+201226500033,nour.ibrahim@company.com.eg,Red Sea Shipping,Tanta,Customs,191.71,2026-11-22
+Mona Mostafa,+201563908432,mona.mostafa@company.com.eg,Aswan Air Cargo,Port Said,Road,1833.01,2026-11-15
+Mona El-Sayed,+201058338624,mona.elsayed@company.com.eg,Suez Lines,Port Said,Sea,2136.0,2026-12-05
+Mona Hassan,+201054627110,mona.hassan@yahoo.com,Tanta Traders,Port Said,Road,1748.92,2026-11-03
+Ali Fathy,+201547498308,ali.fathy@company.com.eg,Nile Freight,Suez,Sea,2267.9,2026-12-01
+Sara Kamel,+201197122875,sara.kamel@gmail.com,Delta Logistics,Damietta,Sea,1283.83,2026-11-14
+Rana Fouad,+201228133971,rana.fouad@yahoo.com,Mansoura Express,Alexandria,Air,561.68,2026-11-29
+Dina El-Sayed,+201283749159,dina.elsayed@gmail.com,Nile Freight,Cairo,Sea,1372.62,2026-12-02
+Mona Ibrahim,+201226724282,mona.ibrahim@yahoo.com,Cairo Cargo,Damietta,Customs,178.86,2026-11-10
+Khaled Hassan,+201286628132,khaled.hassan@yahoo.com,Nile Freight,Suez,Air,392.95,2026-11-13
+Ahmed Sami,+201077986520,ahmed.sami@company.com.eg,Delta Logistics,Cairo,Customs,457.01,2026-11-23
+Ali Fathy,+201551815058,ali.fathy@company.com.eg,Red Sea Shipping,Aswan,Air,988.84,2026-11-23
+Ali Kamel,+201015555870,ali.kamel@yahoo.com,Cairo Cargo,Alexandria,Sea,604.87,2026-12-11
+Dina Ibrahim,+201281904464,dina.ibrahim@yahoo.com,Cairo Cargo,Aswan,Air,,2026-12-05
+Mahmoud Mostafa,+201245567450,mahmoud.mostafa@company.com.eg,Delta Logistics,Cairo,Sea,,2026-12-04
+Sara Kamel,+201501873187,sara.kamel@company.com.eg,Delta Logistics,Suez,Customs,2325.37,2026-11-23
+Mohamed Fathy,+201252154578,mohamed.fathy@yahoo.com,Mansoura Express,Tanta,Road,80.04,2026-11-23
+Rana Rashad,+201288411765,rana.rashad@gmail.com,Aswan Air Cargo,Cairo,Road,671.21,2026-11-09
+Khaled Rashad,+201287780002,khaled.rashad@yahoo.com,Tanta Traders,Damietta,Air,56.93,2026-11-17
+Mona Abdelaziz,+201296039435,mona.abdelaziz@yahoo.com,Suez Lines,Giza,Road,1998.5,2026-11-16
+Ahmed Ibrahim,+201223208534,ahmed.ibrahim@yahoo.com,Mansoura Express,Cairo,Customs,1194.45,2026-11-07
+Mohamed Fouad,+201537332298,mohamed.fouad@company.com.eg,Alex Trans,Suez,Road,682.66,2026-11-29
+Youssef Kamel,+201177142720,youssef.kamel@gmail.com,Aswan Air Cargo,Giza,Air,2374.17,2026-11-18
+Nour Rashad,+201038023194,nour.rashad@yahoo.com,Mansoura Express,Giza,Road,2313.58,2026-11-10
+Dina Fouad,+201267649656,dina.fouad@company.com.eg,Aswan Air Cargo,Cairo,Sea,96.63,2026-11-05
+Ali Ibrahim,+201002424134,ali.ibrahim@gmail.com,Mansoura Express,Port Said,Road,1414.9,2026-11-19
+Mohamed Rashad,+201015867708,mohamed.rashad@gmail.com,Red Sea Shipping,Port Said,Road,1841.13,2026-11-16
+Rana Abdelaziz,+201048984522,rana.abdelaziz@gmail.com,Red Sea Shipping,Giza,Road,302.41,2026-11-08
+Rana Mostafa,+201546884971,rana.mostafa@company.com.eg,Giza Movers,Aswan,Road,1766.62,2026-11-03
+Ali Sami,+201280244191,ali.sami@yahoo.com,Alex Trans,Cairo,Sea,754.09,2026-11-23
+Dina Hassan,+201150041909,dina.hassan@yahoo.com,Alex Trans,Alexandria,Road,1295.43,2026-11-30
+Mohamed Rashad,+201512323965,mohamed.rashad@gmail.com,Nile Freight,Giza,Air,768.36,2026-11-23
+Nour Fathy,+201120080697,nour.fathy@gmail.com,Alex Trans,Aswan,Road,2035.16,2026-11-04
+Dina Fouad,+201084130714,dina.fouad@yahoo.com,Aswan Air Cargo,Aswan,Customs,2101.75,2026-11-24
+Sara Fathy,+201511736512,sara.fathy@company.com.eg,Alex Trans,Suez,Air,1405.83,2026-11-26
+Ali Mostafa,+201025144587,ali.mostafa@gmail.com,Tanta Traders,Aswan,Customs,2046.37,2026-11-09
+Youssef El-Sayed,+201134318621,youssef.elsayed@company.com.eg,Delta Logistics,Port Said,Sea,22.71,2026-11-22
+Ahmed Hassan,+201046952370,ahmed.hassan@company.com.eg,Alex Trans,Damietta,Air,627.09,2026-12-03
+Youssef Sami,+201200795408,youssef.sami@company.com.eg,Alex Trans,Alexandria,Sea,1085.8,2026-12-04
+Ahmed Kamel,+201018554919,ahmed.kamel@company.com.eg,Aswan Air Cargo,Cairo,Sea,2147.92,2026-11-26
+Youssef Kamel,+201065654596,youssef.kamel@gmail.com,Mansoura Express,Giza,Air,603.54,2026-12-05
+Dina Ibrahim,+201003044113,dina.ibrahim@company.com.eg,Nile Freight,Giza,Road,34.74,2026-11-30
+Mohamed Hassan,+201508448666,mohamed.hassan@yahoo.com,Nile Freight,Giza,Customs,655.04,2026-11-20
+Mohamed Kamel,+201008262328,mohamed.kamel@company.com.eg,Delta Logistics,Tanta,Air,892.57,2026-11-21
+Hoda Ibrahim,+201542351005,hoda.ibrahim@gmail.com,Mansoura Express,Aswan,Customs,1635.82,2026-11-05
+Hoda Rashad,+201576658916,hoda.rashad@gmail.com,Giza Movers,Aswan,Air,1833.79,2026-11-03
+Nour Kamel,+201190611026,nour.kamel@company.com.eg,Nile Freight,Giza,Customs,987.15,2026-11-08
+Rana Fathy,+201054670280,rana.fathy@yahoo.com,Aswan Air Cargo,Cairo,Sea,1848.95,2026-11-28
+Nour Fathy,+201022896574,nour.fathy@company.com.eg,Aswan Air Cargo,Suez,Customs,3.79,2026-11-05
+Ali Mostafa,+201539492552,ali.mostafa@yahoo.com,Suez Lines,Damietta,Air,1531.28,2026-11-25
+Hoda El-Sayed,+201050077756,hoda.elsayed@yahoo.com,Nile Freight,Aswan,Sea,1892.46,2026-11-14
+Mona Hassan,+201291923780,mona.hassan@company.com.eg,Giza Movers,Cairo,Air,296.81,2026-11-10
+Youssef Abdelaziz,+201249118215,youssef.abdelaziz@gmail.com,Nile Freight,Alexandria,Road,573.99,2026-12-10
+Dina Rashad,+201175386583,dina.rashad@gmail.com,Cairo Cargo,Cairo,Road,2288.42,2026-12-11
+Ahmed Sami,+201571384470,ahmed.sami@company.com.eg,Red Sea Shipping,Alexandria,Sea,67.61,2026-11-16
+Hoda Hassan,+201577510572,hoda.hassan@company.com.eg,Delta Logistics,Alexandria,Road,,2026-11-15
+Nour Ibrahim,+201012150516,nour.ibrahim@yahoo.com,Tanta Traders,Alexandria,Road,1397.93,2026-11-26
+Khaled Rashad,+201178827690,khaled.rashad@yahoo.com,Aswan Air Cargo,Aswan,Road,2211.74,2026-11-05
+Sara El-Sayed,+201297601684,sara.elsayed@company.com.eg,Red Sea Shipping,Cairo,Customs,1828.23,2026-11-09
+Rana Fathy,+201001164281,rana.fathy@company.com.eg,Nile Freight,Suez,Customs,2321.88,2026-11-15
+Nour Sami,+201244288756,nour.sami@gmail.com,Suez Lines,Aswan,Customs,600.26,2026-11-19
+Ahmed Kamel,+201226688349,ahmed.kamel@company.com.eg,Giza Movers,Alexandria,Sea,1472.17,2026-11-27
+Dina Fathy,+201511017321,dina.fathy@company.com.eg,Mansoura Express,Port Said,Road,69.76,2026-12-07
+Rana Fathy,+201063846584,rana.fathy@yahoo.com,Nile Freight,Giza,Sea,947.13,2026-11-06
+Mona Sami,+201534541432,mona.sami@gmail.com,Mansoura Express,Giza,Sea,1952.79,2026-11-27
+Dina Fouad,+201149930232,dina.fouad@yahoo.com,Red Sea Shipping,Suez,Sea,776.72,2026-11-29
+Mona Fathy,+201227938614,mona.fathy@yahoo.com,Cairo Cargo,Tanta,Air,662.74,2026-11-26
+Rana El-Sayed,+201256332809,rana.elsayed@company.com.eg,Delta Logistics,Cairo,Air,1605.61,2026-11-11
+Dina Mostafa,+201009091124,dina.mostafa@company.com.eg,Giza Movers,Aswan,Air,1613.32,2026-11-02
+Ali El-Sayed,+201573058879,ali.elsayed@yahoo.com,Red Sea Shipping,Suez,Road,171.33,2026-11-29
+Nour Fouad,+201143202240,nour.fouad@gmail.com,Cairo Cargo,Damietta,Air,44.73,2026-12-06
+Khaled Ibrahim,+201002977350,khaled.ibrahim@gmail.com,Red Sea Shipping,Aswan,Air,511.73,2026-11-26
+Khaled Hassan,+201159960079,khaled.hassan@gmail.com,Nile Freight,Damietta,Sea,160.89,2026-12-04
+Ahmed Mostafa,+201016512396,ahmed.mostafa@company.com.eg,Tanta Traders,Tanta,Road,645.35,2026-11-22
+Dina Abdelaziz,+201001693909,dina.abdelaziz@company.com.eg,Alex Trans,Giza,Sea,2283.66,2026-11-16
+Dina Ibrahim,+201579188051,dina.ibrahim@gmail.com,Cairo Cargo,Giza,Air,252.92,2026-12-01
+Dina El-Sayed,+201089493135,dina.elsayed@company.com.eg,Mansoura Express,Port Said,Customs,2060.15,2026-11-26
+Rana El-Sayed,+201290850436,rana.elsayed@yahoo.com,Tanta Traders,Aswan,Customs,768.7,2026-12-03
+Khaled Kamel,+201070762785,khaled.kamel@company.com.eg,Suez Lines,Cairo,Air,1732.13,2026-12-03
+Rana Mostafa,+201220190032,rana.mostafa@gmail.com,Tanta Traders,Tanta,Customs,60.27,2026-11-29
+Mona Fathy,+201034270534,mona.fathy@yahoo.com,Alex Trans,Port Said,Customs,729.47,2026-11-15
+Mona Fouad,+201018387583,mona.fouad@gmail.com,Alex Trans,Alexandria,Sea,1601.56,2026-11-22
+Dina Kamel,+201033897900,dina.kamel@gmail.com,Tanta Traders,Tanta,Customs,571.19,2026-12-02
+Nour El-Sayed,+201253203938,nour.elsayed@gmail.com,Suez Lines,Cairo,Air,1459.34,2026-11-15
+Youssef El-Sayed,+201216735947,youssef.elsayed@yahoo.com,Alex Trans,Giza,Road,350.79,2026-11-01
+Khaled Sami,+201265965082,khaled.sami@yahoo.com,Aswan Air Cargo,Tanta,Road,1898.08,2026-11-07
+Nour Kamel,+201217782065,nour.kamel@company.com.eg,Mansoura Express,Cairo,Air,998.69,2026-11-28
+Mahmoud Abdelaziz,+201538535162,mahmoud.abdelaziz@company.com.eg,Suez Lines,Giza,Customs,380.41,2026-12-10
+Mohamed Sami,+201059679383,mohamed.sami@company.com.eg,Giza Movers,Damietta,Customs,21.64,2026-11-04
+Dina Kamel,+201541793596,dina.kamel@company.com.eg,Suez Lines,Aswan,Sea,1863.0,2026-12-01
+Mahmoud Fouad,+201080608633,mahmoud.fouad@yahoo.com,Aswan Air Cargo,Damietta,Sea,2120.56,2026-11-02
+Ali Fathy,+201278181958,ali.fathy@company.com.eg,Giza Movers,Suez,Sea,345.58,2026-12-08
+Hoda Fouad,+201117599857,hoda.fouad@company.com.eg,Alex Trans,Aswan,Road,1480.08,2026-11-28
+Nour Fathy,+201252161404,nour.fathy@gmail.com,Nile Freight,Damietta,Air,1663.03,2026-11-11
+Ahmed Fathy,+201032396003,ahmed.fathy@company.com.eg,Alex Trans,Tanta,Road,1800.01,2026-11-03
+Nour Mostafa,+201541186490,nour.mostafa@gmail.com,Mansoura Express,Port Said,Sea,1904.23,2026-11-27
+Ahmed Fathy,+201087517250,ahmed.fathy@gmail.com,Aswan Air Cargo,Suez,Air,2296.46,2026-11-23
+Mohamed Fathy,+201276314041,mohamed.fathy@yahoo.com,Giza Movers,Port Said,Road,920.71,2026-11-22
+Khaled Fouad,+201162499499,khaled.fouad@company.com.eg,Suez Lines,Aswan,Customs,481.06,2026-11-25
+Mona Ibrahim,+201268817603,mona.ibrahim@gmail.com,Suez Lines,Tanta,Sea,1939.98,2026-11-03
+Dina Hassan,+201533569542,dina.hassan@company.com.eg,Giza Movers,Port Said,Air,386.7,2026-11-01
+Ali Ibrahim,+201206842436,ali.ibrahim@yahoo.com,Mansoura Express,Giza,Road,94.63,2026-11-18
+Sara Abdelaziz,+201180772330,sara.abdelaziz@yahoo.com,Cairo Cargo,Suez,Air,1611.14,2026-11-23
+Ahmed Fathy,+201271542044,ahmed.fathy@yahoo.com,Alex Trans,Tanta,Road,2364.6,2026-11-16
+Mahmoud Kamel,+201543702523,mahmoud.kamel@gmail.com,Aswan Air Cargo,Cairo,Road,1992.11,2026-11-05
+Mahmoud Fathy,+201276335046,mahmoud.fathy@company.com.eg,Aswan Air Cargo,Cairo,Customs,2039.23,2026-11-03
+Nour Mostafa,+201558154509,nour.mostafa@company.com.eg,Giza Movers,Damietta,Road,500.21,2026-11-28
+Ahmed Kamel,+201553089277,ahmed.kamel@gmail.com,Nile Freight,Giza,Air,1954.07,2026-11-18
+Hoda Ibrahim,+201263523054,hoda.ibrahim@yahoo.com,Delta Logistics,Aswan,Road,1392.28,2026-12-06
+Rana Fathy,+201205723987,rana.fathy@gmail.com,Red Sea Shipping,Alexandria,Sea,2372.1,2026-11-13
+Khaled Sami,+201547709041,khaled.sami@gmail.com,Aswan Air Cargo,Alexandria,Air,803.41,2026-11-17
+Dina Mostafa,+201225337982,dina.mostafa@company.com.eg,Delta Logistics,Tanta,Air,1907.96,2026-12-08
+Dina El-Sayed,+201067195985,dina.elsayed@company.com.eg,Delta Logistics,Cairo,Customs,148.23,2026-11-28
+Sara Abdelaziz,+201293889318,sara.abdelaziz@yahoo.com,Mansoura Express,Suez,Customs,2058.48,2026-11-09
+Mahmoud Ibrahim,+201501250307,mahmoud.ibrahim@gmail.com,Aswan Air Cargo,Cairo,Customs,2114.94,2026-11-01
+Rana El-Sayed,+201591282193,rana.elsayed@yahoo.com,Nile Freight,Cairo,Road,399.47,2026-11-10
+Mahmoud El-Sayed,+201506375226,mahmoud.elsayed@yahoo.com,Alex Trans,Alexandria,Customs,1318.12,2026-11-13
+Mohamed Rashad,+201132819108,mohamed.rashad@yahoo.com,Cairo Cargo,Damietta,Customs,1789.42,2026-11-22
+Hoda Fathy,+201027814583,hoda.fathy@yahoo.com,Tanta Traders,Cairo,Customs,1193.81,2026-12-06
+Ali Abdelaziz,+201572439432,ali.abdelaziz@company.com.eg,Cairo Cargo,Tanta,Air,1450.46,2026-11-26
+Hoda Ibrahim,+201514030103,hoda.ibrahim@company.com.eg,Tanta Traders,Alexandria,Air,1192.83,2026-11-29
+Mahmoud Kamel,+201208376804,mahmoud.kamel@company.com.eg,Tanta Traders,Damietta,Sea,1396.56,2026-11-05
+Mona Kamel,+201036686621,mona.kamel@yahoo.com,Giza Movers,Suez,Sea,1718.94,2026-12-08
+Sara Fathy,+201531264202,sara.fathy@company.com.eg,Suez Lines,Tanta,Road,2073.73,2026-11-22
+Khaled Hassan,+201543829034,khaled.hassan@yahoo.com,Nile Freight,Cairo,Customs,411.99,2026-11-18
+Dina Rashad,+201083744177,dina.rashad@yahoo.com,Cairo Cargo,Cairo,Sea,751.08,2026-11-27
+Khaled Mostafa,+201256838543,khaled.mostafa@gmail.com,Delta Logistics,Suez,Air,382.46,2026-11-04
+Rana Mostafa,+201256632423,rana.mostafa@yahoo.com,Red Sea Shipping,Damietta,Sea,1158.7,2026-11-16
+Sara Sami,+201216278647,sara.sami@yahoo.com,Alex Trans,Tanta,Sea,1907.39,2026-11-15
+Dina Fathy,+201220864943,dina.fathy@company.com.eg,Alex Trans,Damietta,Customs,1618.92,2026-11-06
+Mohamed Abdelaziz,+201281593543,mohamed.abdelaziz@gmail.com,Aswan Air Cargo,Tanta,Road,930.85,2026-11-06
+Mona Fathy,+201522291924,mona.fathy@yahoo.com,Giza Movers,Port Said,Air,1151.31,2026-11-20
+Mohamed Mostafa,+201176085064,mohamed.mostafa@company.com.eg,Tanta Traders,Damietta,Air,57.54,2026-11-23
+Mona Fouad,+201079585668,mona.fouad@yahoo.com,Mansoura Express,Tanta,Sea,617.53,2026-11-07
+Rana El-Sayed,+201245990840,rana.elsayed@gmail.com,Cairo Cargo,Cairo,Air,1928.63,2026-12-04
+Nour Kamel,+201555414608,nour.kamel@yahoo.com,Mansoura Express,Giza,Air,1759.63,2026-11-08
+Mahmoud Sami,+201253739947,mahmoud.sami@company.com.eg,Alex Trans,Suez,Road,662.94,2026-11-18
+Mahmoud Kamel,+201580516777,mahmoud.kamel@yahoo.com,Red Sea Shipping,Alexandria,Sea,818.76,2026-11-11
+Sara El-Sayed,+201151777223,sara.elsayed@yahoo.com,Tanta Traders,Port Said,Road,1872.01,2026-12-10
+Khaled Ibrahim,+201027975216,khaled.ibrahim@yahoo.com,Alex Trans,Port Said,Sea,2255.39,2026-11-25
+Mona Ibrahim,+201154247460,mona.ibrahim@gmail.com,Suez Lines,Tanta,Road,1819.19,2026-11-27
+Hoda Sami,+201064958099,hoda.sami@company.com.eg,Suez Lines,Giza,Sea,1084.91,2026-11-23
+Hoda Kamel,+201249164869,hoda.kamel@gmail.com,Alex Trans,Tanta,Sea,2235.02,2026-12-11
+Ali Hassan,+201207997655,ali.hassan@gmail.com,Aswan Air Cargo,Alexandria,Air,1799.45,2026-12-06
+Khaled Mostafa,+201110538449,khaled.mostafa@company.com.eg,Red Sea Shipping,Giza,Road,294.25,2026-11-19
+Mahmoud Fouad,+201155320553,mahmoud.fouad@company.com.eg,Nile Freight,Damietta,Air,1198.12,2026-12-02
+Youssef Fouad,+201271813576,youssef.fouad@gmail.com,Alex Trans,Suez,Customs,1054.63,2026-12-09
+Khaled Kamel,+201013663734,khaled.kamel@gmail.com,Suez Lines,Suez,Sea,879.82,2026-12-03
+Youssef Ibrahim,+201271919969,youssef.ibrahim@company.com.eg,Suez Lines,Alexandria,Road,711.09,2026-12-01
+Dina El-Sayed,+201252485292,dina.elsayed@gmail.com,Alex Trans,Aswan,Air,2183.61,2026-11-17
+Khaled Fathy,+201138124772,khaled.fathy@gmail.com,Suez Lines,Suez,Road,985.89,2026-11-26
+Ahmed El-Sayed,+201529148838,ahmed.elsayed@company.com.eg,Cairo Cargo,Suez,Road,1725.34,2026-11-18
+Youssef Hassan,+201052173683,youssef.hassan@yahoo.com,Delta Logistics,Port Said,Road,159.99,2026-11-17
+Khaled Fouad,+201022094212,khaled.fouad@gmail.com,Red Sea Shipping,Port Said,Customs,663.88,2026-12-03
+Ahmed Fathy,+201511416917,ahmed.fathy@yahoo.com,Alex Trans,Cairo,Customs,1575.99,2026-11-22
+Nour Kamel,+201086129300,nour.kamel@yahoo.com,Suez Lines,Port Said,Sea,1350.86,2026-11-24
+Dina El-Sayed,+201530367574,dina.elsayed@yahoo.com,Suez Lines,Aswan,Road,284.7,2026-12-04
+Sara Hassan,+201090044917,sara.hassan@company.com.eg,Delta Logistics,Port Said,Air,1126.4,2026-11-02
+Ali Abdelaziz,+201004294681,ali.abdelaziz@company.com.eg,Cairo Cargo,Port Said,Customs,1165.34,2026-11-14
+Dina Mostafa,+201128321256,dina.mostafa@company.com.eg,Red Sea Shipping,Tanta,Road,1150.53,2026-11-22
+Ali Kamel,+201179603331,ali.kamel@yahoo.com,Cairo Cargo,Port Said,Sea,881.4,2026-12-01
+Sara Ibrahim,+201538137867,sara.ibrahim@gmail.com,Aswan Air Cargo,Damietta,Sea,69.37,2026-12-08
+Rana Rashad,+201129180328,rana.rashad@yahoo.com,Alex Trans,Giza,Customs,2258.05,2026-11-15
+Ahmed Rashad,+201583222409,ahmed.rashad@yahoo.com,Delta Logistics,Port Said,Air,1210.78,2026-11-04
+Khaled Hassan,+201158060142,khaled.hassan@company.com.eg,Giza Movers,Aswan,Customs,1522.98,2026-11-13
+Dina Fathy,+201120726919,dina.fathy@gmail.com,Aswan Air Cargo,Giza,Air,1597.48,2026-12-11
+Mona Rashad,+201072876335,mona.rashad@company.com.eg,Mansoura Express,Cairo,Air,1489.13,2026-11-13
+Sara Sami,+201081344431,sara.sami@gmail.com,Tanta Traders,Damietta,Sea,84.76,2026-12-04
+Rana Kamel,+201503471258,rana.kamel@company.com.eg,Red Sea Shipping,Damietta,Sea,1321.6,2026-11-23
+Youssef Mostafa,+201129129755,youssef.mostafa@company.com.eg,Delta Logistics,Aswan,Sea,1745.95,2026-11-15
+Youssef El-Sayed,+201003023702,youssef.elsayed@company.com.eg,Mansoura Express,Cairo,Customs,1357.76,2026-12-05
+Youssef El-Sayed,+201239787247,youssef.elsayed@company.com.eg,Suez Lines,Port Said,Sea,842.35,2026-11-23
+Ali Fathy,+201220164362,ali.fathy@gmail.com,Alex Trans,Damietta,Customs,1115.28,2026-12-10
+Khaled El-Sayed,+201161295527,khaled.elsayed@gmail.com,Red Sea Shipping,Cairo,Customs,228.99,2026-11-28
+Dina Sami,+201551493854,dina.sami@gmail.com,Delta Logistics,Damietta,Customs,893.79,2026-11-07
+Hoda Sami,+201579753871,hoda.sami@yahoo.com,Aswan Air Cargo,Aswan,Customs,2293.41,2026-11-12
+Dina El-Sayed,+201293525656,dina.elsayed@yahoo.com,Giza Movers,Aswan,Air,1910.94,2026-11-27
+Dina Abdelaziz,+201033009436,dina.abdelaziz@yahoo.com,Delta Logistics,Giza,Sea,1628.49,2026-11-08
+Dina Kamel,+201526518574,dina.kamel@yahoo.com,Nile Freight,Cairo,Road,1772.69,2026-11-23
+Nour Mostafa,+201018178745,nour.mostafa@company.com.eg,Suez Lines,Port Said,Road,260.49,2026-12-06
+Nour Abdelaziz,+201113765981,nour.abdelaziz@gmail.com,Mansoura Express,Damietta,Sea,215.35,2026-12-07
+Ahmed Kamel,+201074212777,ahmed.kamel@company.com.eg,Cairo Cargo,Aswan,Sea,1981.68,2026-11-30
+Mahmoud Sami,+201537364018,mahmoud.sami@gmail.com,Cairo Cargo,Suez,Air,1198.8,2026-12-04
+Rana Sami,+201112779893,rana.sami@company.com.eg,Nile Freight,Port Said,Customs,,2026-11-18
+Nour Ibrahim,+201117468826,nour.ibrahim@yahoo.com,Suez Lines,Aswan,Road,1277.5,2026-12-06
+Khaled Abdelaziz,+201037596900,khaled.abdelaziz@yahoo.com,Nile Freight,Suez,Road,93.57,2026-11-02
+Mohamed Fathy,+201299929302,mohamed.fathy@yahoo.com,Red Sea Shipping,Tanta,Road,869.86,2026-11-20
+Mahmoud Hassan,+201233632208,mahmoud.hassan@yahoo.com,Red Sea Shipping,Aswan,Sea,1504.43,2026-11-01
+Mona Fouad,+201256415855,mona.fouad@gmail.com,Tanta Traders,Alexandria,Air,,2026-12-10
+Mahmoud Ibrahim,+201104078132,mahmoud.ibrahim@yahoo.com,Tanta Traders,Damietta,Road,1955.96,2026-12-06
+Nour Abdelaziz,+201208769414,nour.abdelaziz@company.com.eg,Nile Freight,Alexandria,Customs,683.78,2026-11-19
+Mohamed Hassan,+201572637180,mohamed.hassan@gmail.com,Alex Trans,Aswan,Sea,1433.88,2026-12-06
+Ali Mostafa,+201154941539,ali.mostafa@company.com.eg,Tanta Traders,Alexandria,Road,2361.97,2026-11-18
+Hoda Mostafa,+201511907408,hoda.mostafa@yahoo.com,Nile Freight,Port Said,Customs,,2026-12-04
+Khaled Ibrahim,+201116236961,khaled.ibrahim@company.com.eg,Delta Logistics,Damietta,Sea,1717.74,2026-12-06
+Mohamed Kamel,+201014690304,mohamed.kamel@yahoo.com,Suez Lines,Port Said,Road,1859.69,2026-11-24
+Ahmed Mostafa,+201016634621,ahmed.mostafa@yahoo.com,Nile Freight,Cairo,Customs,1097.43,2026-11-03
+Khaled Abdelaziz,+201505561714,khaled.abdelaziz@company.com.eg,Giza Movers,Aswan,Air,823.53,2026-11-12
+Mahmoud Abdelaziz,+201178140471,mahmoud.abdelaziz@company.com.eg,Suez Lines,Port Said,Road,1396.08,2026-12-08
+Hoda Fouad,+201227796526,hoda.fouad@gmail.com,Suez Lines,Port Said,Air,1007.6,2026-11-18
+Hoda Sami,+201508054898,hoda.sami@yahoo.com,Nile Freight,Aswan,Air,1520.69,2026-12-08
+Ahmed Ibrahim,+201519905468,ahmed.ibrahim@company.com.eg,Delta Logistics,Giza,Air,1844.72,2026-11-06
+Dina Fathy,+201082748330,dina.fathy@yahoo.com,Mansoura Express,Alexandria,Air,2124.15,2026-11-19
+Ahmed Mostafa,+201267428633,ahmed.mostafa@company.com.eg,Alex Trans,Suez,Air,552.13,2026-11-22
+Rana Fathy,+201168341148,rana.fathy@company.com.eg,Mansoura Express,Cairo,Air,826.89,2026-11-02
+Dina Sami,+201103897181,dina.sami@gmail.com,Giza Movers,Alexandria,Customs,1818.93,2026-11-16
+Mahmoud Fathy,+201566030075,mahmoud.fathy@company.com.eg,Giza Movers,Suez,Customs,1694.23,2026-11-15
+Ahmed El-Sayed,+201565500337,ahmed.elsayed@yahoo.com,Giza Movers,Suez,Road,1976.81,2026-11-24
+Youssef Mostafa,+201182909313,youssef.mostafa@yahoo.com,Alex Trans,Suez,Air,1236.14,2026-11-04
+Ali Sami,+201081186700,ali.sami@yahoo.com,Mansoura Express,Giza,Sea,345.46,2026-11-25
+Mahmoud Rashad,+201222313590,mahmoud.rashad@gmail.com,Alex Trans,Suez,Air,2127.9,2026-11-21
+Dina Mostafa,+201242020997,dina.mostafa@gmail.com,Cairo Cargo,Aswan,Air,1909.12,2026-11-26
+Ahmed El-Sayed,+201230058145,ahmed.elsayed@gmail.com,Cairo Cargo,Suez,Air,437.44,2026-11-18
+Mona Fouad,+201545039347,mona.fouad@gmail.com,Cairo Cargo,Cairo,Air,1750.41,2026-11-02
+Ali El-Sayed,+201054670803,ali.elsayed@yahoo.com,Giza Movers,Tanta,Air,525.35,2026-11-30
+Youssef Abdelaziz,+201290632557,youssef.abdelaziz@gmail.com,Alex Trans,Giza,Air,1455.4,2026-11-11
+Ali Mostafa,+201083971948,ali.mostafa@yahoo.com,Alex Trans,Tanta,Road,505.9,2026-11-17
+Mahmoud Hassan,+201058256524,mahmoud.hassan@yahoo.com,Tanta Traders,Tanta,Customs,1948.19,2026-12-06
+Dina Fathy,+201577383202,dina.fathy@gmail.com,Tanta Traders,Damietta,Customs,847.72,2026-12-03
+Mohamed Fouad,+201075557570,mohamed.fouad@gmail.com,Mansoura Express,Suez,Sea,236.83,2026-12-03
+Ahmed Fathy,+201130470883,ahmed.fathy@company.com.eg,Delta Logistics,Suez,Sea,1714.83,2026-11-22
+Ali Rashad,+201068085836,ali.rashad@company.com.eg,Mansoura Express,Damietta,Road,85.46,2026-11-22
+Mona Ibrahim,+201200574011,mona.ibrahim@yahoo.com,Suez Lines,Tanta,Air,1566.63,2026-12-11
+Ali Fathy,+201176772042,ali.fathy@gmail.com,Nile Freight,Suez,Customs,633.16,2026-11-24
+Nour El-Sayed,+201234879885,nour.elsayed@yahoo.com,Mansoura Express,Port Said,Air,1303.15,2026-12-11
+Dina Fathy,+201256782510,dina.fathy@company.com.eg,Tanta Traders,Cairo,Air,,2026-11-22
+Mona Fouad,+201588652901,mona.fouad@company.com.eg,Suez Lines,Aswan,Air,846.41,2026-11-28
+Sara Fouad,+201142784032,sara.fouad@company.com.eg,Nile Freight,Damietta,Customs,911.56,2026-11-28
+Rana Abdelaziz,+201200252271,rana.abdelaziz@yahoo.com,Alex Trans,Damietta,Customs,1790.71,2026-11-30
+Mahmoud Ibrahim,+201140215752,mahmoud.ibrahim@gmail.com,Tanta Traders,Suez,Air,889.94,2026-11-11
+Mona El-Sayed,+201091866480,mona.elsayed@gmail.com,Suez Lines,Suez,Sea,1700.32,2026-11-06
+Sara Ibrahim,+201196459082,sara.ibrahim@gmail.com,Nile Freight,Suez,Road,1059.65,2026-11-21
+Mona Fouad,+201100347613,mona.fouad@yahoo.com,Giza Movers,Alexandria,Road,1968.08,2026-11-10
+Ahmed Fathy,+201277341686,ahmed.fathy@company.com.eg,Delta Logistics,Port Said,Air,2013.85,2026-12-07
+Sara Sami,+201104106671,sara.sami@company.com.eg,Giza Movers,Port Said,Air,848.94,2026-11-07
+Ahmed Fouad,+201116267504,ahmed.fouad@company.com.eg,Suez Lines,Giza,Road,402.16,2026-11-20
+Ahmed Abdelaziz,+201023218567,ahmed.abdelaziz@company.com.eg,Suez Lines,Damietta,Sea,2309.91,2026-11-05
+Sara Fathy,+201598852550,sara.fathy@gmail.com,Alex Trans,Damietta,Sea,1445.36,2026-11-04
+Youssef Rashad,+201564555648,youssef.rashad@gmail.com,Alex Trans,Tanta,Customs,2150.43,2026-12-08
+Ali Hassan,+201100864290,ali.hassan@gmail.com,Suez Lines,Cairo,Customs,1141.25,2026-12-10
+Ahmed Sami,+201086862148,ahmed.sami@company.com.eg,Alex Trans,Suez,Road,1451.51,2026-12-09
+Mohamed Rashad,+201075279152,mohamed.rashad@company.com.eg,Delta Logistics,Giza,Road,,2026-11-11
+Dina Ibrahim,+201593722802,dina.ibrahim@gmail.com,Giza Movers,Port Said,Customs,302.19,2026-11-10
+Ahmed Kamel,+201071234322,ahmed.kamel@gmail.com,Red Sea Shipping,Tanta,Air,89.21,2026-11-09
+Mohamed Abdelaziz,+201559075298,mohamed.abdelaziz@company.com.eg,Mansoura Express,Damietta,Air,158.98,2026-11-22
+Youssef Kamel,+201524304955,youssef.kamel@company.com.eg,Nile Freight,Cairo,Road,1847.82,2026-11-24
+Mohamed Rashad,+201065719033,mohamed.rashad@gmail.com,Giza Movers,Giza,Customs,2349.03,2026-11-23
+Hoda El-Sayed,+201069250529,hoda.elsayed@company.com.eg,Cairo Cargo,Alexandria,Customs,1704.47,2026-11-21
+Khaled Mostafa,+201286892239,khaled.mostafa@company.com.eg,Mansoura Express,Suez,Sea,487.61,2026-11-09
+Khaled Ibrahim,+201165326660,khaled.ibrahim@gmail.com,Giza Movers,Aswan,Air,1071.52,2026-11-10
+Mahmoud Fouad,+201136558558,mahmoud.fouad@gmail.com,Delta Logistics,Suez,Air,,2026-11-12
+Nour Sami,+201522241119,nour.sami@yahoo.com,Aswan Air Cargo,Suez,Road,1795.2,2026-11-22
+Mahmoud Rashad,+201181243978,mahmoud.rashad@gmail.com,Red Sea Shipping,Port Said,Customs,1970.19,2026-11-09
+Ahmed Ibrahim,+201149753840,ahmed.ibrahim@yahoo.com,Cairo Cargo,Damietta,Sea,1870.23,2026-11-14
+Rana Sami,+201041955899,rana.sami@gmail.com,Cairo Cargo,Damietta,Air,1347.7,2026-11-16
+Mahmoud Kamel,+201293287532,mahmoud.kamel@company.com.eg,Delta Logistics,Aswan,Road,,2026-11-27
+Khaled Fathy,+201057267215,khaled.fathy@company.com.eg,Tanta Traders,Cairo,Road,1929.94,2026-11-01
+Ali Sami,+201064143041,ali.sami@company.com.eg,Nile Freight,Aswan,Sea,11.25,2026-11-15
+Sara Fouad,+201251169232,sara.fouad@gmail.com,Delta Logistics,Cairo,Sea,939.64,2026-11-27
+Hoda Kamel,+201145028225,hoda.kamel@gmail.com,Suez Lines,Damietta,Customs,273.8,2026-11-21
+Sara Kamel,+201039451829,sara.kamel@gmail.com,Aswan Air Cargo,Port Said,Road,519.77,2026-11-01
+Mohamed Hassan,+201203372682,mohamed.hassan@gmail.com,Suez Lines,Cairo,Air,1772.62,2026-12-10
+Sara Kamel,+201021509854,sara.kamel@yahoo.com,Nile Freight,Cairo,Road,623.41,2026-12-04
+Mohamed Hassan,+201035393834,mohamed.hassan@gmail.com,Cairo Cargo,Damietta,Road,1168.29,2026-11-07
+Sara El-Sayed,+201247991972,sara.elsayed@gmail.com,Tanta Traders,Port Said,Customs,2127.16,2026-11-05
+Sara Ibrahim,+201165022997,sara.ibrahim@company.com.eg,Suez Lines,Tanta,Air,225.98,2026-11-21
+Ahmed Ibrahim,+201586321580,ahmed.ibrahim@yahoo.com,Red Sea Shipping,Port Said,Road,2162.39,2026-12-07
+Rana Kamel,+201525040351,rana.kamel@yahoo.com,Red Sea Shipping,Aswan,Sea,487.59,2026-11-23
+Khaled Fathy,+201150985144,khaled.fathy@yahoo.com,Mansoura Express,Alexandria,Air,154.27,2026-11-11
+Youssef Mostafa,+201232153588,youssef.mostafa@yahoo.com,Delta Logistics,Giza,Road,988.67,2026-11-09
+Ali Abdelaziz,+201521284597,ali.abdelaziz@company.com.eg,Aswan Air Cargo,Tanta,Road,17.15,2026-11-10
+Mona Hassan,+201119634187,mona.hassan@company.com.eg,Suez Lines,Tanta,Air,1249.27,2026-11-15
+Mohamed Kamel,+201589685322,mohamed.kamel@gmail.com,Giza Movers,Suez,Sea,1749.09,2026-11-07
+Nour Kamel,+201127709650,nour.kamel@company.com.eg,Giza Movers,Tanta,Customs,2041.83,2026-11-29
+Dina Fouad,+201189879393,dina.fouad@gmail.com,Delta Logistics,Alexandria,Road,479.77,2026-11-23
+Mona Sami,+201501688997,mona.sami@company.com.eg,Suez Lines,Tanta,Sea,229.69,2026-11-22
+Sara Sami,+201246126541,sara.sami@yahoo.com,Nile Freight,Giza,Road,12.51,2026-12-03
+Khaled Kamel,+201235374359,khaled.kamel@company.com.eg,Alex Trans,Cairo,Road,1806.94,2026-11-09
+Ahmed Hassan,+201062132568,ahmed.hassan@company.com.eg,Cairo Cargo,Damietta,Customs,867.9,2026-11-17
+Mohamed Fouad,+201108852843,mohamed.fouad@gmail.com,Nile Freight,Giza,Road,13.97,2026-12-09
+Youssef Ibrahim,+201165526904,youssef.ibrahim@company.com.eg,Alex Trans,Suez,Air,440.27,2026-11-09
+Mohamed El-Sayed,+201239644658,mohamed.elsayed@yahoo.com,Nile Freight,Port Said,Air,157.38,2026-12-09
+Rana Ibrahim,+201073253782,rana.ibrahim@yahoo.com,Red Sea Shipping,Port Said,Sea,544.16,2026-11-12
+Hoda Fathy,+201144485727,hoda.fathy@company.com.eg,Mansoura Express,Port Said,Road,469.06,2026-11-29
+Mahmoud Ibrahim,+201224831468,mahmoud.ibrahim@yahoo.com,Aswan Air Cargo,Alexandria,Road,845.44,2026-11-30
+Mona Fouad,+201182314873,mona.fouad@company.com.eg,Delta Logistics,Cairo,Customs,620.02,2026-11-12
+Mahmoud Rashad,+201233539875,mahmoud.rashad@yahoo.com,Giza Movers,Port Said,Road,343.21,2026-11-18
+Mona Ibrahim,+201200207403,mona.ibrahim@gmail.com,Delta Logistics,Aswan,Road,43.86,2026-11-28
+Ali Fathy,+201014780271,ali.fathy@yahoo.com,Mansoura Express,Alexandria,Air,1971.59,2026-11-24
+Dina Sami,+201588160476,dina.sami@company.com.eg,Nile Freight,Giza,Customs,1603.56,2026-11-29
+Sara Fouad,+201229501886,sara.fouad@gmail.com,Alex Trans,Tanta,Road,1824.86,2026-11-26
+Mona Mostafa,+201186369813,mona.mostafa@gmail.com,Alex Trans,Damietta,Air,1604.78,2026-12-06
+Dina Sami,+201180985586,dina.sami@company.com.eg,Suez Lines,Cairo,Air,386.59,2026-11-09
+Mona Mostafa,+201142836924,mona.mostafa@gmail.com,Red Sea Shipping,Damietta,Sea,965.89,2026-11-07
+Nour Mostafa,+201046535874,nour.mostafa@yahoo.com,Aswan Air Cargo,Port Said,Sea,,2026-11-16
+Rana Mostafa,+201269560956,rana.mostafa@gmail.com,Tanta Traders,Tanta,Customs,333.6,2026-12-08
+Mona Hassan,+201116160989,mona.hassan@company.com.eg,Cairo Cargo,Suez,Sea,286.24,2026-11-29
+Mohamed Mostafa,+201210445842,mohamed.mostafa@gmail.com,Tanta Traders,Suez,Air,981.07,2026-11-19
+Mona Fathy,+201501747105,mona.fathy@gmail.com,Alex Trans,Cairo,Road,2121.69,2026-11-27
+Hoda Fathy,+201591843102,hoda.fathy@yahoo.com,Red Sea Shipping,Port Said,Road,2363.34,2026-11-06
+Ali Fouad,+201187507866,ali.fouad@yahoo.com,Aswan Air Cargo,Giza,Customs,1951.28,2026-12-08
+Rana Fouad,+201550471402,rana.fouad@company.com.eg,Red Sea Shipping,Tanta,Sea,1731.51,2026-12-06
+Sara Ibrahim,+201229549749,sara.ibrahim@company.com.eg,Red Sea Shipping,Giza,Sea,2151.48,2026-11-27
+Dina Sami,+201165276762,dina.sami@gmail.com,Nile Freight,Damietta,Air,715.94,2026-11-21
+Rana Hassan,+201121654894,rana.hassan@gmail.com,Mansoura Express,Port Said,Customs,2127.49,2026-12-09
+Ali El-Sayed,+201502805194,ali.elsayed@yahoo.com,Alex Trans,Alexandria,Customs,1050.9,2026-11-26
+Nour Abdelaziz,+201218690671,nour.abdelaziz@company.com.eg,Giza Movers,Cairo,Air,2094.33,2026-11-26
+Nour El-Sayed,+201271030679,nour.elsayed@yahoo.com,Tanta Traders,Giza,Air,1306.51,2026-11-04
+Ali Abdelaziz,+201504056892,ali.abdelaziz@company.com.eg,Aswan Air Cargo,Damietta,Air,262.62,2026-11-17
+Youssef Fouad,+201594450314,youssef.fouad@gmail.com,Red Sea Shipping,Tanta,Road,658.4,2026-11-19
+Ahmed Sami,+201122124621,ahmed.sami@gmail.com,Aswan Air Cargo,Suez,Sea,793.05,2026-11-14
+Youssef Mostafa,+201212192455,youssef.mostafa@company.com.eg,Suez Lines,Port Said,Sea,2078.93,2026-11-11
+Dina Rashad,+201034110445,dina.rashad@yahoo.com,Red Sea Shipping,Giza,Air,1763.71,2026-12-01
+Ahmed Mostafa,+201154691098,ahmed.mostafa@company.com.eg,Alex Trans,Tanta,Sea,78.61,2026-11-22
+Youssef Rashad,+201052691059,youssef.rashad@gmail.com,Red Sea Shipping,Damietta,Customs,501.51,2026-11-11
+Mona Fouad,+201041358363,mona.fouad@yahoo.com,Cairo Cargo,Tanta,Sea,715.68,2026-11-18
+Mahmoud Rashad,+201137418608,mahmoud.rashad@yahoo.com,Mansoura Express,Tanta,Road,1161.04,2026-11-04
+Nour El-Sayed,+201210018768,nour.elsayed@company.com.eg,Alex Trans,Port Said,Sea,1677.1,2026-11-22
+Nour Rashad,+201290989982,nour.rashad@yahoo.com,Suez Lines,Cairo,Air,1848.24,2026-11-28
+Youssef Mostafa,+201017443962,youssef.mostafa@gmail.com,Red Sea Shipping,Suez,Sea,1540.23,2026-11-05
+Ahmed Hassan,+201039681165,ahmed.hassan@company.com.eg,Tanta Traders,Damietta,Air,1940.28,2026-11-12
+Youssef Ibrahim,+201064546630,youssef.ibrahim@gmail.com,Mansoura Express,Tanta,Customs,142.22,2026-11-03
+Dina Abdelaziz,+201147724348,dina.abdelaziz@company.com.eg,Cairo Cargo,Damietta,Sea,878.12,2026-11-19
+Ali Mostafa,+201199660904,ali.mostafa@company.com.eg,Aswan Air Cargo,Aswan,Road,906.69,2026-11-16
+Rana El-Sayed,+201525591906,rana.elsayed@yahoo.com,Cairo Cargo,Port Said,Road,527.66,2026-11-11
+Khaled Mostafa,+201235873650,khaled.mostafa@gmail.com,Red Sea Shipping,Giza,Road,1869.02,2026-11-06
+Ali Fouad,+201592615536,ali.fouad@yahoo.com,Alex Trans,Tanta,Air,1766.37,2026-11-13
+Rana Hassan,+201567337834,rana.hassan@gmail.com,Nile Freight,Cairo,Air,687.01,2026-11-27
+Youssef Fathy,+201251260877,youssef.fathy@gmail.com,Aswan Air Cargo,Tanta,Customs,997.81,2026-11-21
+Rana El-Sayed,+201109674163,rana.elsayed@gmail.com,Tanta Traders,Tanta,Road,2046.15,2026-11-04
+Rana Sami,+201020121844,rana.sami@yahoo.com,Aswan Air Cargo,Port Said,Air,976.21,2026-11-03
+Ali Rashad,+201511749991,ali.rashad@company.com.eg,Delta Logistics,Giza,Sea,1870.21,2026-11-16
+Khaled Fouad,+201016580792,khaled.fouad@gmail.com,Alex Trans,Damietta,Customs,95.81,2026-11-16
+Rana Ibrahim,+201152920244,rana.ibrahim@gmail.com,Nile Freight,Alexandria,Road,724.28,2026-11-21
+Khaled Mostafa,+201005572425,khaled.mostafa@yahoo.com,Aswan Air Cargo,Alexandria,Road,166.49,2026-12-09
+Mohamed Ibrahim,+201267827371,mohamed.ibrahim@yahoo.com,Alex Trans,Suez,Sea,1422.57,2026-12-05
+Ahmed Kamel,+201186172304,ahmed.kamel@yahoo.com,Suez Lines,Suez,Sea,701.17,2026-11-28
+Nour Hassan,+201156451352,nour.hassan@gmail.com,Suez Lines,Suez,Road,1731.46,2026-11-07
+Rana El-Sayed,+201190484465,rana.elsayed@yahoo.com,Mansoura Express,Tanta,Road,1107.44,2026-12-03
+Rana Rashad,+201178546976,rana.rashad@yahoo.com,Suez Lines,Aswan,Road,,2026-11-09
+Hoda Kamel,+201024187121,hoda.kamel@company.com.eg,Red Sea Shipping,Tanta,Air,1620.48,2026-11-06
+Ahmed Fathy,+201151097389,ahmed.fathy@yahoo.com,Mansoura Express,Tanta,Road,2204.92,2026-11-13
+Khaled El-Sayed,+201298617860,khaled.elsayed@company.com.eg,Aswan Air Cargo,Cairo,Air,483.89,2026-11-12
+Mahmoud Hassan,+201247097006,mahmoud.hassan@yahoo.com,Alex Trans,Giza,Road,1676.29,2026-12-03
+Ahmed Fouad,+201279428808,ahmed.fouad@gmail.com,Suez Lines,Damietta,Road,296.9,2026-11-08
+Mahmoud Kamel,+201165906765,mahmoud.kamel@yahoo.com,Tanta Traders,Suez,Sea,1792.33,2026-11-17
+Youssef Sami,+201108743921,youssef.sami@gmail.com,Alex Trans,Damietta,Road,2349.85,2026-11-11
+Hoda Hassan,+201041845231,hoda.hassan@company.com.eg,Aswan Air Cargo,Giza,Air,,2026-11-13
+Hoda Fouad,+201098951631,hoda.fouad@gmail.com,Nile Freight,Alexandria,Air,1932.88,2026-11-20
+Ali Hassan,+201573449935,ali.hassan@yahoo.com,Delta Logistics,Alexandria,Sea,1967.99,2026-11-19
+Youssef Mostafa,+201578087088,youssef.mostafa@gmail.com,Mansoura Express,Damietta,Road,884.11,2026-11-24
+Sara Kamel,+201075083245,sara.kamel@gmail.com,Suez Lines,Tanta,Road,1294.71,2026-12-10
+Sara Abdelaziz,+201299348297,sara.abdelaziz@gmail.com,Suez Lines,Damietta,Road,1276.14,2026-11-04
+Dina Abdelaziz,+201164456205,dina.abdelaziz@company.com.eg,Tanta Traders,Damietta,Sea,1723.18,2026-11-14
+Khaled Kamel,+201177950366,khaled.kamel@yahoo.com,Delta Logistics,Alexandria,Customs,1302.22,2026-11-20
+Mahmoud Rashad,+201118435523,mahmoud.rashad@company.com.eg,Alex Trans,Aswan,Air,388.25,2026-12-04
+Rana Ibrahim,+201080522543,rana.ibrahim@yahoo.com,Red Sea Shipping,Aswan,Sea,1080.43,2026-11-17
+Dina Fathy,+201172359172,dina.fathy@yahoo.com,Red Sea Shipping,Alexandria,Road,1697.68,2026-11-27
+Mohamed Ibrahim,+201252430857,mohamed.ibrahim@company.com.eg,Red Sea Shipping,Suez,Customs,246.29,2026-12-10
+Rana Hassan,+201268204232,rana.hassan@company.com.eg,Delta Logistics,Suez,Customs,1040.87,2026-12-03
+Rana Hassan,+201570630185,rana.hassan@company.com.eg,Giza Movers,Suez,Road,1263.47,2026-11-20
+Nour Fouad,+201565809433,nour.fouad@gmail.com,Tanta Traders,Giza,Customs,2081.37,2026-11-14
+Dina Fouad,+201586833499,dina.fouad@gmail.com,Suez Lines,Alexandria,Road,49.06,2026-11-28
+Hoda Sami,+201518613894,hoda.sami@yahoo.com,Mansoura Express,Cairo,Road,1588.2,2026-11-17
+Dina Hassan,+201173931710,dina.hassan@yahoo.com,Nile Freight,Suez,Air,1944.45,2026-11-28
+Ali Rashad,+201053432841,ali.rashad@gmail.com,Delta Logistics,Suez,Road,1218.74,2026-12-06
+Nour Fouad,+201016765262,nour.fouad@gmail.com,Delta Logistics,Damietta,Customs,1046.62,2026-11-29
+Ahmed Fathy,+201031235008,ahmed.fathy@yahoo.com,Suez Lines,Alexandria,Customs,1682.4,2026-11-08
+Mohamed Hassan,+201295763348,mohamed.hassan@yahoo.com,Giza Movers,Damietta,Sea,1151.93,2026-11-23
+Ahmed Fouad,+201200943489,ahmed.fouad@company.com.eg,Giza Movers,Suez,Sea,,2026-11-20
+Youssef Fathy,+201090542654,youssef.fathy@gmail.com,Red Sea Shipping,Tanta,Road,349.9,2026-11-12
+Hoda Fathy,+201271589308,hoda.fathy@yahoo.com,Delta Logistics,Alexandria,Air,1192.12,2026-12-08
+Hoda Sami,+201090809871,hoda.sami@yahoo.com,Red Sea Shipping,Tanta,Road,446.18,2026-11-03
+Mahmoud Mostafa,+201191959589,mahmoud.mostafa@company.com.eg,Red Sea Shipping,Damietta,Road,861.26,2026-12-02
+Ahmed Abdelaziz,+201005394522,ahmed.abdelaziz@company.com.eg,Aswan Air Cargo,Giza,Road,2176.41,2026-11-16
+Mahmoud Kamel,+201274167365,mahmoud.kamel@yahoo.com,Tanta Traders,Giza,Sea,1843.38,2026-11-12
+Nour Ibrahim,+201041511430,nour.ibrahim@company.com.eg,Tanta Traders,Suez,Sea,1091.45,2026-11-24
+Mona Fouad,+201141629389,mona.fouad@yahoo.com,Aswan Air Cargo,Giza,Air,1828.81,2026-11-19
+Mohamed Kamel,+201554409362,mohamed.kamel@gmail.com,Mansoura Express,Giza,Sea,2131.26,2026-11-30
+Mohamed Abdelaziz,+201112226263,mohamed.abdelaziz@yahoo.com,Alex Trans,Alexandria,Customs,,2026-11-29
+Youssef Fathy,+201240440348,youssef.fathy@yahoo.com,Suez Lines,Port Said,Road,873.94,2026-11-19
+Rana Fathy,+201212289325,rana.fathy@yahoo.com,Alex Trans,Aswan,Customs,2161.65,2026-11-26
+Mohamed Kamel,+201232250305,mohamed.kamel@company.com.eg,Giza Movers,Alexandria,Customs,,2026-11-26
+Ali El-Sayed,+201597874413,ali.elsayed@company.com.eg,Tanta Traders,Alexandria,Air,907.57,2026-11-05
+Hoda Rashad,+201138786519,hoda.rashad@gmail.com,Tanta Traders,Aswan,Road,1236.1,2026-11-09
+Dina Fathy,+201598015742,dina.fathy@company.com.eg,Giza Movers,Port Said,Air,661.45,2026-11-19
+Mona Mostafa,+201024315756,mona.mostafa@yahoo.com,Aswan Air Cargo,Alexandria,Air,907.22,2026-12-07
+Nour Abdelaziz,+201212789012,nour.abdelaziz@yahoo.com,Tanta Traders,Tanta,Customs,903.75,2026-12-02
+Mahmoud Rashad,+201023717149,mahmoud.rashad@gmail.com,Aswan Air Cargo,Damietta,Air,,2026-11-18
+Mahmoud Sami,+201014027481,mahmoud.sami@company.com.eg,Tanta Traders,Alexandria,Sea,1854.28,2026-12-06
+Youssef Mostafa,+201162972106,youssef.mostafa@gmail.com,Tanta Traders,Aswan,Air,1892.19,2026-12-05
+Hoda El-Sayed,+201591331480,hoda.elsayed@gmail.com,Mansoura Express,Alexandria,Road,559.43,2026-11-19
+Nour Abdelaziz,+201516627202,nour.abdelaziz@yahoo.com,Tanta Traders,Tanta,Customs,1072.37,2026-11-29
+Mahmoud Fouad,+201003262217,mahmoud.fouad@gmail.com,Red Sea Shipping,Alexandria,Sea,,2026-12-03
+Ali Kamel,+201299024463,ali.kamel@yahoo.com,Tanta Traders,Giza,Road,1972.53,2026-12-11
+Sara Fathy,+201505164810,sara.fathy@yahoo.com,Giza Movers,Giza,Air,761.87,2026-12-01
+Dina Ibrahim,+201219649782,dina.ibrahim@company.com.eg,Aswan Air Cargo,Damietta,Customs,861.36,2026-11-26
+Dina Fathy,+201551027930,dina.fathy@company.com.eg,Red Sea Shipping,Suez,Air,845.26,2026-12-10
+Mohamed Sami,+201514689317,mohamed.sami@company.com.eg,Aswan Air Cargo,Giza,Customs,2198.91,2026-12-01
+Ahmed Fathy,+201145633926,ahmed.fathy@company.com.eg,Delta Logistics,Tanta,Air,700.34,2026-11-07
+Dina Fathy,+201057161327,dina.fathy@yahoo.com,Mansoura Express,Damietta,Customs,489.55,2026-11-13
+Mohamed Hassan,+201582908386,mohamed.hassan@company.com.eg,Delta Logistics,Cairo,Customs,587.64,2026-11-02
+Rana Fathy,+201117847840,rana.fathy@yahoo.com,Tanta Traders,Tanta,Sea,2147.21,2026-12-06
+Khaled Fouad,+201065725989,khaled.fouad@company.com.eg,Alex Trans,Cairo,Customs,,2026-11-14
+Ali Ibrahim,+201176683868,ali.ibrahim@company.com.eg,Giza Movers,Aswan,Sea,2399.35,2026-11-02
+Sara Sami,+201068236019,sara.sami@yahoo.com,Giza Movers,Suez,Air,107.66,2026-11-06
+Mona Ibrahim,+201577863845,mona.ibrahim@company.com.eg,Alex Trans,Port Said,Sea,1938.78,2026-11-03
+Nour Mostafa,+201070907354,nour.mostafa@company.com.eg,Aswan Air Cargo,Suez,Road,925.32,2026-11-28
+Sara Mostafa,+201519918284,sara.mostafa@gmail.com,Tanta Traders,Giza,Sea,1907.0,2026-12-05
+Youssef Hassan,+201583589600,youssef.hassan@yahoo.com,Giza Movers,Port Said,Customs,562.53,2026-11-11
+Ahmed Fouad,+201195316323,ahmed.fouad@gmail.com,Nile Freight,Port Said,Sea,2049.55,2026-11-26
+Nour Mostafa,+201062495476,nour.mostafa@yahoo.com,Nile Freight,Damietta,Road,98.82,2026-11-15
+Khaled Fathy,+201266017105,khaled.fathy@yahoo.com,Alex Trans,Damietta,Road,2183.68,2026-12-01
+Khaled Hassan,+201099723034,khaled.hassan@gmail.com,Nile Freight,Suez,Customs,1222.26,2026-11-28
+Mohamed Kamel,+201261048734,mohamed.kamel@gmail.com,Red Sea Shipping,Cairo,Sea,1411.34,2026-12-09
+Dina Kamel,+201504260601,dina.kamel@yahoo.com,Nile Freight,Cairo,Customs,431.12,2026-11-16
+Rana Fathy,+201043133473,rana.fathy@company.com.eg,Aswan Air Cargo,Tanta,Sea,520.7,2026-11-10
+Sara El-Sayed,+201095957268,sara.elsayed@gmail.com,Red Sea Shipping,Port Said,Customs,1131.5,2026-12-04
+Mahmoud Rashad,+201286423754,mahmoud.rashad@company.com.eg,Red Sea Shipping,Alexandria,Sea,861.53,2026-11-05
+Ali Rashad,+201551924752,ali.rashad@company.com.eg,Cairo Cargo,Cairo,Customs,484.07,2026-12-08
+Youssef Fouad,+201214595976,youssef.fouad@company.com.eg,Delta Logistics,Suez,Air,1436.92,2026-11-07
+Ahmed Sami,+201167872755,ahmed.sami@company.com.eg,Mansoura Express,Aswan,Sea,904.09,2026-11-09
+Youssef Abdelaziz,+201558662242,youssef.abdelaziz@gmail.com,Suez Lines,Suez,Customs,462.2,2026-12-02
+Mona Sami,+201247292440,mona.sami@company.com.eg,Tanta Traders,Alexandria,Road,662.11,2026-11-06
+Mona Abdelaziz,+201109107956,mona.abdelaziz@gmail.com,Suez Lines,Giza,Road,2097.11,2026-11-13
+Khaled Mostafa,+201549016628,khaled.mostafa@company.com.eg,Tanta Traders,Cairo,Road,1623.62,2026-11-15
+Dina Abdelaziz,+201240297415,dina.abdelaziz@gmail.com,Cairo Cargo,Giza,Air,191.42,2026-12-05
+Youssef El-Sayed,+201064931571,youssef.elsayed@yahoo.com,Mansoura Express,Giza,Air,1995.6,2026-11-28
+Rana Fouad,+201267034550,rana.fouad@gmail.com,Cairo Cargo,Cairo,Customs,1218.68,2026-11-25
+Mahmoud Abdelaziz,+201595400029,mahmoud.abdelaziz@gmail.com,Giza Movers,Aswan,Customs,1583.2,2026-11-21
+Dina Ibrahim,+201092438139,dina.ibrahim@gmail.com,Cairo Cargo,Alexandria,Sea,820.32,2026-11-22
+Ahmed Rashad,+201042932915,ahmed.rashad@company.com.eg,Red Sea Shipping,Cairo,Sea,1265.13,2026-11-18
+Youssef Mostafa,+201120508739,youssef.mostafa@gmail.com,Aswan Air Cargo,Port Said,Sea,1972.58,2026-12-10
+Ali El-Sayed,+201584731553,ali.elsayed@gmail.com,Giza Movers,Giza,Sea,1354.44,2026-12-10
+Ahmed Abdelaziz,+201171769052,ahmed.abdelaziz@company.com.eg,Delta Logistics,Cairo,Air,1830.62,2026-11-11
+Nour El-Sayed,+201514027919,nour.elsayed@yahoo.com,Giza Movers,Alexandria,Customs,1046.97,2026-11-19
+Nour El-Sayed,+201029728001,nour.elsayed@company.com.eg,Alex Trans,Aswan,Sea,,2026-11-15
+Mahmoud Fouad,+201138016140,mahmoud.fouad@company.com.eg,Red Sea Shipping,Giza,Customs,1346.96,2026-11-27
+Sara Ibrahim,+201064240609,sara.ibrahim@company.com.eg,Mansoura Express,Aswan,Customs,407.87,2026-12-04
+Youssef Sami,+201127638372,youssef.sami@yahoo.com,Alex Trans,Cairo,Sea,,2026-11-27
+Khaled El-Sayed,+201257066998,khaled.elsayed@gmail.com,Giza Movers,Suez,Road,794.67,2026-11-01
+Mona Rashad,+201267872477,mona.rashad@gmail.com,Giza Movers,Suez,Customs,110.73,2026-11-06
+Sara Fathy,+201512283923,sara.fathy@company.com.eg,Giza Movers,Alexandria,Sea,2112.56,2026-11-07
+Ali Rashad,+201054898767,ali.rashad@yahoo.com,Aswan Air Cargo,Tanta,Road,1265.93,2026-11-05
+Mona Mostafa,+201256723695,mona.mostafa@yahoo.com,Aswan Air Cargo,Alexandria,Sea,1661.77,2026-11-17
+Hoda Sami,+201535160521,hoda.sami@yahoo.com,Tanta Traders,Giza,Sea,2251.47,2026-12-03
+Dina Ibrahim,+201583840536,dina.ibrahim@gmail.com,Delta Logistics,Suez,Air,564.9,2026-11-01
+Ali Kamel,+201084153595,ali.kamel@company.com.eg,Tanta Traders,Port Said,Road,827.9,2026-11-03
+Mona Fathy,+201117393318,mona.fathy@company.com.eg,Cairo Cargo,Suez,Sea,15.03,2026-11-18
+Youssef Abdelaziz,+201163019407,youssef.abdelaziz@company.com.eg,Tanta Traders,Tanta,Sea,1386.28,2026-11-20
+Hoda Abdelaziz,+201040921177,hoda.abdelaziz@company.com.eg,Giza Movers,Damietta,Road,2002.08,2026-11-04
+Youssef Fouad,+201125292309,youssef.fouad@gmail.com,Cairo Cargo,Alexandria,Customs,903.1,2026-11-20
+Khaled Rashad,+201269457955,khaled.rashad@company.com.eg,Alex Trans,Aswan,Air,2020.1,2026-12-11
+Mohamed Ibrahim,+201136636094,mohamed.ibrahim@company.com.eg,Mansoura Express,Tanta,Road,1816.95,2026-11-01
+Mohamed El-Sayed,+201562303785,mohamed.elsayed@yahoo.com,Nile Freight,Cairo,Air,1106.54,2026-12-03
+Khaled El-Sayed,+201294779879,khaled.elsayed@yahoo.com,Tanta Traders,Damietta,Sea,1634.67,2026-11-24
+Hoda Fouad,+201204511034,hoda.fouad@yahoo.com,Red Sea Shipping,Damietta,Customs,1361.15,2026-11-01
+Mohamed Hassan,+201129950041,mohamed.hassan@gmail.com,Cairo Cargo,Suez,Road,1739.96,2026-11-26
+Mahmoud Mostafa,+201050486340,mahmoud.mostafa@gmail.com,Nile Freight,Suez,Road,1899.96,2026-11-24
+Mahmoud Fouad,+201531011847,mahmoud.fouad@company.com.eg,Tanta Traders,Suez,Sea,1472.87,2026-11-02
+Mona Mostafa,+201249624291,mona.mostafa@gmail.com,Aswan Air Cargo,Alexandria,Road,915.95,2026-11-25
+Sara Kamel,+201128094683,sara.kamel@gmail.com,Aswan Air Cargo,Alexandria,Road,843.2,2026-11-14
+Mona Ibrahim,+201179266661,mona.ibrahim@gmail.com,Tanta Traders,Cairo,Air,859.28,2026-11-13
+Ahmed Ibrahim,+201237513697,ahmed.ibrahim@yahoo.com,Delta Logistics,Aswan,Road,1747.65,2026-11-06
+Mona Fouad,+201043243794,mona.fouad@gmail.com,Nile Freight,Cairo,Air,1819.79,2026-12-10
+Mahmoud Hassan,+201520513302,mahmoud.hassan@yahoo.com,Cairo Cargo,Giza,Road,1811.84,2026-12-11
+Mona Sami,+201274293634,mona.sami@yahoo.com,Giza Movers,Cairo,Customs,2154.67,2026-11-20
+Youssef Abdelaziz,+201511817322,youssef.abdelaziz@company.com.eg,Aswan Air Cargo,Port Said,Sea,1337.34,2026-11-20
+Rana El-Sayed,+201044465839,rana.elsayed@gmail.com,Giza Movers,Port Said,Sea,340.44,2026-12-04
+Hoda El-Sayed,+201520395348,hoda.elsayed@yahoo.com,Tanta Traders,Alexandria,Road,695.28,2026-12-06
+Hoda Abdelaziz,+201505014481,hoda.abdelaziz@company.com.eg,Tanta Traders,Giza,Customs,620.53,2026-12-07
+Hoda Mostafa,+201194480507,hoda.mostafa@gmail.com,Giza Movers,Suez,Customs,1466.26,2026-11-03
+Mahmoud Sami,+201089640963,mahmoud.sami@yahoo.com,Cairo Cargo,Aswan,Sea,535.0,2026-11-12
+Mona Mostafa,+201555312747,mona.mostafa@gmail.com,Alex Trans,Alexandria,Sea,1544.51,2026-11-07
+Dina Fathy,+201165494726,dina.fathy@yahoo.com,Red Sea Shipping,Cairo,Customs,2185.36,2026-11-27
+Mohamed Fathy,+201244734353,mohamed.fathy@yahoo.com,Suez Lines,Suez,Air,519.21,2026-11-28
+Dina Kamel,+201537919972,dina.kamel@gmail.com,Red Sea Shipping,Alexandria,Air,1644.31,2026-11-18
+Mohamed Ibrahim,+201531998182,mohamed.ibrahim@yahoo.com,Cairo Cargo,Giza,Air,958.54,2026-11-30
+Hoda Kamel,+201055442259,hoda.kamel@company.com.eg,Nile Freight,Aswan,Air,830.66,2026-11-28
+Mohamed Ibrahim,+201120689017,mohamed.ibrahim@yahoo.com,Mansoura Express,Alexandria,Sea,811.27,2026-12-11
+Hoda Hassan,+201297575155,hoda.hassan@company.com.eg,Suez Lines,Aswan,Customs,1790.37,2026-12-11
+Khaled Mostafa,+201573242590,khaled.mostafa@yahoo.com,Tanta Traders,Damietta,Customs,1562.24,2026-11-29
+Dina Ibrahim,+201140554050,dina.ibrahim@company.com.eg,Suez Lines,Damietta,Road,1499.51,2026-11-19
+Dina Kamel,+201014507104,dina.kamel@gmail.com,Red Sea Shipping,Cairo,Sea,2142.34,2026-12-07
+Ahmed Fathy,+201237164975,ahmed.fathy@gmail.com,Suez Lines,Alexandria,Customs,356.38,2026-11-23
+Ahmed Kamel,+201594379303,ahmed.kamel@yahoo.com,Nile Freight,Giza,Sea,49.6,2026-11-05
+Ahmed Kamel,+201057420558,ahmed.kamel@gmail.com,Alex Trans,Aswan,Customs,,2026-11-20
+Ali Kamel,+201142110217,ali.kamel@company.com.eg,Mansoura Express,Giza,Sea,1925.4,2026-11-15
+Dina Kamel,+201514614184,dina.kamel@gmail.com,Red Sea Shipping,Cairo,Road,2315.12,2026-11-21
+Mohamed Abdelaziz,+201283041913,mohamed.abdelaziz@company.com.eg,Cairo Cargo,Alexandria,Air,2287.55,2026-11-30
+Nour Kamel,+201208665760,nour.kamel@yahoo.com,Mansoura Express,Tanta,Air,1265.95,2026-12-11
+Ahmed Hassan,+201205209443,ahmed.hassan@company.com.eg,Cairo Cargo,Port Said,Air,1407.2,2026-11-28
+Khaled Fouad,+201104304797,khaled.fouad@gmail.com,Delta Logistics,Damietta,Air,1398.56,2026-11-29
+Rana Hassan,+201174055655,rana.hassan@yahoo.com,Alex Trans,Suez,Customs,2202.78,2026-12-07
+Ali Kamel,+201553883536,ali.kamel@yahoo.com,Red Sea Shipping,Tanta,Air,1224.0,2026-11-28
+Youssef Kamel,+201588042798,youssef.kamel@company.com.eg,Alex Trans,Port Said,Sea,1676.01,2026-11-15
+Sara Ibrahim,+201540895522,sara.ibrahim@yahoo.com,Giza Movers,Suez,Customs,1829.29,2026-11-08
+Sara Sami,+201085137884,sara.sami@yahoo.com,Tanta Traders,Cairo,Road,542.52,2026-11-26
+Dina Sami,+201599266701,dina.sami@yahoo.com,Aswan Air Cargo,Damietta,Sea,1508.02,2026-11-01
+Hoda Fouad,+201525102783,hoda.fouad@company.com.eg,Cairo Cargo,Damietta,Road,1995.28,2026-11-11
+Rana Hassan,+201236459842,rana.hassan@yahoo.com,Alex Trans,Damietta,Sea,1201.23,2026-12-11
+Nour Mostafa,+201524371091,nour.mostafa@gmail.com,Aswan Air Cargo,Alexandria,Road,1108.93,2026-12-04
+Khaled Mostafa,+201062280861,khaled.mostafa@gmail.com,Aswan Air Cargo,Cairo,Customs,1531.55,2026-12-11
+Nour Hassan,+201527717908,nour.hassan@yahoo.com,Tanta Traders,Damietta,Air,399.24,2026-11-04
+Mohamed Kamel,+201133803633,mohamed.kamel@company.com.eg,Nile Freight,Suez,Road,1148.77,2026-11-16
+Sara Rashad,+201598526686,sara.rashad@gmail.com,Aswan Air Cargo,Tanta,Customs,958.62,2026-11-18
+Mona Fouad,+201043691778,mona.fouad@gmail.com,Nile Freight,Giza,Road,2353.71,2026-11-21
+Mona Hassan,+201590552685,mona.hassan@company.com.eg,Cairo Cargo,Suez,Sea,2042.66,2026-11-28
+Rana Rashad,+201029832289,rana.rashad@gmail.com,Alex Trans,Cairo,Air,117.2,2026-11-12
+Mahmoud Kamel,+201120201397,mahmoud.kamel@yahoo.com,Nile Freight,Alexandria,Sea,,2026-11-29
+Dina Fathy,+201042244753,dina.fathy@company.com.eg,Tanta Traders,Cairo,Road,90.49,2026-11-09
+Mohamed Fathy,+201052273148,mohamed.fathy@company.com.eg,Delta Logistics,Tanta,Sea,993.43,2026-11-10
+Khaled Ibrahim,+201047171302,khaled.ibrahim@gmail.com,Delta Logistics,Tanta,Customs,1075.9,2026-11-13
+Hoda Kamel,+201593169349,hoda.kamel@yahoo.com,Alex Trans,Damietta,Sea,1139.07,2026-11-29
+Youssef Mostafa,+201142810980,youssef.mostafa@yahoo.com,Alex Trans,Tanta,Air,615.55,2026-11-24
+Mahmoud Abdelaziz,+201185764514,mahmoud.abdelaziz@yahoo.com,Mansoura Express,Alexandria,Road,503.81,2026-11-13
+Hoda Abdelaziz,+201269318043,hoda.abdelaziz@company.com.eg,Aswan Air Cargo,Alexandria,Sea,843.59,2026-11-14
+Mahmoud Hassan,+201220919833,mahmoud.hassan@company.com.eg,Red Sea Shipping,Alexandria,Sea,1578.32,2026-12-11
+Sara Rashad,+201206914017,sara.rashad@company.com.eg,Delta Logistics,Giza,Air,678.99,2026-11-03
+Sara Hassan,+201256421463,sara.hassan@company.com.eg,Mansoura Express,Suez,Road,2006.82,2026-11-09
+Youssef El-Sayed,+201087917675,youssef.elsayed@yahoo.com,Mansoura Express,Tanta,Sea,80.4,2026-12-03
+Hoda El-Sayed,+201139218531,hoda.elsayed@yahoo.com,Nile Freight,Aswan,Air,2183.62,2026-11-21
+Dina Ibrahim,+201508286341,dina.ibrahim@company.com.eg,Cairo Cargo,Cairo,Sea,1177.51,2026-11-30
+Hoda Fouad,+201267745532,hoda.fouad@gmail.com,Delta Logistics,Aswan,Road,2018.53,2026-11-11
+Youssef Hassan,+201177011370,youssef.hassan@yahoo.com,Giza Movers,Giza,Sea,493.42,2026-11-28
+Youssef Rashad,+201269804055,youssef.rashad@gmail.com,Tanta Traders,Damietta,Customs,1766.47,2026-11-15
+Mohamed Mostafa,+201002544575,mohamed.mostafa@gmail.com,Delta Logistics,Cairo,Sea,125.26,2026-12-02
+Mohamed Kamel,+201583382197,mohamed.kamel@company.com.eg,Alex Trans,Tanta,Air,285.15,2026-12-03
+Mohamed Kamel,+201545284391,mohamed.kamel@yahoo.com,Red Sea Shipping,Tanta,Customs,1612.42,2026-11-01
+Mahmoud Ibrahim,+201299400227,mahmoud.ibrahim@gmail.com,Delta Logistics,Aswan,Customs,332.39,2026-11-17
+Ali Rashad,+201134473851,ali.rashad@gmail.com,Nile Freight,Aswan,Sea,1060.05,2026-11-02
+Mahmoud Abdelaziz,+201111799332,mahmoud.abdelaziz@gmail.com,Aswan Air Cargo,Giza,Customs,976.75,2026-12-05
+Mahmoud Rashad,+201024189180,mahmoud.rashad@yahoo.com,Nile Freight,Alexandria,Air,1231.38,2026-11-05
+Ahmed Fathy,+201257108629,ahmed.fathy@gmail.com,Delta Logistics,Giza,Sea,1916.57,2026-11-08
+Dina Abdelaziz,+201256635094,dina.abdelaziz@company.com.eg,Alex Trans,Cairo,Sea,239.89,2026-12-10
+Mohamed Ibrahim,+201297586902,mohamed.ibrahim@yahoo.com,Delta Logistics,Giza,Sea,2141.79,2026-11-04
+Sara Sami,+201534294629,sara.sami@gmail.com,Nile Freight,Suez,Customs,923.84,2026-11-03
+Rana Mostafa,+201229974643,rana.mostafa@yahoo.com,Alex Trans,Giza,Customs,1370.97,2026-11-24
+Khaled El-Sayed,+201544167537,khaled.elsayed@company.com.eg,Alex Trans,Port Said,Customs,1485.45,2026-12-07
+Khaled Kamel,+201084155194,khaled.kamel@company.com.eg,Aswan Air Cargo,Giza,Air,1672.36,2026-11-15
+Mahmoud Rashad,+201112800842,mahmoud.rashad@gmail.com,Delta Logistics,Aswan,Road,366.24,2026-12-09
+Dina Sami,+201170334104,dina.sami@company.com.eg,Tanta Traders,Aswan,Air,2177.72,2026-11-21
+Dina El-Sayed,+201294001685,dina.elsayed@yahoo.com,Nile Freight,Giza,Road,212.23,2026-11-24
+Dina Abdelaziz,+201038138763,dina.abdelaziz@gmail.com,Giza Movers,Cairo,Road,963.05,2026-11-08
+Khaled Sami,+201510289508,khaled.sami@company.com.eg,Aswan Air Cargo,Damietta,Sea,196.04,2026-11-21
+Mona Sami,+201066361495,mona.sami@gmail.com,Mansoura Express,Giza,Sea,2083.08,2026-11-17
+Nour Sami,+201526023873,nour.sami@yahoo.com,Mansoura Express,Suez,Sea,183.28,2026-12-07
+Ahmed Ibrahim,+201589546138,ahmed.ibrahim@yahoo.com,Alex Trans,Tanta,Sea,,2026-12-01
+Mohamed Sami,+201125083131,mohamed.sami@gmail.com,Tanta Traders,Tanta,Road,316.2,2026-11-07
+Nour Rashad,+201024098464,nour.rashad@gmail.com,Delta Logistics,Alexandria,Sea,147.52,2026-11-27
+Mahmoud Fathy,+201242130552,mahmoud.fathy@gmail.com,Nile Freight,Giza,Sea,2175.17,2026-12-11
+Sara Rashad,+201103510885,sara.rashad@yahoo.com,Alex Trans,Port Said,Customs,1472.32,2026-11-17
+Mahmoud El-Sayed,+201265106087,mahmoud.elsayed@company.com.eg,Mansoura Express,Cairo,Sea,362.46,2026-12-08
+Ahmed Rashad,+201194080667,ahmed.rashad@yahoo.com,Alex Trans,Aswan,Customs,2393.2,2026-11-27
+Sara Rashad,+201142069901,sara.rashad@company.com.eg,Cairo Cargo,Aswan,Sea,1430.28,2026-12-05
+Ali Abdelaziz,+201270262953,ali.abdelaziz@company.com.eg,Suez Lines,Damietta,Sea,560.54,2026-11-18
+Nour Rashad,+201099988413,nour.rashad@company.com.eg,Suez Lines,Suez,Customs,1053.19,2026-11-02
+Mahmoud Mostafa,+201586669955,mahmoud.mostafa@yahoo.com,Cairo Cargo,Alexandria,Sea,720.63,2026-11-02
+Ali Fouad,+201285832390,ali.fouad@gmail.com,Alex Trans,Tanta,Sea,,2026-11-25
+Mona El-Sayed,+201570697905,mona.elsayed@company.com.eg,Nile Freight,Giza,Road,1677.9,2026-12-11
+Rana Kamel,+201544047697,rana.kamel@gmail.com,Aswan Air Cargo,Alexandria,Road,1502.19,2026-11-24
+Hoda Rashad,+201037242997,hoda.rashad@yahoo.com,Nile Freight,Cairo,Sea,98.66,2026-11-17
+Youssef Mostafa,+201081213071,youssef.mostafa@yahoo.com,Red Sea Shipping,Cairo,Sea,764.56,2026-11-21
+Youssef El-Sayed,+201068001354,youssef.elsayed@yahoo.com,Alex Trans,Suez,Air,1368.47,2026-11-23
+Mona Rashad,+201189293954,mona.rashad@gmail.com,Cairo Cargo,Suez,Air,376.73,2026-12-03
+Ahmed Ibrahim,+201507576034,ahmed.ibrahim@company.com.eg,Alex Trans,Aswan,Air,1043.01,2026-11-24
+Sara Sami,+201179873284,sara.sami@gmail.com,Mansoura Express,Port Said,Air,1320.85,2026-11-29
+Nour Mostafa,+201589161187,nour.mostafa@yahoo.com,Red Sea Shipping,Suez,Air,1999.02,2026-11-15
+Mona Abdelaziz,+201109832146,mona.abdelaziz@gmail.com,Delta Logistics,Damietta,Customs,,2026-11-29
+Sara Fouad,+201538223931,sara.fouad@gmail.com,Mansoura Express,Giza,Air,1441.3,2026-11-22
+Sara Fathy,+201280921916,sara.fathy@gmail.com,Suez Lines,Cairo,Air,1107.15,2026-11-17
+Ahmed Fathy,+201227191027,ahmed.fathy@gmail.com,Aswan Air Cargo,Port Said,Road,487.22,2026-12-06
+Sara Mostafa,+201565082823,sara.mostafa@company.com.eg,Mansoura Express,Suez,Customs,186.0,2026-11-01
+Youssef Kamel,+201172196311,youssef.kamel@yahoo.com,Delta Logistics,Aswan,Sea,1671.41,2026-11-06
+Khaled Sami,+201143166519,khaled.sami@company.com.eg,Suez Lines,Aswan,Sea,1698.18,2026-12-11
+Sara Mostafa,+201077024064,sara.mostafa@company.com.eg,Delta Logistics,Giza,Air,2104.49,2026-11-25
+Ahmed Rashad,+201268572435,ahmed.rashad@gmail.com,Delta Logistics,Tanta,Sea,1210.2,2026-11-14
+Youssef Kamel,+201095858711,youssef.kamel@yahoo.com,Aswan Air Cargo,Tanta,Sea,398.14,2026-11-25
+Youssef Fathy,+201180104566,youssef.fathy@company.com.eg,Mansoura Express,Cairo,Customs,311.09,2026-11-13
+Mona Ibrahim,+201567836225,mona.ibrahim@yahoo.com,Red Sea Shipping,Aswan,Customs,1708.29,2026-11-08
+Nour Sami,+201277303873,nour.sami@gmail.com,Suez Lines,Alexandria,Road,254.92,2026-12-01
+Khaled Rashad,+201033496117,khaled.rashad@yahoo.com,Aswan Air Cargo,Alexandria,Sea,351.04,2026-11-26
+Mona Rashad,+201101512693,mona.rashad@yahoo.com,Aswan Air Cargo,Tanta,Air,405.49,2026-11-30
+Youssef Mostafa,+201255837697,youssef.mostafa@yahoo.com,Mansoura Express,Suez,Sea,1222.42,2026-11-28
+Dina Hassan,+201085764539,dina.hassan@yahoo.com,Delta Logistics,Damietta,Customs,84.8,2026-11-08
+Ali Fouad,+201205483540,ali.fouad@company.com.eg,Tanta Traders,Port Said,Road,1846.74,2026-12-04
+Ahmed Abdelaziz,+201542604499,ahmed.abdelaziz@company.com.eg,Alex Trans,Suez,Sea,1676.22,2026-11-07
+Hoda Fouad,+201054839667,hoda.fouad@yahoo.com,Cairo Cargo,Damietta,Sea,2391.74,2026-11-19
+Ali Abdelaziz,+201509293576,ali.abdelaziz@company.com.eg,Mansoura Express,Port Said,Sea,788.63,2026-11-02
+Mohamed El-Sayed,+201188669184,mohamed.elsayed@gmail.com,Tanta Traders,Port Said,Air,1407.66,2026-11-17
+Sara Ibrahim,+201118331238,sara.ibrahim@company.com.eg,Alex Trans,Alexandria,Customs,281.42,2026-11-12
+Nour Abdelaziz,+201553139453,nour.abdelaziz@gmail.com,Aswan Air Cargo,Aswan,Road,2052.3,2026-11-08
+Ahmed Fouad,+201562855482,ahmed.fouad@company.com.eg,Delta Logistics,Aswan,Customs,888.58,2026-12-06
+Youssef El-Sayed,+201037501474,youssef.elsayed@company.com.eg,Alex Trans,Giza,Sea,680.18,2026-11-20
+Rana Sami,+201563878887,rana.sami@company.com.eg,Red Sea Shipping,Suez,Road,1616.23,2026-12-10
+Mona Sami,+201546153822,mona.sami@company.com.eg,Red Sea Shipping,Port Said,Customs,1859.03,2026-11-16
+Ali Sami,+201234869902,ali.sami@yahoo.com,Suez Lines,Tanta,Customs,,2026-11-25
+Nour Abdelaziz,+201561139163,nour.abdelaziz@yahoo.com,Cairo Cargo,Tanta,Air,459.28,2026-11-18
+Dina El-Sayed,+201562493407,dina.elsayed@yahoo.com,Tanta Traders,Port Said,Road,1685.9,2026-11-15
+Mohamed Ibrahim,+201057144924,mohamed.ibrahim@company.com.eg,Alex Trans,Giza,Road,1408.54,2026-11-27
+Ali Fathy,+201086514530,ali.fathy@gmail.com,Red Sea Shipping,Port Said,Road,1397.14,2026-11-04
+Mohamed El-Sayed,+201289329947,mohamed.elsayed@yahoo.com,Alex Trans,Tanta,Sea,11.36,2026-11-30
+Rana Kamel,+201505265632,rana.kamel@gmail.com,Alex Trans,Suez,Air,1134.11,2026-11-14
+Ali El-Sayed,+201192986700,ali.elsayed@yahoo.com,Delta Logistics,Port Said,Road,1524.66,2026-12-02
+Ahmed Fouad,+201290206036,ahmed.fouad@gmail.com,Nile Freight,Alexandria,Customs,1878.98,2026-11-30
+Nour Hassan,+201046736219,nour.hassan@company.com.eg,Alex Trans,Cairo,Sea,1493.22,2026-11-26
+Khaled Mostafa,+201578782924,khaled.mostafa@company.com.eg,Tanta Traders,Port Said,Sea,871.78,2026-11-24
+Ahmed Sami,+201253724223,ahmed.sami@company.com.eg,Alex Trans,Alexandria,Sea,1438.18,2026-11-22
+Rana Mostafa,+201176515273,rana.mostafa@yahoo.com,Suez Lines,Cairo,Road,69.4,2026-11-23
+Dina Fouad,+201256366548,dina.fouad@yahoo.com,Alex Trans,Port Said,Sea,1202.73,2026-11-23
+Sara Abdelaziz,+201028341541,sara.abdelaziz@yahoo.com,Cairo Cargo,Alexandria,Road,571.0,2026-12-02
+Nour Rashad,+201166744627,nour.rashad@company.com.eg,Tanta Traders,Alexandria,Road,594.17,2026-11-14
+Mahmoud Abdelaziz,+201145829711,mahmoud.abdelaziz@yahoo.com,Cairo Cargo,Cairo,Road,1450.32,2026-11-10
+Dina Abdelaziz,+201233435459,dina.abdelaziz@gmail.com,Delta Logistics,Giza,Air,2384.71,2026-11-12
+Ali Fouad,+201180358716,ali.fouad@yahoo.com,Nile Freight,Port Said,Customs,1085.83,2026-12-01
+Ali Kamel,+201252990420,ali.kamel@gmail.com,Alex Trans,Suez,Customs,1817.67,2026-11-09
+Mohamed Kamel,+201540276283,mohamed.kamel@company.com.eg,Red Sea Shipping,Port Said,Air,43.56,2026-12-02
+Ali Mostafa,+201057389799,ali.mostafa@company.com.eg,Cairo Cargo,Port Said,Sea,2091.12,2026-11-08
+Nour Fathy,+201120597706,nour.fathy@gmail.com,Delta Logistics,Aswan,Sea,1664.05,2026-12-07
+Sara Hassan,+201000754080,sara.hassan@gmail.com,Giza Movers,Aswan,Customs,970.56,2026-11-06
+Dina Sami,+201236024177,dina.sami@yahoo.com,Mansoura Express,Tanta,Air,841.69,2026-11-30
+Dina Mostafa,+201216489754,dina.mostafa@gmail.com,Mansoura Express,Suez,Customs,582.87,2026-11-04
+Mona Mostafa,+201129000260,mona.mostafa@gmail.com,Delta Logistics,Cairo,Customs,1926.17,2026-11-10
+Hoda Rashad,+201231121363,hoda.rashad@company.com.eg,Nile Freight,Suez,Sea,1408.61,2026-11-11
+Khaled El-Sayed,+201253897761,khaled.elsayed@company.com.eg,Giza Movers,Alexandria,Sea,2198.79,2026-11-04
+Ahmed Fathy,+201069604810,ahmed.fathy@company.com.eg,Suez Lines,Alexandria,Road,182.41,2026-11-10
+Ahmed Ibrahim,+201590056774,ahmed.ibrahim@yahoo.com,Aswan Air Cargo,Cairo,Customs,680.72,2026-12-11
+Mohamed Ibrahim,+201242093780,mohamed.ibrahim@gmail.com,Alex Trans,Alexandria,Sea,256.97,2026-11-25
+Nour Rashad,+201286334094,nour.rashad@company.com.eg,Giza Movers,Tanta,Sea,864.49,2026-11-26
+Sara Abdelaziz,+201596305418,sara.abdelaziz@yahoo.com,Red Sea Shipping,Alexandria,Sea,1764.44,2026-11-26
+Hoda Fathy,+201579432283,hoda.fathy@gmail.com,Alex Trans,Damietta,Road,1054.45,2026-11-23
+Hoda Rashad,+201575641751,hoda.rashad@company.com.eg,Suez Lines,Aswan,Customs,79.85,2026-11-13
+Mona Sami,+201507400101,mona.sami@gmail.com,Tanta Traders,Suez,Air,1978.76,2026-12-05
+Sara Mostafa,+201107637388,sara.mostafa@gmail.com,Suez Lines,Alexandria,Road,1209.53,2026-11-19
+Dina Kamel,+201080074787,dina.kamel@gmail.com,Cairo Cargo,Tanta,Air,1332.43,2026-11-16
+Youssef El-Sayed,+201040090238,youssef.elsayed@gmail.com,Red Sea Shipping,Suez,Customs,1567.74,2026-11-13
+Sara Fathy,+201513646682,sara.fathy@company.com.eg,Nile Freight,Damietta,Road,2218.55,2026-11-29
+Sara Sami,+201102771354,sara.sami@yahoo.com,Alex Trans,Aswan,Sea,912.47,2026-11-27
+Mahmoud Fouad,+201584072642,mahmoud.fouad@yahoo.com,Alex Trans,Aswan,Sea,,2026-12-06
+Mona Fouad,+201069590466,mona.fouad@yahoo.com,Suez Lines,Tanta,Road,629.56,2026-11-02
+Mahmoud Mostafa,+201598090444,mahmoud.mostafa@gmail.com,Cairo Cargo,Giza,Air,2031.46,2026-12-04
+Ali Fouad,+201167112875,ali.fouad@company.com.eg,Delta Logistics,Damietta,Air,265.17,2026-11-02
+Mahmoud Fouad,+201000258933,mahmoud.fouad@yahoo.com,Aswan Air Cargo,Damietta,Road,2316.2,2026-12-09
+Ali Sami,+201115564855,ali.sami@gmail.com,Giza Movers,Alexandria,Air,162.01,2026-11-04
+Youssef Mostafa,+201160119994,youssef.mostafa@yahoo.com,Tanta Traders,Aswan,Customs,457.85,2026-12-07
+Khaled El-Sayed,+201153497080,khaled.elsayed@company.com.eg,Aswan Air Cargo,Damietta,Road,14.61,2026-11-09
+Ahmed Rashad,+201101228958,ahmed.rashad@company.com.eg,Delta Logistics,Cairo,Air,568.82,2026-11-24
+Mohamed Kamel,+201138442633,mohamed.kamel@gmail.com,Red Sea Shipping,Giza,Customs,2346.66,2026-12-03
+Ali Sami,+201557729550,ali.sami@company.com.eg,Tanta Traders,Suez,Air,1517.34,2026-11-21
+Mohamed Hassan,+201000537251,mohamed.hassan@company.com.eg,Alex Trans,Aswan,Sea,1984.44,2026-11-18
+Khaled Rashad,+201573473869,khaled.rashad@company.com.eg,Nile Freight,Suez,Sea,1467.36,2026-11-12
+Mahmoud El-Sayed,+201549667308,mahmoud.elsayed@gmail.com,Aswan Air Cargo,Aswan,Road,625.91,2026-11-04
+Khaled Hassan,+201180367782,khaled.hassan@company.com.eg,Giza Movers,Damietta,Sea,,2026-12-11
+Hoda Rashad,+201042014981,hoda.rashad@company.com.eg,Giza Movers,Cairo,Sea,444.55,2026-12-07
+Nour Hassan,+201528940181,nour.hassan@gmail.com,Delta Logistics,Damietta,Customs,2191.87,2026-11-19
+Mona Ibrahim,+201203036924,mona.ibrahim@company.com.eg,Giza Movers,Tanta,Road,112.13,2026-11-16
+Rana Fathy,+201500723863,rana.fathy@yahoo.com,Alex Trans,Alexandria,Air,1673.79,2026-12-09
+Mona Fouad,+201103439923,mona.fouad@yahoo.com,Delta Logistics,Cairo,Customs,2250.72,2026-11-21
+Sara Rashad,+201132006632,sara.rashad@gmail.com,Giza Movers,Giza,Road,2275.04,2026-11-26
+Dina El-Sayed,+201226749961,dina.elsayed@company.com.eg,Suez Lines,Giza,Customs,2388.36,2026-12-08
+Mona El-Sayed,+201554514218,mona.elsayed@gmail.com,Red Sea Shipping,Port Said,Sea,,2026-11-07
+Mohamed Mostafa,+201110915592,mohamed.mostafa@gmail.com,Suez Lines,Tanta,Sea,1687.58,2026-12-03
+Hoda Fathy,+201178740216,hoda.fathy@company.com.eg,Suez Lines,Cairo,Sea,2104.19,2026-11-01
+Youssef Hassan,+201173074832,youssef.hassan@yahoo.com,Tanta Traders,Port Said,Air,901.29,2026-11-21
+Ahmed Abdelaziz,+201513082164,ahmed.abdelaziz@yahoo.com,Giza Movers,Damietta,Sea,1091.55,2026-11-14
+Mahmoud Fouad,+201199910181,mahmoud.fouad@company.com.eg,Delta Logistics,Giza,Sea,1825.71,2026-12-01
+Hoda Hassan,+201525742953,hoda.hassan@gmail.com,Alex Trans,Aswan,Air,4.25,2026-11-05
+Khaled Abdelaziz,+201254735366,khaled.abdelaziz@company.com.eg,Mansoura Express,Tanta,Road,685.28,2026-11-04
+Mona Abdelaziz,+201161778366,mona.abdelaziz@gmail.com,Cairo Cargo,Damietta,Air,330.16,2026-11-04
+Hoda El-Sayed,+201115909776,hoda.elsayed@gmail.com,Red Sea Shipping,Tanta,Customs,1302.34,2026-11-02
+Hoda Sami,+201511630211,hoda.sami@yahoo.com,Red Sea Shipping,Giza,Customs,2299.5,2026-12-02
+Nour Rashad,+201501905020,nour.rashad@gmail.com,Alex Trans,Aswan,Road,1711.41,2026-11-06
+Dina Abdelaziz,+201147855560,dina.abdelaziz@company.com.eg,Cairo Cargo,Aswan,Customs,812.55,2026-11-29
+Nour Mostafa,+201215138699,nour.mostafa@gmail.com,Delta Logistics,Port Said,Customs,1650.29,2026-11-23
+Sara Rashad,+201208912142,sara.rashad@yahoo.com,Cairo Cargo,Port Said,Customs,2153.49,2026-11-24
+Ahmed Fouad,+201230793408,ahmed.fouad@yahoo.com,Suez Lines,Suez,Air,1798.97,2026-11-24
+Mona Ibrahim,+201050145920,mona.ibrahim@company.com.eg,Red Sea Shipping,Aswan,Air,1457.25,2026-11-11
+Dina Ibrahim,+201548227905,dina.ibrahim@yahoo.com,Red Sea Shipping,Alexandria,Customs,1392.18,2026-11-17
+Rana Abdelaziz,+201087921858,rana.abdelaziz@yahoo.com,Suez Lines,Alexandria,Customs,1614.61,2026-11-06
+Ali Ibrahim,+201035751398,ali.ibrahim@company.com.eg,Aswan Air Cargo,Damietta,Air,630.56,2026-11-15
+Sara Rashad,+201081840835,sara.rashad@yahoo.com,Suez Lines,Damietta,Sea,32.02,2026-11-28
+Khaled Hassan,+201137756676,khaled.hassan@yahoo.com,Aswan Air Cargo,Tanta,Customs,677.83,2026-12-04
+Dina Sami,+201221210961,dina.sami@company.com.eg,Cairo Cargo,Tanta,Customs,2167.8,2026-12-02
+Ahmed Ibrahim,+201504224440,ahmed.ibrahim@gmail.com,Mansoura Express,Alexandria,Sea,1898.38,2026-11-22
+Khaled Abdelaziz,+201129561653,khaled.abdelaziz@company.com.eg,Nile Freight,Damietta,Customs,1772.03,2026-11-30
+Ahmed El-Sayed,+201165260998,ahmed.elsayed@gmail.com,Mansoura Express,Damietta,Road,1560.84,2026-12-04
+Hoda Fouad,+201268868796,hoda.fouad@yahoo.com,Tanta Traders,Port Said,Sea,2343.75,2026-11-12
+Dina El-Sayed,+201097465641,dina.elsayed@gmail.com,Red Sea Shipping,Alexandria,Road,2256.91,2026-12-11
+Mahmoud Hassan,+201066446963,mahmoud.hassan@yahoo.com,Tanta Traders,Port Said,Sea,802.15,2026-11-27
+Nour Fouad,+201070158859,nour.fouad@gmail.com,Suez Lines,Giza,Road,616.6,2026-11-19
+Ali Kamel,+201111091680,ali.kamel@company.com.eg,Suez Lines,Tanta,Sea,12.23,2026-11-20
+Khaled Ibrahim,+201256688094,khaled.ibrahim@yahoo.com,Suez Lines,Suez,Road,1267.53,2026-12-04
+Ali Rashad,+201566229773,ali.rashad@gmail.com,Delta Logistics,Suez,Customs,970.65,2026-11-18
+Nour Sami,+201007357154,nour.sami@company.com.eg,Tanta Traders,Damietta,Sea,1975.32,2026-12-08
+Rana Fouad,+201290808286,rana.fouad@gmail.com,Nile Freight,Aswan,Air,1486.47,2026-11-21
+Mahmoud Kamel,+201211852174,mahmoud.kamel@gmail.com,Cairo Cargo,Damietta,Air,204.76,2026-11-13
+Khaled Fathy,+201225623594,khaled.fathy@yahoo.com,Nile Freight,Aswan,Air,1202.78,2026-12-04
+Khaled Hassan,+201231952611,khaled.hassan@company.com.eg,Mansoura Express,Port Said,Customs,846.8,2026-11-06
+Mohamed Kamel,+201022484787,mohamed.kamel@company.com.eg,Nile Freight,Tanta,Air,2226.84,2026-11-13
+Mahmoud Rashad,+201014313805,mahmoud.rashad@company.com.eg,Suez Lines,Port Said,Road,,2026-11-03
+Hoda El-Sayed,+201524283258,hoda.elsayed@gmail.com,Cairo Cargo,Aswan,Air,797.9,2026-11-07
+Mohamed Fouad,+201519025367,mohamed.fouad@yahoo.com,Tanta Traders,Giza,Sea,1735.34,2026-11-19
+Mohamed Kamel,+201004381878,mohamed.kamel@gmail.com,Nile Freight,Giza,Sea,1438.3,2026-12-06
+Sara Abdelaziz,+201189028005,sara.abdelaziz@yahoo.com,Giza Movers,Port Said,Air,942.81,2026-11-28
+Mona Hassan,+201081241800,mona.hassan@gmail.com,Nile Freight,Alexandria,Road,861.51,2026-11-07
+Sara Fouad,+201516413398,sara.fouad@company.com.eg,Suez Lines,Damietta,Road,846.25,2026-11-27
+Dina Fathy,+201003965727,dina.fathy@gmail.com,Nile Freight,Giza,Road,1492.2,2026-11-23
+Mohamed Abdelaziz,+201542371896,mohamed.abdelaziz@gmail.com,Tanta Traders,Tanta,Sea,297.28,2026-11-06
+Youssef Kamel,+201533755839,youssef.kamel@gmail.com,Alex Trans,Suez,Air,2062.39,2026-11-06
+Rana Sami,+201199626416,rana.sami@gmail.com,Suez Lines,Tanta,Air,174.18,2026-12-09
+Youssef Hassan,+201170481724,youssef.hassan@yahoo.com,Alex Trans,Cairo,Road,214.16,2026-11-28
+Ahmed El-Sayed,+201039972407,ahmed.elsayed@company.com.eg,Cairo Cargo,Alexandria,Sea,1085.49,2026-11-26
+Mahmoud Hassan,+201167120653,mahmoud.hassan@yahoo.com,Mansoura Express,Tanta,Air,2241.02,2026-11-06
+Rana El-Sayed,+201581024170,rana.elsayed@company.com.eg,Aswan Air Cargo,Tanta,Customs,1933.99,2026-11-21
+Dina Hassan,+201272168158,dina.hassan@gmail.com,Cairo Cargo,Suez,Air,2033.17,2026-11-24
+Rana Kamel,+201591646934,rana.kamel@gmail.com,Nile Freight,Aswan,Customs,,2026-12-01
+Ahmed Kamel,+201211988381,ahmed.kamel@yahoo.com,Nile Freight,Giza,Sea,1114.31,2026-12-09
+Sara Fouad,+201152195350,sara.fouad@gmail.com,Alex Trans,Alexandria,Air,1841.93,2026-11-24
+Khaled Hassan,+201101485320,khaled.hassan@gmail.com,Aswan Air Cargo,Tanta,Road,644.14,2026-11-10
+Mohamed Rashad,+201199918034,mohamed.rashad@gmail.com,Delta Logistics,Alexandria,Road,360.81,2026-11-29
+Rana Mostafa,+201260741050,rana.mostafa@gmail.com,Aswan Air Cargo,Port Said,Customs,1051.38,2026-11-21
+Sara Hassan,+201064514232,sara.hassan@company.com.eg,Alex Trans,Suez,Sea,702.67,2026-11-03
+Dina Ibrahim,+201278730920,dina.ibrahim@company.com.eg,Mansoura Express,Aswan,Air,1654.12,2026-11-18
+Dina Abdelaziz,+201530553162,dina.abdelaziz@yahoo.com,Alex Trans,Alexandria,Road,1972.53,2026-11-08
+Ahmed Rashad,+201552160482,ahmed.rashad@gmail.com,Giza Movers,Giza,Air,1267.77,2026-11-11
+Mohamed Fathy,+201058866040,mohamed.fathy@yahoo.com,Mansoura Express,Alexandria,Road,1637.79,2026-11-10
+Hoda Abdelaziz,+201551046665,hoda.abdelaziz@gmail.com,Aswan Air Cargo,Port Said,Road,1182.57,2026-12-10
+Youssef Abdelaziz,+201545150731,youssef.abdelaziz@company.com.eg,Red Sea Shipping,Giza,Customs,696.83,2026-11-04
+Mohamed Hassan,+201202732168,mohamed.hassan@company.com.eg,Aswan Air Cargo,Damietta,Road,1210.1,2026-12-11
+Rana Ibrahim,+201036602610,rana.ibrahim@company.com.eg,Tanta Traders,Port Said,Sea,962.93,2026-11-07
+Nour El-Sayed,+201028908272,nour.elsayed@yahoo.com,Giza Movers,Alexandria,Air,1801.34,2026-11-23
+Ahmed Fathy,+201261751693,ahmed.fathy@yahoo.com,Nile Freight,Suez,Sea,1347.77,2026-11-13
+Hoda Ibrahim,+201244343233,hoda.ibrahim@company.com.eg,Giza Movers,Tanta,Customs,983.49,2026-11-06
+Youssef Kamel,+201284434780,youssef.kamel@yahoo.com,Mansoura Express,Giza,Customs,1929.73,2026-11-11
+Rana Hassan,+201188115427,rana.hassan@yahoo.com,Cairo Cargo,Tanta,Road,466.66,2026-12-09
+Mona El-Sayed,+201508581567,mona.elsayed@company.com.eg,Nile Freight,Giza,Air,1365.24,2026-11-14
+Khaled Fouad,+201543406607,khaled.fouad@gmail.com,Nile Freight,Aswan,Customs,815.79,2026-11-15
+Mahmoud Kamel,+201054586955,mahmoud.kamel@yahoo.com,Nile Freight,Port Said,Road,1153.26,2026-12-07
+Nour Abdelaziz,+201206676504,nour.abdelaziz@gmail.com,Suez Lines,Giza,Air,2355.38,2026-11-24
+Nour Mostafa,+201144808746,nour.mostafa@gmail.com,Nile Freight,Tanta,Air,585.92,2026-12-04
+Khaled Hassan,+201096148035,khaled.hassan@gmail.com,Red Sea Shipping,Suez,Air,624.26,2026-11-23
+Youssef Fathy,+201510694779,youssef.fathy@yahoo.com,Delta Logistics,Suez,Air,529.51,2026-11-26
+Dina Fouad,+201236682490,dina.fouad@gmail.com,Alex Trans,Aswan,Customs,1027.18,2026-11-01
+Rana Sami,+201186389232,rana.sami@company.com.eg,Aswan Air Cargo,Suez,Sea,680.31,2026-11-13
+Khaled Fathy,+201095484021,khaled.fathy@gmail.com,Tanta Traders,Giza,Road,853.68,2026-11-04
+Sara Sami,+201512444685,sara.sami@gmail.com,Nile Freight,Suez,Air,1681.16,2026-11-29
+Hoda Fouad,+201279571740,hoda.fouad@company.com.eg,Mansoura Express,Damietta,Customs,1381.6,2026-11-23
+Khaled Fathy,+201200767385,khaled.fathy@gmail.com,Cairo Cargo,Alexandria,Air,1999.54,2026-11-27
+Ahmed Fouad,+201147245453,ahmed.fouad@yahoo.com,Nile Freight,Cairo,Air,1442.5,2026-12-06
+Mohamed Hassan,+201138260728,mohamed.hassan@company.com.eg,Tanta Traders,Giza,Air,284.74,2026-12-11
+Ali Mostafa,+201088888111,ali.mostafa@company.com.eg,Delta Logistics,Cairo,Customs,915.72,2026-11-27
+Khaled Kamel,+201247206752,khaled.kamel@yahoo.com,Mansoura Express,Port Said,Customs,2353.96,2026-11-30
+Nour El-Sayed,+201059109949,nour.elsayed@company.com.eg,Mansoura Express,Tanta,Customs,739.33,2026-11-11
+Youssef Ibrahim,+201512541532,youssef.ibrahim@yahoo.com,Giza Movers,Port Said,Sea,1858.6,2026-12-04
+Mohamed Fathy,+201029972504,mohamed.fathy@yahoo.com,Delta Logistics,Port Said,Road,496.99,2026-11-18
+Youssef Rashad,+201197524068,youssef.rashad@company.com.eg,Suez Lines,Aswan,Air,284.33,2026-11-07
+Rana Rashad,+201578883964,rana.rashad@gmail.com,Red Sea Shipping,Aswan,Customs,87.33,2026-11-21
+Ali Mostafa,+201102457529,ali.mostafa@yahoo.com,Nile Freight,Suez,Air,2393.35,2026-12-03
+Rana Ibrahim,+201235733263,rana.ibrahim@gmail.com,Alex Trans,Cairo,Customs,638.8,2026-12-04
+Mona Abdelaziz,+201543031383,mona.abdelaziz@company.com.eg,Suez Lines,Giza,Air,859.88,2026-12-03
+Mahmoud Ibrahim,+201548315490,mahmoud.ibrahim@company.com.eg,Delta Logistics,Suez,Road,2267.66,2026-11-04
+Mona Fathy,+201560488652,mona.fathy@company.com.eg,Aswan Air Cargo,Damietta,Air,251.49,2026-11-21
+Mohamed Hassan,+201041587122,mohamed.hassan@gmail.com,Suez Lines,Alexandria,Customs,1953.58,2026-11-28
+Ali Mostafa,+201187262226,ali.mostafa@yahoo.com,Cairo Cargo,Cairo,Air,1114.21,2026-11-17
+Ahmed Rashad,+201248835361,ahmed.rashad@company.com.eg,Tanta Traders,Suez,Sea,506.94,2026-11-24
+Nour Fouad,+201134765242,nour.fouad@gmail.com,Suez Lines,Aswan,Road,,2026-11-12
+Dina Rashad,+201288881963,dina.rashad@gmail.com,Nile Freight,Cairo,Air,1776.25,2026-11-25
+Ali Fouad,+201560561401,ali.fouad@yahoo.com,Tanta Traders,Port Said,Sea,181.32,2026-12-01
+Mohamed Sami,+201243819952,mohamed.sami@yahoo.com,Red Sea Shipping,Cairo,Air,2256.12,2026-11-09
+Mahmoud Hassan,+201223884387,mahmoud.hassan@company.com.eg,Alex Trans,Alexandria,Customs,995.56,2026-11-10
+Hoda Hassan,+201217585853,hoda.hassan@gmail.com,Alex Trans,Cairo,Sea,901.37,2026-12-11
+Khaled Ibrahim,+201547681351,khaled.ibrahim@company.com.eg,Delta Logistics,Damietta,Customs,2243.97,2026-12-10
+Rana Fathy,+201150675973,rana.fathy@company.com.eg,Tanta Traders,Alexandria,Road,1154.22,2026-11-11
+Hoda Fathy,+201516343871,hoda.fathy@gmail.com,Delta Logistics,Tanta,Sea,513.01,2026-11-20
+Ali Sami,+201193371918,ali.sami@gmail.com,Cairo Cargo,Alexandria,Sea,1710.11,2026-11-13
+Rana Fouad,+201048218348,rana.fouad@company.com.eg,Giza Movers,Port Said,Road,116.85,2026-11-27
+Youssef Ibrahim,+201521021644,youssef.ibrahim@yahoo.com,Aswan Air Cargo,Tanta,Road,2346.92,2026-11-29
+Mahmoud Kamel,+201214688541,mahmoud.kamel@yahoo.com,Mansoura Express,Damietta,Customs,2369.38,2026-11-17
+Ali Rashad,+201030800463,ali.rashad@company.com.eg,Delta Logistics,Port Said,Road,1230.31,2026-12-04
+Mahmoud El-Sayed,+201258652937,mahmoud.elsayed@yahoo.com,Aswan Air Cargo,Giza,Air,492.57,2026-11-12
+Dina Rashad,+201549178256,dina.rashad@company.com.eg,Aswan Air Cargo,Giza,Sea,515.48,2026-12-02
+Khaled Kamel,+201039853747,khaled.kamel@yahoo.com,Aswan Air Cargo,Alexandria,Customs,487.02,2026-11-22
+Mahmoud El-Sayed,+201514253528,mahmoud.elsayed@gmail.com,Aswan Air Cargo,Giza,Sea,2037.98,2026-11-19
+Rana Mostafa,+201209822470,rana.mostafa@company.com.eg,Alex Trans,Cairo,Road,2038.58,2026-11-07
+Ali Fouad,+201288139324,ali.fouad@company.com.eg,Nile Freight,Tanta,Customs,2090.59,2026-11-18
+Nour Mostafa,+201217394551,nour.mostafa@gmail.com,Aswan Air Cargo,Tanta,Road,1516.31,2026-11-09
+Khaled El-Sayed,+201527494970,khaled.elsayed@yahoo.com,Suez Lines,Suez,Air,797.69,2026-12-04
+Hoda Fathy,+201551986099,hoda.fathy@yahoo.com,Mansoura Express,Tanta,Road,834.88,2026-11-27
+Rana El-Sayed,+201085829983,rana.elsayed@yahoo.com,Mansoura Express,Tanta,Road,732.82,2026-12-08
+Rana Abdelaziz,+201074638419,rana.abdelaziz@gmail.com,Tanta Traders,Giza,Road,2278.81,2026-12-05
+Youssef Rashad,+201198985385,youssef.rashad@yahoo.com,Alex Trans,Aswan,Air,1061.97,2026-11-08
+Sara Fouad,+201064747438,sara.fouad@gmail.com,Tanta Traders,Tanta,Air,1170.93,2026-11-02
+Sara Fouad,+201294228719,sara.fouad@gmail.com,Giza Movers,Damietta,Air,1652.68,2026-11-08
+Mohamed Mostafa,+201240434535,mohamed.mostafa@company.com.eg,Delta Logistics,Aswan,Sea,,2026-12-05
+Nour Ibrahim,+201124012447,nour.ibrahim@company.com.eg,Delta Logistics,Alexandria,Air,546.3,2026-11-24
+Nour Abdelaziz,+201131887465,nour.abdelaziz@company.com.eg,Mansoura Express,Cairo,Air,2199.52,2026-11-19
+Mona Fathy,+201097438863,mona.fathy@company.com.eg,Aswan Air Cargo,Giza,Road,1234.42,2026-12-03
+Mohamed Hassan,+201142397497,mohamed.hassan@gmail.com,Giza Movers,Giza,Air,1014.94,2026-12-05
+Ahmed Fouad,+201574034404,ahmed.fouad@gmail.com,Tanta Traders,Damietta,Air,1763.19,2026-12-09
+Khaled Abdelaziz,+201133456164,khaled.abdelaziz@yahoo.com,Aswan Air Cargo,Port Said,Customs,78.92,2026-11-23
+Mahmoud Fathy,+201212794612,mahmoud.fathy@yahoo.com,Giza Movers,Port Said,Road,1409.56,2026-11-30
+Ahmed Fathy,+201163357075,ahmed.fathy@yahoo.com,Mansoura Express,Cairo,Sea,1982.94,2026-11-18
+Rana Abdelaziz,+201143132625,rana.abdelaziz@company.com.eg,Tanta Traders,Port Said,Customs,1656.23,2026-11-24
+Mohamed Hassan,+201571511488,mohamed.hassan@yahoo.com,Nile Freight,Alexandria,Air,2223.83,2026-11-13
+Mona Abdelaziz,+201035706113,mona.abdelaziz@gmail.com,Red Sea Shipping,Suez,Road,1493.82,2026-12-04
+Ahmed Sami,+201189934849,ahmed.sami@yahoo.com,Aswan Air Cargo,Aswan,Road,797.34,2026-11-02
+Ahmed Hassan,+201549742887,ahmed.hassan@gmail.com,Delta Logistics,Cairo,Road,,2026-11-10
+Ahmed Kamel,+201188084569,ahmed.kamel@gmail.com,Suez Lines,Damietta,Road,1866.76,2026-11-18
+Nour Mostafa,+201214320362,nour.mostafa@company.com.eg,Mansoura Express,Aswan,Customs,289.04,2026-11-11
+Hoda El-Sayed,+201566231269,hoda.elsayed@gmail.com,Delta Logistics,Port Said,Air,1812.67,2026-12-04
+Youssef Rashad,+201111651557,youssef.rashad@company.com.eg,Tanta Traders,Suez,Road,1817.26,2026-12-06
+Ali Kamel,+201550560746,ali.kamel@company.com.eg,Tanta Traders,Aswan,Air,2395.34,2026-11-18
+Dina Hassan,+201212084741,dina.hassan@yahoo.com,Suez Lines,Aswan,Road,2099.34,2026-11-22
+Youssef Hassan,+201040051982,youssef.hassan@yahoo.com,Suez Lines,Suez,Customs,1548.81,2026-11-02
+Sara El-Sayed,+201062221678,sara.elsayed@company.com.eg,Nile Freight,Damietta,Sea,929.41,2026-11-22
+Mona Fathy,+201575057034,mona.fathy@gmail.com,Alex Trans,Alexandria,Air,292.79,2026-12-07
+Nour Hassan,+201542916489,nour.hassan@yahoo.com,Mansoura Express,Aswan,Air,1806.3,2026-11-21
+Ahmed Ibrahim,+201122203964,ahmed.ibrahim@gmail.com,Giza Movers,Giza,Sea,675.89,2026-12-06
+Mona Abdelaziz,+201007985615,mona.abdelaziz@company.com.eg,Red Sea Shipping,Damietta,Air,2036.77,2026-11-22
+Rana El-Sayed,+201567108897,rana.elsayed@yahoo.com,Nile Freight,Alexandria,Road,687.09,2026-11-29
+Nour Fathy,+201065812149,nour.fathy@yahoo.com,Suez Lines,Suez,Air,965.15,2026-11-12
+Nour Hassan,+201533186468,nour.hassan@yahoo.com,Delta Logistics,Tanta,Customs,1397.45,2026-12-11
+Hoda Ibrahim,+201075987373,hoda.ibrahim@company.com.eg,Nile Freight,Giza,Air,228.62,2026-11-14
+Ahmed Mostafa,+201198669858,ahmed.mostafa@yahoo.com,Aswan Air Cargo,Aswan,Road,1460.92,2026-11-23
+Ahmed Fathy,+201522517074,ahmed.fathy@gmail.com,Mansoura Express,Giza,Customs,1552.72,2026-11-20
+Dina Hassan,+201238755211,dina.hassan@gmail.com,Aswan Air Cargo,Tanta,Air,111.93,2026-11-19
+Dina Fouad,+201017966507,dina.fouad@gmail.com,Suez Lines,Alexandria,Air,1716.01,2026-12-03
+Nour Abdelaziz,+201160880782,nour.abdelaziz@gmail.com,Mansoura Express,Suez,Sea,1152.71,2026-11-13
+Ali El-Sayed,+201243627073,ali.elsayed@gmail.com,Suez Lines,Aswan,Road,,2026-11-06
+Rana Fathy,+201202938801,rana.fathy@gmail.com,Nile Freight,Aswan,Road,592.79,2026-11-04
+Ali Kamel,+201294344403,ali.kamel@company.com.eg,Tanta Traders,Cairo,Customs,1858.16,2026-11-25
+Mohamed Fouad,+201068295335,mohamed.fouad@company.com.eg,Alex Trans,Suez,Customs,1345.87,2026-11-10
+Mohamed Sami,+201115047198,mohamed.sami@gmail.com,Suez Lines,Cairo,Road,1435.58,2026-11-12
+Mohamed Fathy,+201172865413,mohamed.fathy@yahoo.com,Cairo Cargo,Alexandria,Air,470.03,2026-11-30
+Khaled Ibrahim,+201252482115,khaled.ibrahim@yahoo.com,Delta Logistics,Cairo,Customs,571.98,2026-11-06
+Ahmed Rashad,+201207957836,ahmed.rashad@gmail.com,Mansoura Express,Tanta,Customs,417.02,2026-11-26
+Nour Sami,+201218631935,nour.sami@yahoo.com,Nile Freight,Cairo,Sea,1763.61,2026-11-04
+Ali Mostafa,+201114562262,ali.mostafa@gmail.com,Delta Logistics,Cairo,Air,1113.08,2026-12-05
+Khaled Rashad,+201559051325,khaled.rashad@gmail.com,Suez Lines,Alexandria,Air,1696.06,2026-12-03
+Mohamed Mostafa,+201102075652,mohamed.mostafa@company.com.eg,Giza Movers,Damietta,Road,406.18,2026-11-15
+Mohamed Hassan,+201125685893,mohamed.hassan@gmail.com,Alex Trans,Damietta,Customs,1839.1,2026-11-24
+Dina Mostafa,+201131905962,dina.mostafa@gmail.com,Giza Movers,Cairo,Road,938.46,2026-12-09
+Youssef Rashad,+201152790760,youssef.rashad@yahoo.com,Aswan Air Cargo,Damietta,Road,467.06,2026-11-10
+Mohamed Fathy,+201271341661,mohamed.fathy@company.com.eg,Delta Logistics,Aswan,Customs,1101.07,2026-12-08
+Ali Sami,+201037452423,ali.sami@yahoo.com,Suez Lines,Giza,Air,216.71,2026-11-19
+Sara Fathy,+201291189481,sara.fathy@gmail.com,Red Sea Shipping,Port Said,Sea,1988.51,2026-11-05
+Sara Rashad,+201137123402,sara.rashad@gmail.com,Red Sea Shipping,Giza,Customs,1992.03,2026-12-06
+Youssef Kamel,+201204180402,youssef.kamel@company.com.eg,Red Sea Shipping,Cairo,Road,1890.17,2026-11-07
+Rana Ibrahim,+201054691664,rana.ibrahim@company.com.eg,Suez Lines,Tanta,Road,1986.59,2026-11-30
+Nour Hassan,+201107165122,nour.hassan@yahoo.com,Tanta Traders,Suez,Customs,1171.76,2026-12-09
+Hoda Abdelaziz,+201058785151,hoda.abdelaziz@company.com.eg,Alex Trans,Tanta,Customs,529.39,2026-11-19
+Rana El-Sayed,+201554558931,rana.elsayed@gmail.com,Suez Lines,Cairo,Sea,737.44,2026-11-18
+Youssef Abdelaziz,+201092850279,youssef.abdelaziz@company.com.eg,Delta Logistics,Cairo,Customs,2221.28,2026-12-08
+Mohamed El-Sayed,+201065877744,mohamed.elsayed@gmail.com,Alex Trans,Giza,Air,1049.39,2026-11-11
+Sara Sami,+201551206096,sara.sami@company.com.eg,Mansoura Express,Alexandria,Sea,984.63,2026-11-15
+Dina Hassan,+201568083959,dina.hassan@company.com.eg,Cairo Cargo,Giza,Customs,1328.67,2026-11-17
+Khaled Rashad,+201208458967,khaled.rashad@gmail.com,Tanta Traders,Aswan,Air,289.96,2026-11-15
+Youssef Sami,+201544742962,youssef.sami@yahoo.com,Suez Lines,Suez,Sea,1780.31,2026-12-04
+Ahmed Fathy,+201590216602,ahmed.fathy@gmail.com,Alex Trans,Suez,Air,1242.45,2026-11-29
+Dina El-Sayed,+201549125552,dina.elsayed@gmail.com,Mansoura Express,Aswan,Air,1729.87,2026-11-08
+Mona Fouad,+201572566779,mona.fouad@gmail.com,Red Sea Shipping,Port Said,Customs,1889.42,2026-11-11
+Ahmed Rashad,+201211948360,ahmed.rashad@company.com.eg,Red Sea Shipping,Cairo,Road,324.73,2026-12-04
+Mona Ibrahim,+201264496957,mona.ibrahim@company.com.eg,Alex Trans,Suez,Sea,2262.91,2026-11-25
+Mahmoud Kamel,+201209797791,mahmoud.kamel@yahoo.com,Alex Trans,Aswan,Road,1386.91,2026-11-22
+Mona Rashad,+201283736465,mona.rashad@gmail.com,Giza Movers,Suez,Air,722.42,2026-11-14
+Dina Hassan,+201038760373,dina.hassan@company.com.eg,Mansoura Express,Suez,Air,694.82,2026-12-01
+Mona Sami,+201597166002,mona.sami@yahoo.com,Red Sea Shipping,Suez,Road,1268.1,2026-12-02
+Nour Hassan,+201080260546,nour.hassan@company.com.eg,Aswan Air Cargo,Aswan,Customs,1434.61,2026-11-17
+Mohamed Rashad,+201593550371,mohamed.rashad@yahoo.com,Suez Lines,Suez,Air,872.54,2026-12-06
+Rana Mostafa,+201562887412,rana.mostafa@yahoo.com,Tanta Traders,Suez,Road,2044.89,2026-11-14
+Khaled El-Sayed,+201204091292,khaled.elsayed@company.com.eg,Mansoura Express,Tanta,Customs,1207.45,2026-11-11
+Mona Rashad,+201052574393,mona.rashad@company.com.eg,Red Sea Shipping,Cairo,Sea,2329.54,2026-11-02
+Nour Hassan,+201276301606,nour.hassan@yahoo.com,Giza Movers,Damietta,Road,2031.35,2026-11-11
+Khaled Fouad,+201136847386,khaled.fouad@yahoo.com,Giza Movers,Giza,Road,243.06,2026-11-14
+Rana Abdelaziz,+201244743958,rana.abdelaziz@yahoo.com,Tanta Traders,Aswan,Sea,167.58,2026-11-21
+Ahmed Fouad,+201264945971,ahmed.fouad@gmail.com,Alex Trans,Giza,Air,1997.9,2026-11-22
+Ali Fathy,+201581443333,ali.fathy@company.com.eg,Alex Trans,Damietta,Sea,1028.62,2026-11-30
+Sara Abdelaziz,+201515871190,sara.abdelaziz@yahoo.com,Giza Movers,Damietta,Sea,799.49,2026-11-16
+Sara Rashad,+201244205154,sara.rashad@gmail.com,Red Sea Shipping,Port Said,Customs,283.32,2026-12-10
+Ali Mostafa,+201502948988,ali.mostafa@company.com.eg,Nile Freight,Alexandria,Customs,1146.71,2026-12-01
+Youssef Ibrahim,+201550651056,youssef.ibrahim@company.com.eg,Mansoura Express,Port Said,Road,1514.0,2026-11-17
+Mahmoud Fouad,+201174756197,mahmoud.fouad@gmail.com,Giza Movers,Port Said,Air,1487.51,2026-11-25
+Nour Fathy,+201114600389,nour.fathy@yahoo.com,Nile Freight,Alexandria,Air,2261.92,2026-11-28
+Nour Rashad,+201178167275,nour.rashad@yahoo.com,Mansoura Express,Damietta,Air,2289.47,2026-11-29
+Sara Ibrahim,+201048292511,sara.ibrahim@gmail.com,Aswan Air Cargo,Tanta,Road,2110.72,2026-11-25
+Dina Fathy,+201257543086,dina.fathy@gmail.com,Nile Freight,Tanta,Road,1759.1,2026-11-15
+Mohamed Rashad,+201165477743,mohamed.rashad@company.com.eg,Alex Trans,Damietta,Customs,1498.38,2026-12-07
+Mahmoud Fouad,+201014048636,mahmoud.fouad@yahoo.com,Red Sea Shipping,Cairo,Road,464.94,2026-11-08
+Mona Fouad,+201591202955,mona.fouad@company.com.eg,Aswan Air Cargo,Damietta,Customs,1938.94,2026-12-06
+Sara Sami,+201501653850,sara.sami@gmail.com,Alex Trans,Giza,Customs,229.73,2026-11-11
+Dina Sami,+201553619672,dina.sami@gmail.com,Giza Movers,Cairo,Road,2351.04,2026-11-17
+Ali Mostafa,+201121413809,ali.mostafa@gmail.com,Suez Lines,Damietta,Road,724.08,2026-11-01
+Khaled El-Sayed,+201021981880,khaled.elsayed@company.com.eg,Alex Trans,Giza,Sea,458.05,2026-11-04
+Ahmed Fathy,+201006890115,ahmed.fathy@company.com.eg,Mansoura Express,Cairo,Customs,964.8,2026-11-05
+Dina Rashad,+201030772048,dina.rashad@yahoo.com,Alex Trans,Giza,Customs,1635.83,2026-12-03
+Hoda Abdelaziz,+201511183429,hoda.abdelaziz@gmail.com,Aswan Air Cargo,Damietta,Customs,1898.22,2026-11-07
+Ahmed Sami,+201176720506,ahmed.sami@gmail.com,Nile Freight,Aswan,Customs,2144.63,2026-11-23
+Dina Mostafa,+201591848421,dina.mostafa@yahoo.com,Cairo Cargo,Giza,Sea,1225.41,2026-11-16
+Youssef Ibrahim,+201273478083,youssef.ibrahim@yahoo.com,Nile Freight,Suez,Air,131.82,2026-11-17
+Dina Kamel,+201226949274,dina.kamel@company.com.eg,Cairo Cargo,Cairo,Sea,152.4,2026-11-09
+Mahmoud Abdelaziz,+201049314136,mahmoud.abdelaziz@company.com.eg,Nile Freight,Port Said,Sea,365.35,2026-11-22
+Rana Fouad,+201033261906,rana.fouad@yahoo.com,Suez Lines,Alexandria,Air,1611.29,2026-11-22
+Mona Ibrahim,+201147434229,mona.ibrahim@yahoo.com,Red Sea Shipping,Suez,Customs,,2026-11-07
+Khaled Fouad,+201290409944,khaled.fouad@gmail.com,Giza Movers,Alexandria,Air,1454.5,2026-11-15
+Dina Abdelaziz,+201066100478,dina.abdelaziz@gmail.com,Tanta Traders,Alexandria,Sea,1912.34,2026-11-03
+Mohamed Mostafa,+201555845708,mohamed.mostafa@gmail.com,Nile Freight,Tanta,Sea,1053.89,2026-11-02
+Ali Rashad,+201200994204,ali.rashad@yahoo.com,Suez Lines,Giza,Sea,411.55,2026-11-21
+Khaled Kamel,+201595287661,khaled.kamel@gmail.com,Aswan Air Cargo,Giza,Sea,144.71,2026-11-11
+Ahmed Fathy,+201164742852,ahmed.fathy@company.com.eg,Tanta Traders,Cairo,Customs,834.08,2026-12-06
+Youssef Abdelaziz,+201063402259,youssef.abdelaziz@company.com.eg,Cairo Cargo,Giza,Air,,2026-11-12
+Dina Ibrahim,+201179036793,dina.ibrahim@yahoo.com,Tanta Traders,Aswan,Air,1434.57,2026-11-15
+Rana Fathy,+201530720552,rana.fathy@gmail.com,Suez Lines,Tanta,Sea,1914.97,2026-11-08
+Mohamed Rashad,+201519977901,mohamed.rashad@company.com.eg,Mansoura Express,Damietta,Air,746.79,2026-11-01
+Ali Rashad,+201297163614,ali.rashad@gmail.com,Nile Freight,Giza,Customs,,2026-11-03
+Khaled Kamel,+201205465645,khaled.kamel@company.com.eg,Red Sea Shipping,Alexandria,Sea,2272.98,2026-12-11
+Mohamed Mostafa,+201165154232,mohamed.mostafa@gmail.com,Tanta Traders,Alexandria,Air,878.79,2026-11-15
+Khaled Hassan,+201094418291,khaled.hassan@gmail.com,Tanta Traders,Cairo,Customs,2358.73,2026-11-30
+Mona El-Sayed,+201028654227,mona.elsayed@gmail.com,Nile Freight,Tanta,Air,476.32,2026-11-06
+Ali Abdelaziz,+201511997995,ali.abdelaziz@company.com.eg,Delta Logistics,Aswan,Customs,1184.58,2026-12-09
+Mona Sami,+201116614064,mona.sami@yahoo.com,Mansoura Express,Port Said,Sea,630.27,2026-11-05
+Youssef Hassan,+201071213202,youssef.hassan@gmail.com,Nile Freight,Aswan,Customs,889.59,2026-11-15
+Youssef Ibrahim,+201177794017,youssef.ibrahim@company.com.eg,Red Sea Shipping,Giza,Sea,1237.86,2026-11-18
+Khaled Hassan,+201595981844,khaled.hassan@gmail.com,Delta Logistics,Tanta,Sea,1650.24,2026-12-10
+Hoda Fouad,+201012581408,hoda.fouad@yahoo.com,Tanta Traders,Giza,Sea,1342.31,2026-11-05
+Dina Ibrahim,+201075617273,dina.ibrahim@yahoo.com,Cairo Cargo,Aswan,Customs,2246.27,2026-11-16
+Nour Fouad,+201224922357,nour.fouad@gmail.com,Nile Freight,Cairo,Road,649.13,2026-11-05
+Ali Hassan,+201542227609,ali.hassan@gmail.com,Cairo Cargo,Giza,Sea,2140.66,2026-11-29
+Mahmoud Hassan,+201544757929,mahmoud.hassan@gmail.com,Aswan Air Cargo,Aswan,Sea,1544.33,2026-11-04
+Dina Ibrahim,+201173488470,dina.ibrahim@gmail.com,Suez Lines,Tanta,Air,1515.17,2026-11-28
+Mahmoud Abdelaziz,+201299291823,mahmoud.abdelaziz@gmail.com,Red Sea Shipping,Giza,Customs,,2026-12-09
+Youssef Kamel,+201283712074,youssef.kamel@yahoo.com,Aswan Air Cargo,Giza,Road,2151.07,2026-11-12
+Mahmoud El-Sayed,+201174984900,mahmoud.elsayed@yahoo.com,Suez Lines,Cairo,Road,540.52,2026-11-08
+Nour Fouad,+201579568396,nour.fouad@gmail.com,Mansoura Express,Damietta,Customs,636.83,2026-11-26
+Mahmoud Sami,+201159589531,mahmoud.sami@company.com.eg,Cairo Cargo,Giza,Sea,,2026-11-22
+Hoda Fouad,+201297884614,hoda.fouad@yahoo.com,Delta Logistics,Cairo,Customs,1563.11,2026-11-08
+Mohamed Ibrahim,+201003628169,mohamed.ibrahim@yahoo.com,Red Sea Shipping,Alexandria,Road,2272.93,2026-11-29
+Khaled Fathy,+201111735055,khaled.fathy@gmail.com,Delta Logistics,Suez,Customs,455.55,2026-11-11
+Ali Ibrahim,+201560601795,ali.ibrahim@yahoo.com,Delta Logistics,Cairo,Road,1849.25,2026-11-20
+Khaled Fouad,+201224811306,khaled.fouad@company.com.eg,Nile Freight,Port Said,Sea,1788.0,2026-11-16
+Dina Ibrahim,+201532648676,dina.ibrahim@yahoo.com,Delta Logistics,Giza,Sea,1810.35,2026-11-20
+Mahmoud Kamel,+201141105051,mahmoud.kamel@yahoo.com,Nile Freight,Damietta,Sea,2104.05,2026-12-11
+Mona Sami,+201297292175,mona.sami@yahoo.com,Mansoura Express,Alexandria,Air,1443.81,2026-12-04
+Nour Ibrahim,+201182171387,nour.ibrahim@gmail.com,Alex Trans,Port Said,Customs,995.7,2026-11-18
+Youssef Rashad,+201575394053,youssef.rashad@gmail.com,Delta Logistics,Cairo,Air,1592.88,2026-11-04
+Mahmoud Fathy,+201521589855,mahmoud.fathy@gmail.com,Nile Freight,Tanta,Air,745.81,2026-11-09
+Rana Fouad,+201500565999,rana.fouad@yahoo.com,Giza Movers,Suez,Road,744.14,2026-12-08
+Sara Ibrahim,+201501023902,sara.ibrahim@gmail.com,Delta Logistics,Giza,Road,2349.22,2026-11-29
+Dina Fathy,+201137860654,dina.fathy@yahoo.com,Alex Trans,Tanta,Sea,1869.98,2026-11-18
+Ali Abdelaziz,+201576917275,ali.abdelaziz@company.com.eg,Nile Freight,Aswan,Sea,562.72,2026-11-15
+Mona Fouad,+201008999752,mona.fouad@gmail.com,Suez Lines,Aswan,Customs,2291.02,2026-11-26
+Sara Hassan,+201577299662,sara.hassan@company.com.eg,Nile Freight,Alexandria,Customs,225.39,2026-12-03
+Nour Fathy,+201037532891,nour.fathy@yahoo.com,Cairo Cargo,Giza,Customs,1916.18,2026-11-18
+Nour Rashad,+201231727706,nour.rashad@yahoo.com,Cairo Cargo,Suez,Air,2146.02,2026-11-26
+Nour Fouad,+201283668861,nour.fouad@yahoo.com,Cairo Cargo,Giza,Road,304.46,2026-11-17
+Rana Kamel,+201140780855,rana.kamel@company.com.eg,Mansoura Express,Alexandria,Sea,1646.66,2026-12-02
+Dina Sami,+201529555428,dina.sami@company.com.eg,Aswan Air Cargo,Damietta,Customs,2099.16,2026-11-13
+Mona Fathy,+201053332667,mona.fathy@company.com.eg,Giza Movers,Giza,Sea,2081.95,2026-12-09
+Mona Mostafa,+201153568936,mona.mostafa@gmail.com,Aswan Air Cargo,Damietta,Customs,752.9,2026-11-09
+Youssef Hassan,+201590921457,youssef.hassan@company.com.eg,Red Sea Shipping,Giza,Customs,2080.48,2026-12-05
+Rana Ibrahim,+201007615174,rana.ibrahim@yahoo.com,Tanta Traders,Suez,Sea,1956.41,2026-11-25
+Ahmed El-Sayed,+201228942409,ahmed.elsayed@company.com.eg,Tanta Traders,Alexandria,Air,898.35,2026-11-16
+Youssef Fouad,+201121994111,youssef.fouad@yahoo.com,Mansoura Express,Damietta,Customs,543.07,2026-11-17
+Dina El-Sayed,+201271467736,dina.elsayed@gmail.com,Giza Movers,Damietta,Air,2281.32,2026-11-24
+Dina Fathy,+201560697958,dina.fathy@yahoo.com,Red Sea Shipping,Alexandria,Sea,1295.52,2026-11-02
+Mahmoud Fouad,+201575428334,mahmoud.fouad@gmail.com,Cairo Cargo,Suez,Road,,2026-11-23
+Youssef Abdelaziz,+201110246209,youssef.abdelaziz@company.com.eg,Cairo Cargo,Giza,Road,1788.47,2026-11-21
+Sara Kamel,+201241417550,sara.kamel@company.com.eg,Giza Movers,Port Said,Road,1941.98,2026-11-04
+Mohamed Abdelaziz,+201060987243,mohamed.abdelaziz@gmail.com,Nile Freight,Suez,Air,1998.29,2026-11-08
+Mona Abdelaziz,+201528512337,mona.abdelaziz@yahoo.com,Tanta Traders,Alexandria,Road,42.16,2026-11-08
+Ali Abdelaziz,+201097637218,ali.abdelaziz@gmail.com,Aswan Air Cargo,Cairo,Road,1467.65,2026-11-26
+Sara Sami,+201279898294,sara.sami@gmail.com,Nile Freight,Suez,Road,1854.51,2026-11-23
+Rana Mostafa,+201216044539,rana.mostafa@company.com.eg,Aswan Air Cargo,Suez,Customs,112.04,2026-11-07
+Youssef Sami,+201149442244,youssef.sami@yahoo.com,Mansoura Express,Tanta,Customs,1738.42,2026-11-03
+Mahmoud Fouad,+201595849428,mahmoud.fouad@company.com.eg,Mansoura Express,Tanta,Road,,2026-11-10
+Mahmoud Fouad,+201166914055,mahmoud.fouad@yahoo.com,Delta Logistics,Cairo,Customs,611.46,2026-11-02
+Dina Abdelaziz,+201041273684,dina.abdelaziz@company.com.eg,Delta Logistics,Cairo,Road,1150.65,2026-12-08
+Hoda Sami,+201010107903,hoda.sami@gmail.com,Red Sea Shipping,Alexandria,Sea,1974.77,2026-11-21
+Hoda Kamel,+201170557906,hoda.kamel@yahoo.com,Red Sea Shipping,Giza,Air,2302.19,2026-11-07
+Sara El-Sayed,+201267145660,sara.elsayed@gmail.com,Nile Freight,Damietta,Sea,94.19,2026-12-06
+Mahmoud El-Sayed,+201275311027,mahmoud.elsayed@gmail.com,Alex Trans,Cairo,Sea,2382.99,2026-11-10
+Khaled Abdelaziz,+201243581740,khaled.abdelaziz@gmail.com,Cairo Cargo,Aswan,Air,1233.51,2026-11-28
+Rana Kamel,+201102150316,rana.kamel@yahoo.com,Mansoura Express,Cairo,Sea,1396.46,2026-11-07
+Ahmed Ibrahim,+201581906850,ahmed.ibrahim@yahoo.com,Aswan Air Cargo,Aswan,Customs,837.37,2026-12-04
+Mona El-Sayed,+201157654575,mona.elsayed@gmail.com,Mansoura Express,Giza,Air,777.0,2026-11-15
+Sara Abdelaziz,+201035460483,sara.abdelaziz@gmail.com,Nile Freight,Damietta,Air,1232.35,2026-12-05
+Hoda Hassan,+201242916257,hoda.hassan@company.com.eg,Suez Lines,Cairo,Sea,1703.73,2026-12-03
+Youssef Ibrahim,+201095349039,youssef.ibrahim@gmail.com,Cairo Cargo,Aswan,Sea,1624.9,2026-11-22
+Nour Kamel,+201160233887,nour.kamel@company.com.eg,Aswan Air Cargo,Alexandria,Road,1502.47,2026-12-01
+Mona Sami,+201263666343,mona.sami@yahoo.com,Giza Movers,Tanta,Customs,2217.34,2026-11-09
+Hoda Fouad,+201284446607,hoda.fouad@yahoo.com,Giza Movers,Port Said,Road,1070.62,2026-12-02
+Mahmoud Ibrahim,+201053972294,mahmoud.ibrahim@company.com.eg,Red Sea Shipping,Suez,Road,319.91,2026-11-03
+Khaled Hassan,+201003276663,khaled.hassan@gmail.com,Nile Freight,Damietta,Sea,176.26,2026-11-22
+Youssef Rashad,+201053872641,youssef.rashad@company.com.eg,Tanta Traders,Damietta,Air,1563.82,2026-11-22
+Mahmoud Hassan,+201501902580,mahmoud.hassan@gmail.com,Tanta Traders,Port Said,Air,2151.52,2026-11-20
+Ali Fouad,+201041457555,ali.fouad@yahoo.com,Nile Freight,Port Said,Customs,1030.26,2026-12-11
+Ahmed Abdelaziz,+201123828404,ahmed.abdelaziz@company.com.eg,Delta Logistics,Aswan,Road,148.74,2026-11-09
+Ahmed Abdelaziz,+201237055880,ahmed.abdelaziz@yahoo.com,Aswan Air Cargo,Alexandria,Customs,944.39,2026-11-26
+Dina Abdelaziz,+201201791770,dina.abdelaziz@company.com.eg,Cairo Cargo,Tanta,Road,1635.52,2026-11-18
+Mona Abdelaziz,+201519107825,mona.abdelaziz@gmail.com,Alex Trans,Port Said,Road,1118.44,2026-11-30
+Nour Abdelaziz,+201591884295,nour.abdelaziz@gmail.com,Red Sea Shipping,Alexandria,Sea,382.82,2026-12-03
+Mohamed Fathy,+201238969966,mohamed.fathy@gmail.com,Tanta Traders,Damietta,Road,583.85,2026-11-17
+Dina Hassan,+201061821879,dina.hassan@yahoo.com,Mansoura Express,Giza,Air,571.44,2026-12-03
+Rana Kamel,+201551717287,rana.kamel@gmail.com,Alex Trans,Aswan,Customs,175.12,2026-12-02
+Ali Fathy,+201249901695,ali.fathy@yahoo.com,Aswan Air Cargo,Damietta,Road,2256.65,2026-12-09
+Dina Abdelaziz,+201096952906,dina.abdelaziz@company.com.eg,Suez Lines,Giza,Road,1230.67,2026-12-05
+Nour Sami,+201292149005,nour.sami@yahoo.com,Tanta Traders,Cairo,Air,323.73,2026-11-21
+Ahmed Sami,+201596607897,ahmed.sami@company.com.eg,Tanta Traders,Tanta,Customs,1528.04,2026-11-10
+Mahmoud Fouad,+201180259763,mahmoud.fouad@yahoo.com,Aswan Air Cargo,Aswan,Air,1467.23,2026-11-30
+Rana Ibrahim,+201577258911,rana.ibrahim@gmail.com,Alex Trans,Giza,Sea,2336.23,2026-11-30
+Hoda Abdelaziz,+201021654327,hoda.abdelaziz@company.com.eg,Red Sea Shipping,Port Said,Air,,2026-11-05
+Nour Abdelaziz,+201047246851,nour.abdelaziz@company.com.eg,Giza Movers,Aswan,Road,1352.96,2026-11-17
+Mohamed Mostafa,+201063631472,mohamed.mostafa@yahoo.com,Cairo Cargo,Aswan,Road,101.35,2026-11-27
+Mohamed Hassan,+201515263271,mohamed.hassan@company.com.eg,Nile Freight,Tanta,Customs,129.78,2026-12-07
+Youssef Abdelaziz,+201021055969,youssef.abdelaziz@yahoo.com,Red Sea Shipping,Port Said,Air,2000.26,2026-11-26
+Hoda Rashad,+201131437062,hoda.rashad@gmail.com,Red Sea Shipping,Port Said,Road,314.92,2026-11-07
+Khaled Abdelaziz,+201565373797,khaled.abdelaziz@yahoo.com,Cairo Cargo,Giza,Sea,958.25,2026-11-01
+Mohamed Abdelaziz,+201217252367,mohamed.abdelaziz@gmail.com,Alex Trans,Aswan,Sea,643.62,2026-11-14
+Ali El-Sayed,+201517636561,ali.elsayed@gmail.com,Cairo Cargo,Giza,Sea,744.24,2026-11-01
+Youssef Fathy,+201121502894,youssef.fathy@gmail.com,Nile Freight,Cairo,Road,994.57,2026-11-11
+Dina Hassan,+201117055090,dina.hassan@yahoo.com,Nile Freight,Damietta,Air,2175.02,2026-12-01
+Mona Ibrahim,+201293022311,mona.ibrahim@gmail.com,Giza Movers,Port Said,Road,130.46,2026-11-02
+Ahmed Hassan,+201121235837,ahmed.hassan@company.com.eg,Cairo Cargo,Alexandria,Road,1052.74,2026-11-24
+Mohamed Sami,+201548360585,mohamed.sami@company.com.eg,Giza Movers,Tanta,Road,944.19,2026-11-28
+Hoda Ibrahim,+201522468815,hoda.ibrahim@yahoo.com,Giza Movers,Damietta,Road,1306.54,2026-11-15
+Ahmed Fathy,+201513638771,ahmed.fathy@gmail.com,Giza Movers,Alexandria,Road,78.24,2026-11-22
+Mohamed Sami,+201525962915,mohamed.sami@yahoo.com,Alex Trans,Damietta,Customs,1252.28,2026-11-06
+Mahmoud Hassan,+201285553915,mahmoud.hassan@yahoo.com,Delta Logistics,Giza,Road,644.61,2026-11-14
+Khaled Abdelaziz,+201556020533,khaled.abdelaziz@yahoo.com,Delta Logistics,Alexandria,Air,2398.24,2026-11-14
+Ahmed Mostafa,+201090106098,ahmed.mostafa@yahoo.com,Aswan Air Cargo,Tanta,Sea,2097.18,2026-11-06
+Youssef Abdelaziz,+201017968616,youssef.abdelaziz@company.com.eg,Giza Movers,Tanta,Air,992.52,2026-12-07
+Nour Abdelaziz,+201505112254,nour.abdelaziz@gmail.com,Giza Movers,Giza,Air,1794.56,2026-11-09
+Hoda Ibrahim,+201049592953,hoda.ibrahim@company.com.eg,Giza Movers,Alexandria,Sea,2181.29,2026-11-12
+Mona Ibrahim,+201032565030,mona.ibrahim@yahoo.com,Suez Lines,Giza,Sea,122.09,2026-12-05
+Sara Fathy,+201287942420,sara.fathy@gmail.com,Giza Movers,Port Said,Air,2379.94,2026-11-06
+Rana Kamel,+201529805359,rana.kamel@gmail.com,Aswan Air Cargo,Cairo,Customs,1092.02,2026-11-09
+Dina El-Sayed,+201580885523,dina.elsayed@yahoo.com,Alex Trans,Alexandria,Customs,2189.0,2026-11-13
+Ali Sami,+201500937848,ali.sami@yahoo.com,Aswan Air Cargo,Alexandria,Customs,768.4,2026-12-11
+Mohamed Kamel,+201222236395,mohamed.kamel@yahoo.com,Mansoura Express,Suez,Customs,1479.26,2026-12-11
+Sara Kamel,+201254343603,sara.kamel@gmail.com,Delta Logistics,Aswan,Sea,1639.9,2026-11-30
+Nour Abdelaziz,+201194997388,nour.abdelaziz@yahoo.com,Cairo Cargo,Cairo,Sea,51.53,2026-11-08
+Youssef El-Sayed,+201568745507,youssef.elsayed@gmail.com,Delta Logistics,Giza,Customs,352.87,2026-11-11
+Ahmed Sami,+201247753479,ahmed.sami@company.com.eg,Mansoura Express,Damietta,Road,671.51,2026-11-23
+Mahmoud Kamel,+201284688446,mahmoud.kamel@yahoo.com,Tanta Traders,Tanta,Road,1089.45,2026-11-15
+Hoda Kamel,+201007342496,hoda.kamel@gmail.com,Nile Freight,Tanta,Air,2159.15,2026-11-24
+Mona Mostafa,+201063998876,mona.mostafa@gmail.com,Giza Movers,Tanta,Road,2264.21,2026-11-03
+Nour Kamel,+201234627968,nour.kamel@yahoo.com,Delta Logistics,Alexandria,Customs,343.51,2026-11-22
+Ahmed Hassan,+201104181587,ahmed.hassan@company.com.eg,Alex Trans,Tanta,Customs,312.05,2026-11-10
+Sara Fathy,+201524014128,sara.fathy@gmail.com,Alex Trans,Damietta,Air,120.99,2026-12-06
+Mona Hassan,+201172103505,mona.hassan@yahoo.com,Mansoura Express,Alexandria,Road,825.1,2026-11-02
+Ahmed Rashad,+201138358731,ahmed.rashad@company.com.eg,Mansoura Express,Port Said,Air,462.6,2026-12-01
+Rana Abdelaziz,+201140138243,rana.abdelaziz@yahoo.com,Mansoura Express,Damietta,Air,593.1,2026-12-07
+Mona Mostafa,+201071758323,mona.mostafa@gmail.com,Aswan Air Cargo,Cairo,Road,720.11,2026-11-12
+Ali Ibrahim,+201132744768,ali.ibrahim@company.com.eg,Mansoura Express,Port Said,Air,2032.97,2026-11-12
+Dina Fouad,+201132379361,dina.fouad@yahoo.com,Tanta Traders,Cairo,Sea,353.18,2026-12-10
+Ali El-Sayed,+201076563324,ali.elsayed@gmail.com,Red Sea Shipping,Damietta,Road,809.59,2026-11-27
+Ahmed Sami,+201080260356,ahmed.sami@company.com.eg,Alex Trans,Port Said,Road,,2026-11-06
+Ahmed Hassan,+201135831239,ahmed.hassan@company.com.eg,Alex Trans,Alexandria,Air,1102.78,2026-11-01
+Mona Fouad,+201178507869,mona.fouad@company.com.eg,Tanta Traders,Cairo,Air,22.31,2026-11-15
+Hoda Mostafa,+201077134612,hoda.mostafa@company.com.eg,Mansoura Express,Alexandria,Road,639.93,2026-11-20
+Ahmed Sami,+201288589029,ahmed.sami@yahoo.com,Suez Lines,Damietta,Air,896.82,2026-11-18
+Khaled Hassan,+201561054390,khaled.hassan@company.com.eg,Red Sea Shipping,Tanta,Road,674.03,2026-11-03
+Youssef Hassan,+201142241669,youssef.hassan@yahoo.com,Giza Movers,Port Said,Air,2304.44,2026-11-01
+Rana Hassan,+201017107439,rana.hassan@gmail.com,Suez Lines,Port Said,Sea,2217.12,2026-11-28
+Nour Abdelaziz,+201097648474,nour.abdelaziz@yahoo.com,Suez Lines,Port Said,Sea,113.45,2026-12-11
+Ahmed Kamel,+201140129559,ahmed.kamel@yahoo.com,Giza Movers,Aswan,Sea,1022.65,2026-12-05
+Dina El-Sayed,+201042804369,dina.elsayed@company.com.eg,Aswan Air Cargo,Aswan,Air,,2026-11-30
+Ahmed Kamel,+201225469512,ahmed.kamel@gmail.com,Red Sea Shipping,Tanta,Customs,1380.02,2026-12-07
+Mona Abdelaziz,+201575343691,mona.abdelaziz@gmail.com,Delta Logistics,Cairo,Customs,1216.18,2026-11-14
+Rana Hassan,+201140750266,rana.hassan@company.com.eg,Alex Trans,Damietta,Road,238.05,2026-11-05
+Dina Ibrahim,+201273770625,dina.ibrahim@yahoo.com,Giza Movers,Tanta,Road,,2026-11-18
+Sara Sami,+201160502925,sara.sami@company.com.eg,Cairo Cargo,Tanta,Sea,1144.86,2026-11-26
+Khaled Hassan,+201539488865,khaled.hassan@company.com.eg,Alex Trans,Alexandria,Road,668.29,2026-11-24
+Dina El-Sayed,+201008731875,dina.elsayed@company.com.eg,Red Sea Shipping,Cairo,Sea,2298.17,2026-12-11
+Ali Ibrahim,+201559730748,ali.ibrahim@gmail.com,Tanta Traders,Alexandria,Customs,570.77,2026-11-19
+Ali Kamel,+201521676541,ali.kamel@company.com.eg,Suez Lines,Giza,Sea,467.63,2026-12-01
+Ahmed Kamel,+201014320585,ahmed.kamel@gmail.com,Suez Lines,Aswan,Customs,845.36,2026-11-02
+Ahmed Abdelaziz,+201282147526,ahmed.abdelaziz@gmail.com,Alex Trans,Giza,Customs,611.18,2026-11-04
+Nour Kamel,+201257545952,nour.kamel@yahoo.com,Delta Logistics,Giza,Air,1948.75,2026-12-09
+Nour Fathy,+201587748071,nour.fathy@yahoo.com,Aswan Air Cargo,Damietta,Sea,2279.04,2026-12-05
+Mahmoud Sami,+201513338373,mahmoud.sami@yahoo.com,Mansoura Express,Suez,Air,1862.61,2026-11-15
+Mohamed Mostafa,+201145897411,mohamed.mostafa@gmail.com,Mansoura Express,Giza,Air,2045.81,2026-12-03
+Mahmoud Fathy,+201130228279,mahmoud.fathy@yahoo.com,Nile Freight,Tanta,Air,,2026-12-08
+Rana Abdelaziz,+201281843720,rana.abdelaziz@yahoo.com,Cairo Cargo,Port Said,Air,1172.58,2026-12-11
+Mohamed Kamel,+201034494205,mohamed.kamel@gmail.com,Giza Movers,Damietta,Customs,1826.0,2026-11-24
+Khaled Fathy,+201074606147,khaled.fathy@gmail.com,Aswan Air Cargo,Cairo,Road,107.77,2026-11-16
+Sara Rashad,+201262365100,sara.rashad@company.com.eg,Cairo Cargo,Suez,Road,2193.94,2026-12-09
+Mohamed El-Sayed,+201240693495,mohamed.elsayed@gmail.com,Alex Trans,Tanta,Air,97.69,2026-11-09
+Mona Sami,+201139474492,mona.sami@yahoo.com,Tanta Traders,Suez,Air,1051.57,2026-12-06
+Mohamed Kamel,+201130019952,mohamed.kamel@yahoo.com,Aswan Air Cargo,Suez,Road,,2026-12-07
+Khaled Kamel,+201255812217,khaled.kamel@yahoo.com,Red Sea Shipping,Port Said,Customs,807.58,2026-11-15
+Ali Hassan,+201179434647,ali.hassan@gmail.com,Mansoura Express,Alexandria,Sea,921.1,2026-12-09
+Hoda Sami,+201280174027,hoda.sami@company.com.eg,Giza Movers,Port Said,Sea,1776.46,2026-11-25
+Hoda Kamel,+201184534090,hoda.kamel@company.com.eg,Mansoura Express,Cairo,Sea,1776.51,2026-11-14
+Mohamed Fathy,+201180702127,mohamed.fathy@company.com.eg,Giza Movers,Suez,Road,1727.68,2026-11-03
+Rana Abdelaziz,+201016248962,rana.abdelaziz@gmail.com,Suez Lines,Tanta,Air,1416.73,2026-11-18
+Youssef Kamel,+201514114150,youssef.kamel@gmail.com,Mansoura Express,Tanta,Customs,2369.86,2026-12-01
+Sara Abdelaziz,+201289383087,sara.abdelaziz@yahoo.com,Aswan Air Cargo,Port Said,Road,602.44,2026-11-16
+Mahmoud Kamel,+201530939120,mahmoud.kamel@company.com.eg,Alex Trans,Damietta,Road,2048.86,2026-11-29
+Khaled Mostafa,+201294937776,khaled.mostafa@company.com.eg,Cairo Cargo,Giza,Sea,2137.45,2026-12-01
+Ali Fouad,+201567978026,ali.fouad@gmail.com,Delta Logistics,Port Said,Sea,1281.35,2026-11-08
+Sara Mostafa,+201056389988,sara.mostafa@gmail.com,Mansoura Express,Giza,Road,,2026-12-03
+Youssef Abdelaziz,+201578499436,youssef.abdelaziz@company.com.eg,Red Sea Shipping,Damietta,Air,,2026-11-04
+Rana Rashad,+201239803276,rana.rashad@company.com.eg,Giza Movers,Giza,Sea,1447.39,2026-11-13
+Dina Kamel,+201062912371,dina.kamel@yahoo.com,Delta Logistics,Giza,Sea,2396.06,2026-12-02
+Nour Hassan,+201123842478,nour.hassan@company.com.eg,Mansoura Express,Port Said,Customs,1587.08,2026-11-01
+Youssef Hassan,+201237442265,youssef.hassan@yahoo.com,Mansoura Express,Cairo,Air,2006.28,2026-11-14
+Mohamed Kamel,+201535234567,mohamed.kamel@gmail.com,Alex Trans,Alexandria,Road,34.18,2026-11-28
+Nour Hassan,+201257863176,nour.hassan@yahoo.com,Red Sea Shipping,Port Said,Air,977.27,2026-12-03
+Nour Rashad,+201532304344,nour.rashad@yahoo.com,Red Sea Shipping,Suez,Customs,962.22,2026-11-20
+Mohamed Sami,+201150463586,mohamed.sami@gmail.com,Alex Trans,Port Said,Road,1402.01,2026-11-21
+Khaled Abdelaziz,+201158626377,khaled.abdelaziz@yahoo.com,Nile Freight,Giza,Air,161.2,2026-11-28
+Sara Fouad,+201289948555,sara.fouad@yahoo.com,Mansoura Express,Suez,Road,1760.52,2026-11-10
+Ali Hassan,+201103174819,ali.hassan@company.com.eg,Delta Logistics,Alexandria,Sea,977.96,2026-11-25
+Ali Mostafa,+201513474434,ali.mostafa@yahoo.com,Aswan Air Cargo,Damietta,Road,200.2,2026-11-07
+Dina Sami,+201147201263,dina.sami@company.com.eg,Red Sea Shipping,Port Said,Sea,969.57,2026-12-09
+Khaled Hassan,+201048883031,khaled.hassan@company.com.eg,Suez Lines,Alexandria,Sea,,2026-11-25
+Mona El-Sayed,+201031219438,mona.elsayed@gmail.com,Suez Lines,Giza,Air,65.94,2026-11-16
+Youssef Kamel,+201587403964,youssef.kamel@gmail.com,Giza Movers,Giza,Air,364.96,2026-11-01
+Ahmed Mostafa,+201281570155,ahmed.mostafa@gmail.com,Cairo Cargo,Alexandria,Sea,2189.71,2026-11-25
+Youssef Abdelaziz,+201568828430,youssef.abdelaziz@gmail.com,Nile Freight,Damietta,Customs,662.41,2026-11-30
+Ali Kamel,+201041663949,ali.kamel@company.com.eg,Delta Logistics,Damietta,Air,1227.47,2026-11-06
+Rana Fathy,+201091629351,rana.fathy@company.com.eg,Cairo Cargo,Damietta,Customs,392.92,2026-11-26
+Youssef Rashad,+201193914539,youssef.rashad@yahoo.com,Alex Trans,Cairo,Road,77.24,2026-11-13
+Nour Sami,+201011227610,nour.sami@company.com.eg,Nile Freight,Tanta,Air,1603.77,2026-11-05
+Sara Hassan,+201091085248,sara.hassan@company.com.eg,Aswan Air Cargo,Giza,Road,1717.65,2026-11-25
+Rana El-Sayed,+201523623412,rana.elsayed@yahoo.com,Aswan Air Cargo,Aswan,Customs,996.42,2026-12-08
+Mona Kamel,+201275545291,mona.kamel@company.com.eg,Delta Logistics,Tanta,Road,1541.61,2026-11-18
+Khaled Hassan,+201554458740,khaled.hassan@yahoo.com,Aswan Air Cargo,Suez,Air,932.33,2026-11-16
+Sara El-Sayed,+201513590644,sara.elsayed@company.com.eg,Tanta Traders,Tanta,Sea,1482.87,2026-11-25
+Dina Fathy,+201222054613,dina.fathy@gmail.com,Nile Freight,Damietta,Air,1628.24,2026-11-16
+Dina Hassan,+201293429749,dina.hassan@yahoo.com,Alex Trans,Suez,Customs,2355.67,2026-11-13
+Ali Hassan,+201167076233,ali.hassan@gmail.com,Delta Logistics,Aswan,Sea,1834.81,2026-12-05
+Ali Rashad,+201573653021,ali.rashad@gmail.com,Cairo Cargo,Giza,Sea,609.54,2026-11-09
+Ahmed Abdelaziz,+201167466269,ahmed.abdelaziz@gmail.com,Tanta Traders,Port Said,Road,1865.84,2026-11-04
+Mahmoud Kamel,+201043204487,mahmoud.kamel@gmail.com,Nile Freight,Giza,Road,1602.92,2026-11-20
+Rana Sami,+201553482135,rana.sami@yahoo.com,Cairo Cargo,Tanta,Road,955.43,2026-11-16
+Ahmed Fouad,+201089076832,ahmed.fouad@company.com.eg,Alex Trans,Damietta,Road,873.59,2026-12-06
+Mona Rashad,+201110405849,mona.rashad@company.com.eg,Alex Trans,Damietta,Customs,,2026-12-10
+Dina Fathy,+201502779220,dina.fathy@gmail.com,Nile Freight,Port Said,Road,691.44,2026-12-07
+Ali Rashad,+201154243168,ali.rashad@yahoo.com,Red Sea Shipping,Suez,Road,2363.76,2026-11-29
+Hoda El-Sayed,+201510468259,hoda.elsayed@gmail.com,Giza Movers,Giza,Air,2346.09,2026-12-03
+Rana Fathy,+201171449044,rana.fathy@gmail.com,Suez Lines,Suez,Road,2099.47,2026-11-02
+Ahmed Sami,+201218758690,ahmed.sami@company.com.eg,Alex Trans,Alexandria,Road,1381.06,2026-12-06
+Rana Kamel,+201273796345,rana.kamel@company.com.eg,Nile Freight,Damietta,Road,2357.93,2026-11-11
+Nour Fathy,+201186606014,nour.fathy@yahoo.com,Aswan Air Cargo,Tanta,Sea,585.97,2026-12-06
+Mohamed Hassan,+201196285527,mohamed.hassan@company.com.eg,Giza Movers,Suez,Air,610.51,2026-11-09
+Sara Fouad,+201140144423,sara.fouad@gmail.com,Mansoura Express,Giza,Road,87.38,2026-12-11
+Ali Mostafa,+201194076264,ali.mostafa@yahoo.com,Alex Trans,Tanta,Sea,1549.97,2026-11-17
+Sara Hassan,+201527507572,sara.hassan@yahoo.com,Mansoura Express,Port Said,Air,875.54,2026-11-09
+Rana Fathy,+201156235168,rana.fathy@yahoo.com,Tanta Traders,Alexandria,Sea,1489.27,2026-12-03
+Ahmed Kamel,+201123451445,ahmed.kamel@gmail.com,Delta Logistics,Giza,Road,1884.99,2026-12-03
+Mahmoud Rashad,+201039278325,mahmoud.rashad@gmail.com,Tanta Traders,Aswan,Customs,824.58,2026-11-16
+Ahmed Rashad,+201004615626,ahmed.rashad@company.com.eg,Nile Freight,Giza,Customs,25.5,2026-12-05
+Sara Ibrahim,+201108221416,sara.ibrahim@company.com.eg,Aswan Air Cargo,Alexandria,Customs,138.31,2026-11-20
+Mahmoud Kamel,+201065366515,mahmoud.kamel@yahoo.com,Delta Logistics,Damietta,Customs,2396.46,2026-11-01
+Hoda Fouad,+201111874291,hoda.fouad@company.com.eg,Mansoura Express,Aswan,Customs,,2026-11-06
+Hoda Mostafa,+201100900788,hoda.mostafa@yahoo.com,Aswan Air Cargo,Cairo,Road,1652.76,2026-11-25
+Hoda Rashad,+201143745293,hoda.rashad@gmail.com,Mansoura Express,Alexandria,Customs,1970.71,2026-11-04
+Dina Fathy,+201503977684,dina.fathy@yahoo.com,Tanta Traders,Giza,Road,2155.15,2026-11-15
+Hoda Kamel,+201096178021,hoda.kamel@gmail.com,Nile Freight,Alexandria,Air,2067.15,2026-12-02
+Rana Kamel,+201141486378,rana.kamel@company.com.eg,Aswan Air Cargo,Tanta,Sea,919.38,2026-11-27
+Youssef Ibrahim,+201297933061,youssef.ibrahim@yahoo.com,Red Sea Shipping,Tanta,Customs,574.71,2026-11-06
+Rana Hassan,+201554471461,rana.hassan@yahoo.com,Cairo Cargo,Giza,Customs,390.75,2026-11-12
+Mahmoud Hassan,+201075221634,mahmoud.hassan@yahoo.com,Red Sea Shipping,Alexandria,Air,448.2,2026-11-12
+Dina Sami,+201566359593,dina.sami@yahoo.com,Giza Movers,Cairo,Road,1548.6,2026-12-02
+Dina Fouad,+201076452037,dina.fouad@company.com.eg,Giza Movers,Suez,Customs,2213.93,2026-11-01
+Youssef Ibrahim,+201579328474,youssef.ibrahim@company.com.eg,Alex Trans,Alexandria,Customs,1331.93,2026-11-07
+Nour Sami,+201548421192,nour.sami@yahoo.com,Delta Logistics,Suez,Road,2006.07,2026-11-27
+Ahmed Sami,+201149065287,ahmed.sami@yahoo.com,Tanta Traders,Aswan,Air,,2026-12-10
+Ahmed Fouad,+201062963271,ahmed.fouad@gmail.com,Mansoura Express,Suez,Customs,845.69,2026-11-09
+Mahmoud Abdelaziz,+201203025713,mahmoud.abdelaziz@gmail.com,Giza Movers,Cairo,Customs,1417.99,2026-11-25
+Youssef Sami,+201286233758,youssef.sami@company.com.eg,Aswan Air Cargo,Port Said,Sea,1961.36,2026-11-27
+Nour Fathy,+201521238639,nour.fathy@gmail.com,Delta Logistics,Aswan,Air,328.42,2026-11-27
+Khaled Fathy,+201131875475,khaled.fathy@gmail.com,Nile Freight,Giza,Customs,147.27,2026-12-11
+Dina Fathy,+201006902519,dina.fathy@yahoo.com,Nile Freight,Tanta,Road,1676.36,2026-11-03
+Mahmoud Sami,+201532074998,mahmoud.sami@company.com.eg,Mansoura Express,Port Said,Customs,727.37,2026-11-15
+Youssef Sami,+201159252089,youssef.sami@yahoo.com,Red Sea Shipping,Giza,Road,2324.31,2026-11-24
+Khaled El-Sayed,+201159718680,khaled.elsayed@company.com.eg,Suez Lines,Damietta,Air,556.08,2026-11-25
+Dina El-Sayed,+201189712173,dina.elsayed@yahoo.com,Suez Lines,Port Said,Customs,1690.94,2026-11-06
+Dina Rashad,+201093613744,dina.rashad@gmail.com,Suez Lines,Damietta,Sea,47.8,2026-12-02
+Mohamed Sami,+201281258527,mohamed.sami@yahoo.com,Mansoura Express,Port Said,Road,525.09,2026-11-05
+Sara Ibrahim,+201243183924,sara.ibrahim@company.com.eg,Cairo Cargo,Giza,Air,1896.51,2026-11-08
+Ahmed Hassan,+201553026953,ahmed.hassan@company.com.eg,Delta Logistics,Giza,Road,,2026-11-13
+Khaled Fouad,+201142832260,khaled.fouad@company.com.eg,Alex Trans,Aswan,Road,1894.38,2026-11-23
+Mahmoud Fouad,+201501312388,mahmoud.fouad@yahoo.com,Nile Freight,Suez,Sea,514.29,2026-12-02
+Mahmoud Ibrahim,+201562356090,mahmoud.ibrahim@yahoo.com,Tanta Traders,Cairo,Road,1193.13,2026-11-01
+Dina Kamel,+201066787119,dina.kamel@gmail.com,Nile Freight,Damietta,Road,1186.4,2026-11-08
+Rana Ibrahim,+201289809458,rana.ibrahim@gmail.com,Nile Freight,Suez,Air,877.23,2026-11-06
+Ali Sami,+201562225440,ali.sami@yahoo.com,Cairo Cargo,Damietta,Road,506.67,2026-11-18
+Dina El-Sayed,+201115750523,dina.elsayed@company.com.eg,Alex Trans,Suez,Road,835.5,2026-11-17
+Ahmed Fouad,+201171200306,ahmed.fouad@gmail.com,Suez Lines,Alexandria,Road,1233.78,2026-11-04
+Khaled Ibrahim,+201230409605,khaled.ibrahim@gmail.com,Tanta Traders,Alexandria,Road,2002.05,2026-11-02
+Mahmoud Hassan,+201261836976,mahmoud.hassan@company.com.eg,Mansoura Express,Giza,Sea,97.15,2026-11-24
+Khaled Fathy,+201049579994,khaled.fathy@yahoo.com,Delta Logistics,Giza,Air,1236.1,2026-12-11
+Mona El-Sayed,+201074700173,mona.elsayed@yahoo.com,Delta Logistics,Port Said,Sea,2083.74,2026-11-17
+Mona Abdelaziz,+201263315923,mona.abdelaziz@company.com.eg,Nile Freight,Aswan,Air,1658.91,2026-12-07
+Ali Fathy,+201152695694,ali.fathy@gmail.com,Tanta Traders,Damietta,Sea,634.0,2026-11-03
+Khaled El-Sayed,+201516112783,khaled.elsayed@company.com.eg,Red Sea Shipping,Aswan,Air,973.8,2026-11-14
+Ali Fathy,+201530137549,ali.fathy@yahoo.com,Giza Movers,Cairo,Road,2103.63,2026-12-09
+Nour Hassan,+201508805543,nour.hassan@company.com.eg,Giza Movers,Port Said,Air,1010.84,2026-12-01
+Nour Fathy,+201189236934,nour.fathy@company.com.eg,Delta Logistics,Aswan,Customs,2064.68,2026-11-21
+Ahmed Kamel,+201546289176,ahmed.kamel@yahoo.com,Giza Movers,Giza,Air,1044.66,2026-12-02
+Khaled Mostafa,+201198840696,khaled.mostafa@gmail.com,Nile Freight,Tanta,Customs,2100.58,2026-11-03
+Mohamed Ibrahim,+201099085314,mohamed.ibrahim@yahoo.com,Suez Lines,Alexandria,Sea,2375.67,2026-11-11
+Youssef El-Sayed,+201519917918,youssef.elsayed@yahoo.com,Delta Logistics,Giza,Road,1206.84,2026-11-02
+Nour Kamel,+201112864945,nour.kamel@yahoo.com,Delta Logistics,Aswan,Air,1252.26,2026-11-15
+Rana Hassan,+201172250209,rana.hassan@gmail.com,Red Sea Shipping,Giza,Air,30.41,2026-12-07
+Khaled El-Sayed,+201553207038,khaled.elsayed@yahoo.com,Aswan Air Cargo,Giza,Sea,1650.44,2026-11-05
+Khaled Sami,+201511501864,khaled.sami@company.com.eg,Tanta Traders,Damietta,Air,637.66,2026-12-07
+Khaled El-Sayed,+201156487583,khaled.elsayed@company.com.eg,Delta Logistics,Giza,Air,456.09,2026-11-13
+Hoda Ibrahim,+201064913966,hoda.ibrahim@company.com.eg,Cairo Cargo,Damietta,Air,1159.57,2026-11-08
+Hoda Ibrahim,+201134298928,hoda.ibrahim@company.com.eg,Alex Trans,Giza,Road,717.2,2026-11-08
+Nour El-Sayed,+201182108910,nour.elsayed@yahoo.com,Tanta Traders,Suez,Road,128.7,2026-11-10
+Ali Mostafa,+201003627492,ali.mostafa@company.com.eg,Red Sea Shipping,Aswan,Sea,1172.18,2026-11-18
+Dina Fathy,+201041728038,dina.fathy@company.com.eg,Giza Movers,Giza,Sea,1998.78,2026-11-10
+Khaled Mostafa,+201006707532,khaled.mostafa@gmail.com,Giza Movers,Giza,Road,1690.02,2026-11-22
+Khaled Fathy,+201146729204,khaled.fathy@company.com.eg,Mansoura Express,Tanta,Sea,164.37,2026-11-07
+Mona Fouad,+201241349668,mona.fouad@company.com.eg,Tanta Traders,Damietta,Road,775.17,2026-11-30
+Khaled Ibrahim,+201080713586,khaled.ibrahim@gmail.com,Aswan Air Cargo,Suez,Sea,1897.25,2026-11-09
+Mona Abdelaziz,+201289365994,mona.abdelaziz@yahoo.com,Red Sea Shipping,Damietta,Road,2396.09,2026-11-06
+Dina Mostafa,+201563482655,dina.mostafa@gmail.com,Cairo Cargo,Cairo,Air,2191.3,2026-12-10
+Mahmoud Mostafa,+201516349963,mahmoud.mostafa@company.com.eg,Giza Movers,Port Said,Customs,1748.92,2026-12-10
+Hoda Kamel,+201192788959,hoda.kamel@company.com.eg,Cairo Cargo,Port Said,Road,1422.84,2026-11-06
+Youssef Kamel,+201114770164,youssef.kamel@company.com.eg,Giza Movers,Suez,Road,895.72,2026-12-06
+Hoda Abdelaziz,+201186466953,hoda.abdelaziz@gmail.com,Mansoura Express,Aswan,Customs,296.45,2026-12-07
+Ali Rashad,+201148335969,ali.rashad@gmail.com,Alex Trans,Cairo,Air,220.32,2026-11-14
+Rana Rashad,+201108867739,rana.rashad@gmail.com,Mansoura Express,Port Said,Customs,69.37,2026-12-01
+Khaled Ibrahim,+201166167323,khaled.ibrahim@company.com.eg,Delta Logistics,Suez,Road,2170.83,2026-11-18
+Mona Fouad,+201572359639,mona.fouad@yahoo.com,Tanta Traders,Damietta,Customs,135.19,2026-11-18
+Mahmoud Ibrahim,+201169087190,mahmoud.ibrahim@gmail.com,Cairo Cargo,Port Said,Air,1873.52,2026-12-08
+Rana Abdelaziz,+201172456231,rana.abdelaziz@gmail.com,Alex Trans,Tanta,Air,1906.24,2026-11-09
+Hoda Mostafa,+201085270600,hoda.mostafa@company.com.eg,Cairo Cargo,Tanta,Sea,67.7,2026-11-28
+Ahmed Rashad,+201257155436,ahmed.rashad@yahoo.com,Cairo Cargo,Suez,Sea,42.01,2026-11-28
+Mona Abdelaziz,+201594921087,mona.abdelaziz@yahoo.com,Mansoura Express,Tanta,Road,1212.32,2026-11-15
+Ali Ibrahim,+201584727475,ali.ibrahim@company.com.eg,Tanta Traders,Damietta,Customs,2304.28,2026-11-04
+Mahmoud Fouad,+201068739243,mahmoud.fouad@company.com.eg,Alex Trans,Aswan,Road,255.03,2026-11-10
+Nour Kamel,+201023021888,nour.kamel@yahoo.com,Red Sea Shipping,Port Said,Air,2291.73,2026-12-11
+Sara Hassan,+201203839698,sara.hassan@yahoo.com,Giza Movers,Suez,Air,926.39,2026-11-21
+Dina Kamel,+201127269304,dina.kamel@company.com.eg,Suez Lines,Port Said,Customs,1321.46,2026-11-19
+Khaled El-Sayed,+201010117445,khaled.elsayed@company.com.eg,Tanta Traders,Giza,Sea,1744.72,2026-11-11
+Ahmed Fouad,+201501154065,ahmed.fouad@yahoo.com,Mansoura Express,Damietta,Road,2077.77,2026-12-09
+Dina Rashad,+201075138678,dina.rashad@gmail.com,Tanta Traders,Suez,Sea,777.03,2026-12-10
+Youssef Rashad,+201063262742,youssef.rashad@yahoo.com,Cairo Cargo,Suez,Sea,1551.92,2026-12-09
+Mohamed Sami,+201025572413,mohamed.sami@yahoo.com,Delta Logistics,Damietta,Air,1554.02,2026-12-09
+Ali Abdelaziz,+201584634210,ali.abdelaziz@yahoo.com,Mansoura Express,Cairo,Air,1330.63,2026-11-07
+Hoda Abdelaziz,+201247475372,hoda.abdelaziz@company.com.eg,Giza Movers,Port Said,Road,2096.06,2026-12-03
+Sara Mostafa,+201163863813,sara.mostafa@yahoo.com,Red Sea Shipping,Giza,Customs,925.45,2026-11-07
+Ahmed Ibrahim,+201294242175,ahmed.ibrahim@gmail.com,Giza Movers,Cairo,Air,1888.28,2026-11-19
+Ali El-Sayed,+201293339385,ali.elsayed@gmail.com,Red Sea Shipping,Port Said,Customs,1529.62,2026-11-20
+Rana Fathy,+201506321394,rana.fathy@yahoo.com,Giza Movers,Suez,Sea,1064.69,2026-11-13
+Nour Fouad,+201037275244,nour.fouad@company.com.eg,Red Sea Shipping,Giza,Road,1352.2,2026-12-11
+Mona Rashad,+201141241389,mona.rashad@yahoo.com,Aswan Air Cargo,Port Said,Customs,653.22,2026-11-15
+Hoda Ibrahim,+201199488568,hoda.ibrahim@company.com.eg,Cairo Cargo,Suez,Road,442.33,2026-11-25
+Youssef Rashad,+201230290775,youssef.rashad@yahoo.com,Aswan Air Cargo,Tanta,Sea,661.3,2026-11-09
+Mohamed Ibrahim,+201530668757,mohamed.ibrahim@yahoo.com,Cairo Cargo,Alexandria,Air,1190.99,2026-11-06
+Youssef El-Sayed,+201562358943,youssef.elsayed@yahoo.com,Aswan Air Cargo,Cairo,Road,1193.54,2026-11-27
+Dina Fathy,+201589131197,dina.fathy@company.com.eg,Aswan Air Cargo,Tanta,Air,,2026-11-09
+Mona Fouad,+201083113698,mona.fouad@gmail.com,Giza Movers,Suez,Sea,437.75,2026-11-19
+Mona Mostafa,+201072030961,mona.mostafa@yahoo.com,Aswan Air Cargo,Cairo,Customs,50.87,2026-11-29
+Hoda El-Sayed,+201244992887,hoda.elsayed@gmail.com,Aswan Air Cargo,Suez,Road,,2026-12-08
+Mona Abdelaziz,+201286250987,mona.abdelaziz@yahoo.com,Suez Lines,Giza,Customs,1451.2,2026-11-26
+Rana Fathy,+201156774051,rana.fathy@gmail.com,Delta Logistics,Damietta,Road,1658.97,2026-11-09
+Rana Hassan,+201074184924,rana.hassan@gmail.com,Red Sea Shipping,Suez,Sea,2115.76,2026-11-07
+Khaled Hassan,+201287793676,khaled.hassan@company.com.eg,Alex Trans,Giza,Air,206.97,2026-11-28
+Hoda Ibrahim,+201532270880,hoda.ibrahim@company.com.eg,Cairo Cargo,Suez,Sea,502.73,2026-12-04
+Sara Sami,+201016521388,sara.sami@yahoo.com,Delta Logistics,Alexandria,Air,934.63,2026-11-13
+Nour Sami,+201573976433,nour.sami@yahoo.com,Mansoura Express,Suez,Road,1642.54,2026-11-20
+Nour Sami,+201513967138,nour.sami@yahoo.com,Suez Lines,Suez,Sea,1052.19,2026-11-05
+Ahmed Fouad,+201525620838,ahmed.fouad@company.com.eg,Tanta Traders,Giza,Road,2194.77,2026-11-13
+Youssef Fathy,+201206530018,youssef.fathy@yahoo.com,Suez Lines,Giza,Sea,1922.03,2026-11-16
+Nour Kamel,+201299074358,nour.kamel@yahoo.com,Tanta Traders,Port Said,Sea,26.74,2026-12-04
+Khaled Fouad,+201224003007,khaled.fouad@company.com.eg,Tanta Traders,Aswan,Road,1879.26,2026-11-23
+Rana Mostafa,+201150736012,rana.mostafa@yahoo.com,Cairo Cargo,Cairo,Air,1054.91,2026-11-20
+Khaled Hassan,+201598536642,khaled.hassan@company.com.eg,Red Sea Shipping,Damietta,Customs,1327.77,2026-11-15
+Dina Abdelaziz,+201203622952,dina.abdelaziz@yahoo.com,Cairo Cargo,Giza,Customs,1014.57,2026-12-02
+Sara Kamel,+201527529035,sara.kamel@gmail.com,Alex Trans,Damietta,Customs,,2026-11-23
+Sara Hassan,+201174056345,sara.hassan@gmail.com,Red Sea Shipping,Giza,Air,741.35,2026-12-05
+Ahmed Sami,+201231397497,ahmed.sami@company.com.eg,Tanta Traders,Cairo,Air,1439.54,2026-11-21
+Mahmoud Ibrahim,+201235069126,mahmoud.ibrahim@company.com.eg,Nile Freight,Suez,Customs,778.24,2026-11-23
+Mohamed Fouad,+201049661277,mohamed.fouad@company.com.eg,Aswan Air Cargo,Cairo,Air,2193.72,2026-11-26
+Khaled Abdelaziz,+201586726232,khaled.abdelaziz@company.com.eg,Nile Freight,Damietta,Road,2045.71,2026-12-01
+Rana Sami,+201583747957,rana.sami@yahoo.com,Aswan Air Cargo,Giza,Sea,1772.39,2026-11-28
+Dina Fouad,+201012659984,dina.fouad@company.com.eg,Suez Lines,Damietta,Air,55.5,2026-12-01
+Ahmed El-Sayed,+201125898879,ahmed.elsayed@yahoo.com,Aswan Air Cargo,Aswan,Road,2079.84,2026-11-19
+Mohamed Fathy,+201038217486,mohamed.fathy@yahoo.com,Suez Lines,Giza,Customs,1324.15,2026-12-02
+Nour El-Sayed,+201102830524,nour.elsayed@gmail.com,Cairo Cargo,Cairo,Air,2000.41,2026-11-05
+Youssef El-Sayed,+201250493408,youssef.elsayed@company.com.eg,Delta Logistics,Alexandria,Customs,424.29,2026-11-20
+Mona Mostafa,+201026717365,mona.mostafa@company.com.eg,Red Sea Shipping,Port Said,Road,952.7,2026-11-05
+Mahmoud Kamel,+201539367293,mahmoud.kamel@yahoo.com,Cairo Cargo,Port Said,Customs,,2026-11-21
+Mona Rashad,+201261594650,mona.rashad@yahoo.com,Red Sea Shipping,Cairo,Air,800.51,2026-11-26
+Dina Hassan,+201048572585,dina.hassan@gmail.com,Alex Trans,Alexandria,Customs,,2026-11-15
+Ahmed Sami,+201267438817,ahmed.sami@gmail.com,Mansoura Express,Damietta,Sea,1068.58,2026-11-29
+Ali Mostafa,+201240641759,ali.mostafa@company.com.eg,Delta Logistics,Cairo,Customs,1048.77,2026-11-20
+Mohamed Rashad,+201238671142,mohamed.rashad@company.com.eg,Suez Lines,Alexandria,Road,206.32,2026-11-06
+Ali Hassan,+201293869720,ali.hassan@yahoo.com,Red Sea Shipping,Alexandria,Air,1116.75,2026-11-06
+Ahmed Ibrahim,+201592414557,ahmed.ibrahim@yahoo.com,Mansoura Express,Port Said,Road,293.89,2026-11-21
+Ali Fathy,+201544960443,ali.fathy@yahoo.com,Giza Movers,Damietta,Sea,,2026-12-09
+Mona Hassan,+201504439818,mona.hassan@yahoo.com,Suez Lines,Damietta,Customs,461.21,2026-12-01
+Hoda Mostafa,+201266570255,hoda.mostafa@yahoo.com,Cairo Cargo,Port Said,Road,598.39,2026-11-24
+Khaled Kamel,+201175580366,khaled.kamel@yahoo.com,Nile Freight,Damietta,Sea,1237.42,2026-11-08
+Dina Sami,+201526917713,dina.sami@company.com.eg,Nile Freight,Damietta,Road,702.89,2026-11-26
+Sara Kamel,+201281728237,sara.kamel@yahoo.com,Red Sea Shipping,Port Said,Sea,1926.67,2026-11-20
+Khaled Sami,+201166502800,khaled.sami@company.com.eg,Cairo Cargo,Cairo,Customs,1339.18,2026-11-06
+Hoda Sami,+201037237145,hoda.sami@company.com.eg,Tanta Traders,Suez,Sea,2195.87,2026-11-11
+Rana Ibrahim,+201285372308,rana.ibrahim@yahoo.com,Alex Trans,Alexandria,Sea,521.25,2026-11-09
+Youssef Ibrahim,+201143738916,youssef.ibrahim@yahoo.com,Aswan Air Cargo,Giza,Air,996.34,2026-11-20
+Mahmoud Sami,+201541991339,mahmoud.sami@company.com.eg,Giza Movers,Aswan,Air,999.82,2026-11-08
+Nour Abdelaziz,+201505968922,nour.abdelaziz@gmail.com,Aswan Air Cargo,Port Said,Air,2076.16,2026-12-07
+Mohamed Sami,+201166262252,mohamed.sami@gmail.com,Giza Movers,Suez,Sea,558.27,2026-11-20
+Hoda Ibrahim,+201267568908,hoda.ibrahim@yahoo.com,Tanta Traders,Giza,Road,1096.98,2026-11-08
+Ali Ibrahim,+201139082358,ali.ibrahim@gmail.com,Delta Logistics,Tanta,Air,135.31,2026-11-20
+Rana Abdelaziz,+201005560111,rana.abdelaziz@yahoo.com,Tanta Traders,Port Said,Sea,1393.85,2026-11-10
+Dina Mostafa,+201196184872,dina.mostafa@gmail.com,Red Sea Shipping,Aswan,Air,,2026-11-17
+Mona El-Sayed,+201189771588,mona.elsayed@gmail.com,Cairo Cargo,Aswan,Road,832.48,2026-11-04
+Nour Hassan,+201160305063,nour.hassan@gmail.com,Cairo Cargo,Port Said,Customs,1466.4,2026-11-13
+Mona El-Sayed,+201144317831,mona.elsayed@yahoo.com,Red Sea Shipping,Cairo,Air,1600.25,2026-11-16
+Mohamed Mostafa,+201191611796,mohamed.mostafa@yahoo.com,Suez Lines,Damietta,Sea,1678.02,2026-11-20
+Ali Mostafa,+201174001114,ali.mostafa@company.com.eg,Suez Lines,Tanta,Road,2153.19,2026-11-30
+Mahmoud Fouad,+201075252611,mahmoud.fouad@company.com.eg,Mansoura Express,Aswan,Road,1924.63,2026-11-14
+Mona Hassan,+201092595467,mona.hassan@yahoo.com,Mansoura Express,Cairo,Air,2194.18,2026-11-10
+Mona Fathy,+201583455655,mona.fathy@yahoo.com,Nile Freight,Alexandria,Air,2100.14,2026-11-13
+Dina Abdelaziz,+201055902346,dina.abdelaziz@company.com.eg,Delta Logistics,Aswan,Sea,1411.2,2026-11-05
+Mona Fouad,+201292156463,mona.fouad@yahoo.com,Cairo Cargo,Giza,Customs,,2026-11-11
+Khaled Hassan,+201160920168,khaled.hassan@yahoo.com,Suez Lines,Aswan,Air,1302.3,2026-11-07
+Mahmoud Abdelaziz,+201035380608,mahmoud.abdelaziz@gmail.com,Red Sea Shipping,Damietta,Air,1456.1,2026-11-04
+Mahmoud Fouad,+201108183337,mahmoud.fouad@yahoo.com,Aswan Air Cargo,Port Said,Air,95.04,2026-11-11
+Khaled El-Sayed,+201596527850,khaled.elsayed@yahoo.com,Tanta Traders,Tanta,Air,704.74,2026-11-01
+Hoda Fathy,+201527469852,hoda.fathy@company.com.eg,Aswan Air Cargo,Alexandria,Air,1701.69,2026-11-18
+Sara Kamel,+201559954731,sara.kamel@gmail.com,Red Sea Shipping,Cairo,Road,1088.24,2026-11-30
+Dina Sami,+201550193898,dina.sami@gmail.com,Aswan Air Cargo,Giza,Road,325.74,2026-11-29
+Hoda Abdelaziz,+201275504684,hoda.abdelaziz@gmail.com,Suez Lines,Alexandria,Air,,2026-11-09
+Hoda El-Sayed,+201567060524,hoda.elsayed@company.com.eg,Cairo Cargo,Alexandria,Air,1434.54,2026-12-02
+Ahmed Kamel,+201208422746,ahmed.kamel@company.com.eg,Nile Freight,Giza,Road,2225.85,2026-11-18
+Mohamed Fathy,+201515101644,mohamed.fathy@gmail.com,Cairo Cargo,Cairo,Road,353.78,2026-11-06
+Khaled Kamel,+201526917234,khaled.kamel@company.com.eg,Alex Trans,Aswan,Sea,914.27,2026-11-10
+Ahmed Fouad,+201208341224,ahmed.fouad@gmail.com,Nile Freight,Alexandria,Road,365.28,2026-11-19
+Ali Fathy,+201584923234,ali.fathy@company.com.eg,Cairo Cargo,Giza,Customs,1569.61,2026-11-03
+Mohamed Sami,+201233489131,mohamed.sami@gmail.com,Tanta Traders,Suez,Air,1593.1,2026-12-05
+Ahmed Kamel,+201269610137,ahmed.kamel@yahoo.com,Nile Freight,Cairo,Road,1661.05,2026-11-15
+Mona Mostafa,+201209898921,mona.mostafa@gmail.com,Nile Freight,Aswan,Sea,1475.94,2026-11-19
+Mona Ibrahim,+201572182743,mona.ibrahim@company.com.eg,Cairo Cargo,Damietta,Road,1320.05,2026-11-16
+Ahmed Abdelaziz,+201566277535,ahmed.abdelaziz@company.com.eg,Tanta Traders,Giza,Sea,1593.54,2026-11-15
+Nour Mostafa,+201249446779,nour.mostafa@company.com.eg,Giza Movers,Cairo,Customs,579.67,2026-11-27
+Rana Kamel,+201021758665,rana.kamel@gmail.com,Nile Freight,Tanta,Road,1914.72,2026-11-13
+Hoda Abdelaziz,+201029665881,hoda.abdelaziz@company.com.eg,Tanta Traders,Damietta,Customs,1536.91,2026-11-06
+Mohamed Sami,+201056190584,mohamed.sami@company.com.eg,Alex Trans,Aswan,Air,1733.14,2026-11-06
+Hoda Sami,+201191225471,hoda.sami@company.com.eg,Red Sea Shipping,Cairo,Road,787.79,2026-11-19
+Dina Mostafa,+201210131666,dina.mostafa@company.com.eg,Nile Freight,Damietta,Customs,533.96,2026-11-02
+Hoda Mostafa,+201141354180,hoda.mostafa@company.com.eg,Delta Logistics,Alexandria,Sea,1834.0,2026-12-04
+Sara Sami,+201585132201,sara.sami@yahoo.com,Red Sea Shipping,Damietta,Road,882.78,2026-12-10
+Mahmoud Abdelaziz,+201256820505,mahmoud.abdelaziz@gmail.com,Cairo Cargo,Alexandria,Customs,1338.94,2026-11-22
+Khaled Rashad,+201114611024,khaled.rashad@company.com.eg,Giza Movers,Cairo,Air,2228.09,2026-11-06
+Sara Mostafa,+201233434544,sara.mostafa@yahoo.com,Suez Lines,Giza,Road,1988.45,2026-11-18
+Dina Hassan,+201050204360,dina.hassan@gmail.com,Alex Trans,Giza,Road,886.28,2026-11-22
+Nour El-Sayed,+201298792435,nour.elsayed@company.com.eg,Suez Lines,Giza,Sea,592.07,2026-12-07
+Youssef Kamel,+201590897976,youssef.kamel@gmail.com,Alex Trans,Port Said,Customs,1664.61,2026-11-23
+Youssef El-Sayed,+201072853751,youssef.elsayed@yahoo.com,Aswan Air Cargo,Port Said,Sea,3.83,2026-11-30
+Nour Hassan,+201591831867,nour.hassan@gmail.com,Suez Lines,Tanta,Sea,338.13,2026-12-05
+Mahmoud El-Sayed,+201274572989,mahmoud.elsayed@yahoo.com,Tanta Traders,Aswan,Road,1592.6,2026-12-04
+Mona Sami,+201172832936,mona.sami@company.com.eg,Aswan Air Cargo,Giza,Customs,2292.84,2026-11-13
+Mona Abdelaziz,+201056037145,mona.abdelaziz@company.com.eg,Cairo Cargo,Aswan,Customs,408.79,2026-11-07
+Nour Fouad,+201079503834,nour.fouad@company.com.eg,Alex Trans,Tanta,Customs,2098.59,2026-12-08
+Nour El-Sayed,+201258716442,nour.elsayed@gmail.com,Suez Lines,Tanta,Customs,1831.99,2026-11-19
+Dina Mostafa,+201095393130,dina.mostafa@gmail.com,Suez Lines,Aswan,Customs,,2026-11-19
+Youssef Fouad,+201204214437,youssef.fouad@company.com.eg,Suez Lines,Damietta,Sea,746.04,2026-11-12
+Dina Ibrahim,+201502299121,dina.ibrahim@company.com.eg,Giza Movers,Tanta,Road,674.86,2026-11-10
+Ahmed Ibrahim,+201527919552,ahmed.ibrahim@yahoo.com,Tanta Traders,Tanta,Sea,1778.15,2026-11-18
+Hoda Hassan,+201014888575,hoda.hassan@gmail.com,Cairo Cargo,Giza,Customs,2065.06,2026-11-27
+Ali El-Sayed,+201243553130,ali.elsayed@yahoo.com,Red Sea Shipping,Cairo,Air,904.1,2026-11-16
+Khaled Mostafa,+201107681606,khaled.mostafa@yahoo.com,Nile Freight,Aswan,Customs,1242.96,2026-11-29
+Khaled Fathy,+201529923967,khaled.fathy@company.com.eg,Alex Trans,Damietta,Customs,1578.96,2026-12-09
+Nour El-Sayed,+201581019702,nour.elsayed@company.com.eg,Suez Lines,Cairo,Customs,1015.25,2026-11-03
+Mohamed Hassan,+201044992026,mohamed.hassan@gmail.com,Aswan Air Cargo,Tanta,Sea,923.92,2026-11-03
+Ahmed Mostafa,+201028381941,ahmed.mostafa@gmail.com,Cairo Cargo,Port Said,Road,135.27,2026-12-07
+Khaled Sami,+201209015472,khaled.sami@yahoo.com,Aswan Air Cargo,Suez,Air,1098.95,2026-11-22
+Nour Abdelaziz,+201545754154,nour.abdelaziz@yahoo.com,Tanta Traders,Cairo,Customs,686.2,2026-11-14
+Khaled Rashad,+201541707724,khaled.rashad@yahoo.com,Nile Freight,Cairo,Road,447.45,2026-11-16
+Mohamed Sami,+201181008392,mohamed.sami@yahoo.com,Mansoura Express,Alexandria,Road,1043.78,2026-11-07
+Youssef El-Sayed,+201259442533,youssef.elsayed@gmail.com,Red Sea Shipping,Aswan,Customs,1086.72,2026-11-22
+Mona Sami,+201107868373,mona.sami@gmail.com,Delta Logistics,Alexandria,Road,1057.48,2026-11-03
+Ahmed El-Sayed,+201137509303,ahmed.elsayed@gmail.com,Suez Lines,Tanta,Air,604.19,2026-11-30
+Ahmed Kamel,+201007217090,ahmed.kamel@gmail.com,Delta Logistics,Aswan,Road,1563.03,2026-12-05
+Hoda Ibrahim,+201065687891,hoda.ibrahim@yahoo.com,Tanta Traders,Suez,Customs,910.59,2026-11-30
+Ali Fouad,+201062192592,ali.fouad@yahoo.com,Suez Lines,Aswan,Road,1303.16,2026-11-01
+Khaled Fathy,+201552808347,khaled.fathy@yahoo.com,Mansoura Express,Aswan,Road,845.06,2026-11-13
+Nour Sami,+201144051492,nour.sami@yahoo.com,Tanta Traders,Tanta,Road,1445.54,2026-11-03
+Mona Mostafa,+201199374471,mona.mostafa@gmail.com,Alex Trans,Giza,Sea,1992.39,2026-11-26
+Ahmed Fouad,+201199489438,ahmed.fouad@company.com.eg,Cairo Cargo,Tanta,Sea,,2026-12-04
+Ali Hassan,+201268666208,ali.hassan@gmail.com,Tanta Traders,Suez,Road,800.19,2026-12-11
+Mona Fouad,+201291044696,mona.fouad@gmail.com,Aswan Air Cargo,Suez,Air,557.42,2026-12-03
+Hoda Fathy,+201034587528,hoda.fathy@gmail.com,Delta Logistics,Damietta,Sea,,2026-12-09
+Sara Rashad,+201537475864,sara.rashad@yahoo.com,Suez Lines,Tanta,Air,,2026-11-05
+Sara Sami,+201200144944,sara.sami@gmail.com,Suez Lines,Tanta,Air,883.01,2026-11-05
+Dina Fouad,+201504146744,dina.fouad@gmail.com,Mansoura Express,Alexandria,Air,897.74,2026-11-09
+Rana Mostafa,+201527668193,rana.mostafa@company.com.eg,Delta Logistics,Tanta,Sea,541.33,2026-11-29
+Dina El-Sayed,+201126831897,dina.elsayed@yahoo.com,Delta Logistics,Suez,Air,1450.56,2026-11-02
+Khaled Fathy,+201160126658,khaled.fathy@company.com.eg,Mansoura Express,Suez,Sea,404.1,2026-12-09
+Nour Ibrahim,+201548398028,nour.ibrahim@company.com.eg,Mansoura Express,Cairo,Sea,1429.89,2026-11-12
+Nour Hassan,+201573910117,nour.hassan@company.com.eg,Suez Lines,Alexandria,Air,315.77,2026-11-13
+Sara Kamel,+201051053676,sara.kamel@company.com.eg,Delta Logistics,Aswan,Road,1602.99,2026-12-01
+Nour Mostafa,+201548297075,nour.mostafa@gmail.com,Mansoura Express,Suez,Customs,656.14,2026-11-17
+Rana Fouad,+201194137040,rana.fouad@company.com.eg,Red Sea Shipping,Port Said,Customs,1986.51,2026-11-25
+Mahmoud Ibrahim,+201210791139,mahmoud.ibrahim@gmail.com,Delta Logistics,Alexandria,Customs,1197.4,2026-11-14
+Dina Ibrahim,+201280819573,dina.ibrahim@yahoo.com,Alex Trans,Giza,Road,2032.12,2026-11-18
+Ali Sami,+201183734905,ali.sami@gmail.com,Alex Trans,Damietta,Sea,,2026-11-15
+Hoda Sami,+201057438314,hoda.sami@yahoo.com,Nile Freight,Giza,Air,633.14,2026-12-10
+Mahmoud El-Sayed,+201139746847,mahmoud.elsayed@gmail.com,Cairo Cargo,Alexandria,Air,352.41,2026-11-05
+Khaled Sami,+201587036351,khaled.sami@company.com.eg,Alex Trans,Giza,Road,1861.22,2026-11-06
+Mona Hassan,+201228709623,mona.hassan@company.com.eg,Aswan Air Cargo,Aswan,Sea,1278.5,2026-12-08
+Sara Mostafa,+201086611799,sara.mostafa@gmail.com,Red Sea Shipping,Damietta,Sea,844.05,2026-11-18
+Mahmoud Hassan,+201184504956,mahmoud.hassan@yahoo.com,Red Sea Shipping,Damietta,Road,1926.18,2026-11-14
+Mohamed Fathy,+201029540740,mohamed.fathy@gmail.com,Red Sea Shipping,Alexandria,Customs,251.95,2026-11-08
+Mohamed Mostafa,+201513511293,mohamed.mostafa@company.com.eg,Alex Trans,Aswan,Road,2307.71,2026-11-24
+Mohamed Ibrahim,+201262012329,mohamed.ibrahim@yahoo.com,Suez Lines,Aswan,Road,1259.23,2026-11-02
+Mona Hassan,+201198901417,mona.hassan@gmail.com,Giza Movers,Giza,Customs,1975.68,2026-11-26
+Mohamed Hassan,+201106285093,mohamed.hassan@yahoo.com,Suez Lines,Damietta,Road,1188.67,2026-11-24
+Mohamed El-Sayed,+201548020886,mohamed.elsayed@gmail.com,Nile Freight,Tanta,Customs,2202.23,2026-11-11
+Mona El-Sayed,+201540574620,mona.elsayed@gmail.com,Cairo Cargo,Giza,Customs,1629.54,2026-12-01
+Ali Rashad,+201171919926,ali.rashad@yahoo.com,Giza Movers,Tanta,Air,2102.32,2026-11-03
+Dina El-Sayed,+201122985263,dina.elsayed@company.com.eg,Delta Logistics,Cairo,Air,1375.29,2026-11-21
+Ahmed Hassan,+201161443438,ahmed.hassan@gmail.com,Suez Lines,Suez,Road,1127.78,2026-12-11
+Dina Rashad,+201180146226,dina.rashad@gmail.com,Cairo Cargo,Alexandria,Air,1429.66,2026-11-18
+Sara Ibrahim,+201109290384,sara.ibrahim@yahoo.com,Red Sea Shipping,Cairo,Sea,325.68,2026-12-05
+Mohamed Ibrahim,+201009417553,mohamed.ibrahim@company.com.eg,Delta Logistics,Giza,Air,1434.44,2026-11-03
+Mohamed Mostafa,+201059258878,mohamed.mostafa@yahoo.com,Aswan Air Cargo,Tanta,Sea,1447.46,2026-12-11
+Youssef Mostafa,+201506676451,youssef.mostafa@gmail.com,Aswan Air Cargo,Suez,Sea,916.01,2026-11-07
+Mona Fouad,+201598892235,mona.fouad@yahoo.com,Delta Logistics,Giza,Air,1455.61,2026-11-18
+Rana El-Sayed,+201210066901,rana.elsayed@yahoo.com,Nile Freight,Damietta,Air,230.87,2026-11-09
+Rana Ibrahim,+201146176671,rana.ibrahim@yahoo.com,Red Sea Shipping,Giza,Customs,483.04,2026-11-10
+Khaled Ibrahim,+201194794938,khaled.ibrahim@company.com.eg,Nile Freight,Port Said,Customs,182.27,2026-12-07
+Mahmoud Fouad,+201038379494,mahmoud.fouad@yahoo.com,Aswan Air Cargo,Giza,Air,2006.08,2026-12-04
+Khaled Hassan,+201510858070,khaled.hassan@yahoo.com,Mansoura Express,Port Said,Road,396.2,2026-11-17
+Ahmed Ibrahim,+201041217604,ahmed.ibrahim@company.com.eg,Tanta Traders,Aswan,Sea,1928.13,2026-11-24
+Mona Abdelaziz,+201515303375,mona.abdelaziz@company.com.eg,Red Sea Shipping,Aswan,Road,380.65,2026-12-07
+Mona Kamel,+201286640919,mona.kamel@gmail.com,Mansoura Express,Damietta,Customs,2051.41,2026-11-23
+Mohamed El-Sayed,+201004370067,mohamed.elsayed@yahoo.com,Suez Lines,Suez,Sea,1614.04,2026-11-07
+Sara Kamel,+201050934076,sara.kamel@yahoo.com,Aswan Air Cargo,Damietta,Customs,1078.15,2026-12-09
+Ali Ibrahim,+201143679307,ali.ibrahim@yahoo.com,Delta Logistics,Aswan,Road,1220.21,2026-11-18
+Mahmoud Fouad,+201138649121,mahmoud.fouad@gmail.com,Tanta Traders,Giza,Sea,2330.01,2026-11-01
+Mona Mostafa,+201250606444,mona.mostafa@yahoo.com,Tanta Traders,Cairo,Customs,1258.05,2026-12-06
+Ali Abdelaziz,+201284469660,ali.abdelaziz@gmail.com,Cairo Cargo,Aswan,Air,1955.04,2026-11-02
+Hoda Sami,+201228863883,hoda.sami@yahoo.com,Mansoura Express,Port Said,Road,1540.64,2026-11-23
+Sara Sami,+201071062515,sara.sami@yahoo.com,Alex Trans,Aswan,Air,2273.87,2026-11-02
+Youssef Hassan,+201522863035,youssef.hassan@gmail.com,Nile Freight,Alexandria,Road,1416.81,2026-12-04
+Youssef Ibrahim,+201514862180,youssef.ibrahim@company.com.eg,Aswan Air Cargo,Alexandria,Air,1651.38,2026-12-05
+Hoda Ibrahim,+201128922772,hoda.ibrahim@company.com.eg,Red Sea Shipping,Damietta,Customs,2291.31,2026-12-03
+Ahmed Rashad,+201010006634,ahmed.rashad@yahoo.com,Tanta Traders,Suez,Customs,324.67,2026-11-09
+Mohamed Abdelaziz,+201208630195,mohamed.abdelaziz@yahoo.com,Suez Lines,Tanta,Customs,577.35,2026-12-02
+Rana Ibrahim,+201253694152,rana.ibrahim@gmail.com,Mansoura Express,Giza,Customs,1824.18,2026-11-30
+Mahmoud Hassan,+201154971051,mahmoud.hassan@gmail.com,Nile Freight,Aswan,Customs,883.17,2026-12-03
+Khaled Fouad,+201118917071,khaled.fouad@yahoo.com,Delta Logistics,Tanta,Customs,289.49,2026-11-15
+Khaled Mostafa,+201248519518,khaled.mostafa@gmail.com,Giza Movers,Cairo,Road,,2026-11-06
+Mona Fathy,+201080733761,mona.fathy@gmail.com,Aswan Air Cargo,Cairo,Road,1186.43,2026-12-06
+Dina Sami,+201018902499,dina.sami@gmail.com,Alex Trans,Giza,Customs,115.23,2026-11-28
+Ahmed Mostafa,+201518750888,ahmed.mostafa@yahoo.com,Tanta Traders,Port Said,Road,143.86,2026-12-08
+Hoda Sami,+201530732301,hoda.sami@company.com.eg,Nile Freight,Suez,Customs,2395.19,2026-11-23
+Hoda Mostafa,+201051981594,hoda.mostafa@company.com.eg,Aswan Air Cargo,Suez,Air,119.27,2026-11-30
+Mona Hassan,+201075303455,mona.hassan@gmail.com,Giza Movers,Giza,Road,490.72,2026-11-12
+Ahmed Kamel,+201590291070,ahmed.kamel@gmail.com,Aswan Air Cargo,Aswan,Air,1560.73,2026-12-06
+Ali Mostafa,+201171619617,ali.mostafa@gmail.com,Aswan Air Cargo,Cairo,Sea,276.57,2026-12-09
+Dina Mostafa,+201153467215,dina.mostafa@yahoo.com,Suez Lines,Alexandria,Road,1128.07,2026-11-25
+Youssef Fouad,+201531347103,youssef.fouad@company.com.eg,Suez Lines,Alexandria,Sea,2109.6,2026-11-03
+Rana Fathy,+201531016949,rana.fathy@gmail.com,Aswan Air Cargo,Damietta,Road,1060.16,2026-11-23
+Khaled Sami,+201179204978,khaled.sami@gmail.com,Red Sea Shipping,Port Said,Sea,1129.14,2026-12-06
+Mahmoud Hassan,+201209026258,mahmoud.hassan@yahoo.com,Suez Lines,Suez,Sea,669.18,2026-11-03
+Mona Sami,+201211213654,mona.sami@yahoo.com,Delta Logistics,Alexandria,Road,1275.87,2026-12-09
+Ali El-Sayed,+201577994179,ali.elsayed@company.com.eg,Nile Freight,Cairo,Road,580.93,2026-11-24
+Mohamed Sami,+201281559598,mohamed.sami@company.com.eg,Alex Trans,Cairo,Customs,2203.82,2026-12-09
+Rana Abdelaziz,+201064212143,rana.abdelaziz@yahoo.com,Red Sea Shipping,Tanta,Road,1923.71,2026-11-27
+Hoda Mostafa,+201099567813,hoda.mostafa@gmail.com,Red Sea Shipping,Damietta,Road,,2026-11-25
+Mohamed Fouad,+201272618629,mohamed.fouad@gmail.com,Delta Logistics,Giza,Air,1440.01,2026-11-24
+Hoda Mostafa,+201009923199,hoda.mostafa@gmail.com,Aswan Air Cargo,Alexandria,Customs,2145.4,2026-11-27
+Ali Rashad,+201227266310,ali.rashad@yahoo.com,Cairo Cargo,Aswan,Air,513.95,2026-11-13
+Sara Abdelaziz,+201149421403,sara.abdelaziz@yahoo.com,Suez Lines,Aswan,Sea,,2026-11-28
+Rana Fathy,+201015107701,rana.fathy@company.com.eg,Tanta Traders,Giza,Road,1528.17,2026-11-08
+Mahmoud Rashad,+201198396548,mahmoud.rashad@yahoo.com,Red Sea Shipping,Cairo,Road,1829.49,2026-11-25
+Mohamed Hassan,+201115400641,mohamed.hassan@company.com.eg,Alex Trans,Alexandria,Customs,1364.36,2026-11-02
+Sara Sami,+201203633218,sara.sami@yahoo.com,Mansoura Express,Port Said,Sea,949.33,2026-12-06
+Hoda Fathy,+201030230847,hoda.fathy@company.com.eg,Nile Freight,Port Said,Customs,1219.89,2026-11-06
+Mona Ibrahim,+201544811802,mona.ibrahim@gmail.com,Mansoura Express,Port Said,Customs,1012.72,2026-12-10
+Rana Abdelaziz,+201244900291,rana.abdelaziz@gmail.com,Giza Movers,Suez,Sea,1363.08,2026-11-13
+Ali Rashad,+201257895280,ali.rashad@gmail.com,Red Sea Shipping,Damietta,Sea,1607.86,2026-11-23
+Ali Fathy,+201282039200,ali.fathy@gmail.com,Mansoura Express,Tanta,Customs,1622.39,2026-11-20
+Ahmed Mostafa,+201137082282,ahmed.mostafa@gmail.com,Aswan Air Cargo,Suez,Sea,1299.77,2026-11-07
+Ahmed Kamel,+201143102612,ahmed.kamel@company.com.eg,Mansoura Express,Suez,Air,,2026-12-01
+Youssef Rashad,+201071986259,youssef.rashad@yahoo.com,Delta Logistics,Damietta,Sea,59.78,2026-11-14
+Sara Kamel,+201292694358,sara.kamel@gmail.com,Alex Trans,Aswan,Air,,2026-11-29
+Ahmed Kamel,+201575911663,ahmed.kamel@yahoo.com,Cairo Cargo,Giza,Road,1388.03,2026-12-02
+Nour Sami,+201002306728,nour.sami@gmail.com,Nile Freight,Cairo,Customs,2034.52,2026-11-17
+Mohamed Fathy,+201213066280,mohamed.fathy@company.com.eg,Nile Freight,Damietta,Sea,2275.0,2026-11-06
+Sara Rashad,+201011489874,sara.rashad@gmail.com,Aswan Air Cargo,Tanta,Air,473.66,2026-12-10
+Mahmoud Sami,+201581956999,mahmoud.sami@gmail.com,Aswan Air Cargo,Port Said,Air,2131.98,2026-12-04
+Mohamed Abdelaziz,+201567638130,mohamed.abdelaziz@gmail.com,Delta Logistics,Suez,Customs,403.11,2026-11-20
+Youssef Sami,+201262216014,youssef.sami@gmail.com,Delta Logistics,Cairo,Air,721.77,2026-12-02
+Ali Sami,+201074779522,ali.sami@yahoo.com,Nile Freight,Damietta,Sea,1282.15,2026-11-03
+Ahmed Kamel,+201251353646,ahmed.kamel@yahoo.com,Cairo Cargo,Cairo,Air,1845.58,2026-11-30
+Youssef Mostafa,+201007149811,youssef.mostafa@gmail.com,Giza Movers,Damietta,Sea,1070.01,2026-12-03
+Khaled El-Sayed,+201534619061,khaled.elsayed@gmail.com,Nile Freight,Aswan,Customs,1782.34,2026-11-08
+Mahmoud Fathy,+201560367880,mahmoud.fathy@gmail.com,Delta Logistics,Alexandria,Customs,327.87,2026-12-11
+Sara Sami,+201542697329,sara.sami@yahoo.com,Giza Movers,Aswan,Sea,7.45,2026-11-17
+Nour Mostafa,+201508972029,nour.mostafa@company.com.eg,Suez Lines,Alexandria,Air,2041.54,2026-12-05
+Mohamed El-Sayed,+201553120475,mohamed.elsayed@gmail.com,Cairo Cargo,Tanta,Road,1560.92,2026-11-03
+Mahmoud Fathy,+201113833916,mahmoud.fathy@gmail.com,Cairo Cargo,Alexandria,Road,666.26,2026-11-03
+Youssef Ibrahim,+201154440240,youssef.ibrahim@company.com.eg,Nile Freight,Port Said,Road,510.88,2026-11-14
+Rana Sami,+201505738458,rana.sami@yahoo.com,Aswan Air Cargo,Port Said,Customs,164.58,2026-12-08
+Ali Sami,+201068413593,ali.sami@company.com.eg,Alex Trans,Port Said,Road,1150.53,2026-11-18
+Nour Kamel,+201264045704,nour.kamel@gmail.com,Delta Logistics,Suez,Sea,822.12,2026-11-07
+Dina Rashad,+201091410399,dina.rashad@gmail.com,Suez Lines,Suez,Sea,736.23,2026-11-20
+Mahmoud Abdelaziz,+201003695452,mahmoud.abdelaziz@company.com.eg,Nile Freight,Alexandria,Customs,909.98,2026-11-16
+Nour Abdelaziz,+201240800913,nour.abdelaziz@gmail.com,Aswan Air Cargo,Giza,Air,1095.41,2026-11-12
+Hoda Rashad,+201210163376,hoda.rashad@gmail.com,Red Sea Shipping,Alexandria,Road,1617.63,2026-12-05
+Ali El-Sayed,+201514359995,ali.elsayed@yahoo.com,Red Sea Shipping,Tanta,Customs,182.11,2026-12-04
+Mona Kamel,+201594020039,mona.kamel@company.com.eg,Nile Freight,Alexandria,Sea,1212.51,2026-11-15
+Mohamed Hassan,+201595961689,mohamed.hassan@gmail.com,Cairo Cargo,Alexandria,Air,2015.85,2026-11-17
+Hoda Kamel,+201584113066,hoda.kamel@gmail.com,Cairo Cargo,Suez,Sea,1053.13,2026-11-17
+Hoda Hassan,+201180187053,hoda.hassan@yahoo.com,Suez Lines,Cairo,Air,759.64,2026-11-23
+Ali Fouad,+201593653848,ali.fouad@gmail.com,Tanta Traders,Tanta,Road,89.5,2026-11-20
+Nour Hassan,+201157886853,nour.hassan@yahoo.com,Nile Freight,Alexandria,Air,369.77,2026-11-01
+Khaled Rashad,+201062673256,khaled.rashad@yahoo.com,Tanta Traders,Suez,Road,2022.82,2026-11-18
+Dina El-Sayed,+201131347336,dina.elsayed@company.com.eg,Red Sea Shipping,Cairo,Air,808.42,2026-11-24
+Youssef Hassan,+201576431233,youssef.hassan@yahoo.com,Cairo Cargo,Port Said,Customs,2102.91,2026-11-23
+Khaled Mostafa,+201227648752,khaled.mostafa@company.com.eg,Suez Lines,Port Said,Sea,1268.71,2026-11-29
+Mohamed El-Sayed,+201091546000,mohamed.elsayed@company.com.eg,Tanta Traders,Aswan,Customs,632.2,2026-11-30
+Mahmoud Hassan,+201002394120,mahmoud.hassan@company.com.eg,Mansoura Express,Damietta,Air,686.56,2026-11-13
+Khaled Fouad,+201286519469,khaled.fouad@gmail.com,Giza Movers,Cairo,Sea,1252.1,2026-11-02
+Ahmed El-Sayed,+201182058914,ahmed.elsayed@yahoo.com,Red Sea Shipping,Suez,Customs,636.53,2026-11-25
+Rana Abdelaziz,+201190039595,rana.abdelaziz@gmail.com,Nile Freight,Damietta,Customs,,2026-11-22
+Mona Rashad,+201109353413,mona.rashad@gmail.com,Delta Logistics,Port Said,Road,815.52,2026-11-13
+Mahmoud Mostafa,+201063780084,mahmoud.mostafa@gmail.com,Giza Movers,Giza,Sea,1535.29,2026-11-17
+Nour Fouad,+201244905091,nour.fouad@gmail.com,Delta Logistics,Suez,Sea,674.97,2026-11-03
+Youssef Rashad,+201163571054,youssef.rashad@gmail.com,Alex Trans,Giza,Air,880.2,2026-11-01
+Mohamed Ibrahim,+201589012963,mohamed.ibrahim@company.com.eg,Alex Trans,Port Said,Air,676.24,2026-12-06
+Mona Hassan,+201048244441,mona.hassan@yahoo.com,Giza Movers,Damietta,Air,1508.76,2026-11-04
+Khaled Fouad,+201588259026,khaled.fouad@company.com.eg,Giza Movers,Aswan,Customs,1390.43,2026-11-15
+Rana Abdelaziz,+201126668258,rana.abdelaziz@yahoo.com,Suez Lines,Giza,Road,2361.3,2026-11-25
+Sara Abdelaziz,+201059864646,sara.abdelaziz@gmail.com,Tanta Traders,Cairo,Customs,1844.14,2026-11-02
+Ali Abdelaziz,+201554787167,ali.abdelaziz@yahoo.com,Tanta Traders,Tanta,Sea,1423.64,2026-11-26
+Dina Mostafa,+201019012052,dina.mostafa@gmail.com,Red Sea Shipping,Tanta,Sea,1697.65,2026-11-04
+Mahmoud Fathy,+201526310321,mahmoud.fathy@yahoo.com,Cairo Cargo,Aswan,Sea,1272.62,2026-12-03
+Nour Rashad,+201264527440,nour.rashad@yahoo.com,Alex Trans,Tanta,Air,2110.9,2026-11-18
+Rana El-Sayed,+201040785119,rana.elsayed@gmail.com,Cairo Cargo,Alexandria,Customs,1717.07,2026-12-08
+Nour El-Sayed,+201238090218,nour.elsayed@company.com.eg,Delta Logistics,Port Said,Road,1098.5,2026-11-24
+Dina Abdelaziz,+201169412155,dina.abdelaziz@gmail.com,Tanta Traders,Cairo,Road,214.06,2026-11-16
+Mona Fouad,+201583972579,mona.fouad@company.com.eg,Cairo Cargo,Alexandria,Air,2088.44,2026-11-01
+Mona Mostafa,+201050007194,mona.mostafa@gmail.com,Cairo Cargo,Alexandria,Road,1632.35,2026-11-19
+Rana Hassan,+201168270217,rana.hassan@company.com.eg,Red Sea Shipping,Tanta,Customs,728.73,2026-12-05
+Mahmoud Sami,+201559659597,mahmoud.sami@yahoo.com,Red Sea Shipping,Giza,Air,1930.5,2026-11-05
+Sara Rashad,+201512759898,sara.rashad@yahoo.com,Nile Freight,Aswan,Sea,710.79,2026-11-13
+Mahmoud Sami,+201261443991,mahmoud.sami@company.com.eg,Aswan Air Cargo,Aswan,Road,1498.32,2026-12-01
+Mohamed Hassan,+201179838404,mohamed.hassan@company.com.eg,Giza Movers,Damietta,Road,505.46,2026-11-14
+Youssef Mostafa,+201529637394,youssef.mostafa@gmail.com,Giza Movers,Aswan,Sea,1931.07,2026-12-10
+Ali Fathy,+201130977072,ali.fathy@company.com.eg,Delta Logistics,Tanta,Customs,562.81,2026-11-15
+Mona Hassan,+201511754850,mona.hassan@yahoo.com,Alex Trans,Suez,Road,,2026-12-02
+Ali Fathy,+201272938468,ali.fathy@company.com.eg,Giza Movers,Alexandria,Sea,377.63,2026-11-04
+Ahmed Mostafa,+201106665598,ahmed.mostafa@yahoo.com,Mansoura Express,Alexandria,Customs,154.41,2026-11-23
+Mona Fouad,+201081640733,mona.fouad@gmail.com,Alex Trans,Aswan,Air,1350.95,2026-11-09
+Mona Kamel,+201174398442,mona.kamel@company.com.eg,Red Sea Shipping,Aswan,Air,,2026-11-11
+Sara El-Sayed,+201029332694,sara.elsayed@company.com.eg,Cairo Cargo,Suez,Sea,653.6,2026-11-06
+Khaled Abdelaziz,+201180901899,khaled.abdelaziz@yahoo.com,Tanta Traders,Alexandria,Sea,,2026-12-01
+Mona Hassan,+201584474440,mona.hassan@company.com.eg,Alex Trans,Cairo,Sea,1456.16,2026-11-10
+Sara Ibrahim,+201291587138,sara.ibrahim@yahoo.com,Alex Trans,Damietta,Road,1985.13,2026-12-04
+Nour Ibrahim,+201102354894,nour.ibrahim@yahoo.com,Giza Movers,Port Said,Customs,1117.41,2026-11-21
+Ahmed Fouad,+201034090453,ahmed.fouad@company.com.eg,Alex Trans,Suez,Air,1350.9,2026-12-10
+Dina Fathy,+201084540492,dina.fathy@gmail.com,Suez Lines,Cairo,Air,1074.35,2026-11-28
+Mohamed Kamel,+201086902918,mohamed.kamel@company.com.eg,Cairo Cargo,Cairo,Air,1696.76,2026-12-10
+Youssef Abdelaziz,+201121027268,youssef.abdelaziz@company.com.eg,Delta Logistics,Giza,Sea,1868.12,2026-12-07
+Mohamed Ibrahim,+201523397514,mohamed.ibrahim@gmail.com,Cairo Cargo,Damietta,Sea,1786.87,2026-11-04
+Mohamed Rashad,+201268585100,mohamed.rashad@gmail.com,Giza Movers,Tanta,Road,846.5,2026-11-23
+Nour Fouad,+201295489452,nour.fouad@yahoo.com,Aswan Air Cargo,Port Said,Customs,1788.33,2026-11-11
+Ahmed Fathy,+201260063949,ahmed.fathy@company.com.eg,Giza Movers,Alexandria,Air,1532.09,2026-12-01
+Sara Fouad,+201214317151,sara.fouad@company.com.eg,Suez Lines,Cairo,Air,1643.42,2026-11-02
+Hoda Ibrahim,+201537434281,hoda.ibrahim@company.com.eg,Nile Freight,Port Said,Customs,1266.98,2026-11-03
+Nour Hassan,+201147464356,nour.hassan@yahoo.com,Mansoura Express,Port Said,Air,379.7,2026-11-26
+Ahmed Fouad,+201275697204,ahmed.fouad@gmail.com,Red Sea Shipping,Aswan,Road,1659.25,2026-11-05
+Mahmoud Mostafa,+201178737301,mahmoud.mostafa@gmail.com,Suez Lines,Aswan,Sea,1756.31,2026-11-10
+Mohamed El-Sayed,+201248070591,mohamed.elsayed@company.com.eg,Aswan Air Cargo,Port Said,Customs,915.09,2026-11-19
+Rana Ibrahim,+201161367350,rana.ibrahim@company.com.eg,Mansoura Express,Tanta,Customs,1480.54,2026-11-21
+Ahmed Fouad,+201570511474,ahmed.fouad@company.com.eg,Tanta Traders,Alexandria,Customs,1631.24,2026-11-19
+Nour Rashad,+201205244853,nour.rashad@yahoo.com,Delta Logistics,Aswan,Road,1484.34,2026-11-23
+Sara Kamel,+201206330016,sara.kamel@company.com.eg,Nile Freight,Alexandria,Customs,1710.56,2026-11-30
+Mohamed El-Sayed,+201510038701,mohamed.elsayed@yahoo.com,Red Sea Shipping,Damietta,Road,1663.74,2026-11-14
+Nour Kamel,+201220448123,nour.kamel@gmail.com,Delta Logistics,Cairo,Sea,,2026-11-18
+Ahmed Kamel,+201282812804,ahmed.kamel@company.com.eg,Tanta Traders,Suez,Road,2109.52,2026-11-06
+Khaled Fouad,+201009443700,khaled.fouad@company.com.eg,Tanta Traders,Damietta,Customs,261.76,2026-12-04
+Rana Mostafa,+201222334364,rana.mostafa@yahoo.com,Tanta Traders,Cairo,Customs,1365.73,2026-12-05
+Youssef Rashad,+201233592823,youssef.rashad@gmail.com,Delta Logistics,Damietta,Customs,547.82,2026-11-22
+Sara Rashad,+201577848163,sara.rashad@yahoo.com,Red Sea Shipping,Port Said,Sea,314.14,2026-11-27
+Rana Fouad,+201501130776,rana.fouad@yahoo.com,Red Sea Shipping,Cairo,Air,412.87,2026-11-19
+Ahmed Fathy,+201552343690,ahmed.fathy@gmail.com,Mansoura Express,Port Said,Sea,2341.33,2026-12-06
+Sara Ibrahim,+201186534149,sara.ibrahim@yahoo.com,Suez Lines,Alexandria,Road,1692.71,2026-12-07
+Dina Kamel,+201581173434,dina.kamel@gmail.com,Red Sea Shipping,Cairo,Sea,1146.41,2026-11-16
+Hoda Hassan,+201202069969,hoda.hassan@yahoo.com,Nile Freight,Alexandria,Air,1186.54,2026-11-30
+Mona Kamel,+201236406434,mona.kamel@gmail.com,Red Sea Shipping,Cairo,Sea,1104.82,2026-11-03
+Sara Fouad,+201207413004,sara.fouad@yahoo.com,Nile Freight,Tanta,Air,641.22,2026-11-18
+Mona Mostafa,+201041298017,mona.mostafa@gmail.com,Suez Lines,Cairo,Customs,277.09,2026-11-21
+Nour Abdelaziz,+201208873814,nour.abdelaziz@gmail.com,Aswan Air Cargo,Cairo,Customs,1706.87,2026-11-16
+Mahmoud Kamel,+201058382359,mahmoud.kamel@yahoo.com,Aswan Air Cargo,Cairo,Customs,284.28,2026-11-10
+Ali Rashad,+201238671009,ali.rashad@gmail.com,Aswan Air Cargo,Suez,Air,1559.37,2026-11-25
+Dina Fathy,+201014317955,dina.fathy@gmail.com,Mansoura Express,Suez,Road,14.64,2026-12-09
+Ali Rashad,+201588473345,ali.rashad@gmail.com,Nile Freight,Alexandria,Air,,2026-12-01
+Ali El-Sayed,+201113021125,ali.elsayed@company.com.eg,Alex Trans,Giza,Road,1139.67,2026-11-06
+Mahmoud Hassan,+201236880567,mahmoud.hassan@gmail.com,Cairo Cargo,Aswan,Sea,1248.54,2026-11-10
+Khaled Sami,+201285836626,khaled.sami@company.com.eg,Delta Logistics,Aswan,Sea,392.19,2026-11-25
+Nour Mostafa,+201243307130,nour.mostafa@gmail.com,Tanta Traders,Cairo,Sea,2043.49,2026-11-08
+Dina Mostafa,+201274800666,dina.mostafa@gmail.com,Giza Movers,Aswan,Sea,1749.6,2026-11-02
+Nour El-Sayed,+201284059556,nour.elsayed@yahoo.com,Cairo Cargo,Tanta,Sea,2340.66,2026-11-18
+Hoda Fouad,+201011833077,hoda.fouad@gmail.com,Nile Freight,Suez,Road,6.36,2026-12-10
+Nour Sami,+201028406257,nour.sami@company.com.eg,Mansoura Express,Suez,Air,993.62,2026-12-07
+Mohamed Fathy,+201178562179,mohamed.fathy@yahoo.com,Giza Movers,Giza,Air,1875.73,2026-11-08
+Youssef Sami,+201537113930,youssef.sami@yahoo.com,Suez Lines,Cairo,Sea,,2026-11-25
+Khaled Hassan,+201503249992,khaled.hassan@company.com.eg,Aswan Air Cargo,Suez,Road,592.46,2026-11-27
+Youssef Sami,+201178470819,youssef.sami@yahoo.com,Aswan Air Cargo,Giza,Customs,1170.22,2026-11-15
+Mona El-Sayed,+201564381379,mona.elsayed@yahoo.com,Aswan Air Cargo,Port Said,Customs,744.09,2026-11-18
+Youssef Hassan,+201105792888,youssef.hassan@company.com.eg,Suez Lines,Alexandria,Air,142.44,2026-11-20
+Sara Ibrahim,+201519728171,sara.ibrahim@company.com.eg,Alex Trans,Alexandria,Air,772.84,2026-11-02
+Mohamed El-Sayed,+201157582794,mohamed.elsayed@company.com.eg,Aswan Air Cargo,Aswan,Sea,831.88,2026-11-26
+Youssef Ibrahim,+201208100168,youssef.ibrahim@company.com.eg,Cairo Cargo,Alexandria,Road,845.46,2026-11-15
+Mona Abdelaziz,+201291111626,mona.abdelaziz@company.com.eg,Tanta Traders,Port Said,Customs,1804.07,2026-11-06
+Mona Abdelaziz,+201152367745,mona.abdelaziz@gmail.com,Aswan Air Cargo,Cairo,Road,1330.93,2026-11-02
+Rana Fouad,+201215855225,rana.fouad@yahoo.com,Alex Trans,Tanta,Air,979.23,2026-11-27
+Dina Fathy,+201235978742,dina.fathy@yahoo.com,Cairo Cargo,Suez,Sea,736.2,2026-12-07
+Ahmed Fouad,+201146208927,ahmed.fouad@gmail.com,Nile Freight,Cairo,Sea,2177.77,2026-12-05
+Ahmed El-Sayed,+201179399272,ahmed.elsayed@gmail.com,Mansoura Express,Tanta,Sea,2002.35,2026-11-15
+Nour Sami,+201545206173,nour.sami@company.com.eg,Tanta Traders,Tanta,Road,68.92,2026-11-21
+Ali El-Sayed,+201592061787,ali.elsayed@company.com.eg,Cairo Cargo,Suez,Air,320.12,2026-12-11
+Khaled Kamel,+201500938184,khaled.kamel@company.com.eg,Suez Lines,Alexandria,Customs,1925.5,2026-11-01
+Khaled Fouad,+201567233795,khaled.fouad@gmail.com,Cairo Cargo,Cairo,Customs,1897.65,2026-12-01
+Youssef Sami,+201219493639,youssef.sami@company.com.eg,Alex Trans,Cairo,Customs,1834.68,2026-11-29
+Dina El-Sayed,+201056916732,dina.elsayed@yahoo.com,Giza Movers,Port Said,Sea,1666.03,2026-11-12
+Ali Hassan,+201502871187,ali.hassan@gmail.com,Tanta Traders,Suez,Air,180.09,2026-12-03
+Nour El-Sayed,+201143772947,nour.elsayed@yahoo.com,Tanta Traders,Cairo,Air,1795.29,2026-12-01
+Youssef Rashad,+201550624044,youssef.rashad@gmail.com,Cairo Cargo,Cairo,Customs,1312.86,2026-12-10
+Youssef Abdelaziz,+201201164787,youssef.abdelaziz@yahoo.com,Suez Lines,Suez,Customs,356.34,2026-11-27
+Mahmoud Fouad,+201258912219,mahmoud.fouad@yahoo.com,Aswan Air Cargo,Tanta,Road,,2026-12-08
+Dina Ibrahim,+201524719687,dina.ibrahim@company.com.eg,Tanta Traders,Damietta,Road,1256.66,2026-11-18
+Nour Rashad,+201081107911,nour.rashad@company.com.eg,Giza Movers,Tanta,Customs,36.53,2026-12-10
+Hoda Hassan,+201587408799,hoda.hassan@company.com.eg,Suez Lines,Cairo,Customs,2103.6,2026-11-02
+Dina Abdelaziz,+201236849379,dina.abdelaziz@company.com.eg,Giza Movers,Aswan,Road,1135.1,2026-11-25
+Mahmoud El-Sayed,+201136417609,mahmoud.elsayed@yahoo.com,Giza Movers,Aswan,Air,,2026-11-15
+Dina Fouad,+201122415506,dina.fouad@yahoo.com,Alex Trans,Suez,Air,2218.68,2026-11-17
+Mahmoud El-Sayed,+201138041373,mahmoud.elsayed@yahoo.com,Cairo Cargo,Tanta,Road,2225.78,2026-11-11
+Ali El-Sayed,+201131091940,ali.elsayed@company.com.eg,Delta Logistics,Port Said,Sea,1766.79,2026-11-24
+Mahmoud Hassan,+201057228921,mahmoud.hassan@company.com.eg,Tanta Traders,Damietta,Air,1952.55,2026-12-06
+Rana Ibrahim,+201546899585,rana.ibrahim@gmail.com,Giza Movers,Alexandria,Air,249.99,2026-11-09
+Youssef Abdelaziz,+201027025232,youssef.abdelaziz@company.com.eg,Nile Freight,Giza,Road,197.94,2026-11-13
+Khaled Fouad,+201039020965,khaled.fouad@gmail.com,Delta Logistics,Alexandria,Sea,1295.81,2026-12-01
+Mahmoud Sami,+201562565371,mahmoud.sami@gmail.com,Mansoura Express,Port Said,Road,566.11,2026-12-09
+Sara Abdelaziz,+201166412760,sara.abdelaziz@yahoo.com,Cairo Cargo,Aswan,Customs,1471.68,2026-11-18
+Mona Abdelaziz,+201589638737,mona.abdelaziz@company.com.eg,Aswan Air Cargo,Aswan,Air,2118.95,2026-11-12
+Khaled Hassan,+201512406049,khaled.hassan@yahoo.com,Delta Logistics,Giza,Air,1704.3,2026-12-04
+Ahmed El-Sayed,+201046552302,ahmed.elsayed@gmail.com,Cairo Cargo,Damietta,Road,794.04,2026-11-19
+Ali Mostafa,+201517856084,ali.mostafa@gmail.com,Giza Movers,Damietta,Customs,1502.19,2026-11-21
+Khaled Ibrahim,+201026885454,khaled.ibrahim@gmail.com,Giza Movers,Aswan,Sea,2353.17,2026-12-05
+Youssef Ibrahim,+201240543922,youssef.ibrahim@yahoo.com,Delta Logistics,Tanta,Customs,1815.03,2026-11-03
+Sara Kamel,+201158507110,sara.kamel@gmail.com,Tanta Traders,Cairo,Sea,1606.62,2026-12-01
+Mona Mostafa,+201516389682,mona.mostafa@yahoo.com,Mansoura Express,Cairo,Customs,1249.77,2026-11-08
+Dina Mostafa,+201113219223,dina.mostafa@yahoo.com,Mansoura Express,Suez,Customs,745.84,2026-12-06
+Rana Ibrahim,+201217279550,rana.ibrahim@yahoo.com,Tanta Traders,Alexandria,Air,2077.37,2026-11-11
+Mohamed Fathy,+201227926237,mohamed.fathy@yahoo.com,Giza Movers,Suez,Air,1671.02,2026-11-29
+Dina Fathy,+201076707638,dina.fathy@company.com.eg,Suez Lines,Damietta,Customs,400.46,2026-11-08
+Ahmed Abdelaziz,+201030251485,ahmed.abdelaziz@company.com.eg,Aswan Air Cargo,Damietta,Sea,416.53,2026-12-11
+Hoda Rashad,+201216576001,hoda.rashad@yahoo.com,Cairo Cargo,Port Said,Customs,101.73,2026-12-10
+Hoda Abdelaziz,+201548369655,hoda.abdelaziz@gmail.com,Delta Logistics,Alexandria,Road,1012.18,2026-12-09
+Mona Fathy,+201071737736,mona.fathy@yahoo.com,Nile Freight,Suez,Road,1178.34,2026-11-23
+Nour Mostafa,+201186229977,nour.mostafa@yahoo.com,Tanta Traders,Cairo,Sea,688.23,2026-11-11
+Mohamed Hassan,+201046512271,mohamed.hassan@gmail.com,Delta Logistics,Giza,Sea,2124.06,2026-11-01
+Hoda Abdelaziz,+201120638762,hoda.abdelaziz@yahoo.com,Red Sea Shipping,Suez,Road,467.51,2026-11-23
+Ahmed Abdelaziz,+201566775625,ahmed.abdelaziz@yahoo.com,Suez Lines,Suez,Customs,1792.69,2026-11-18
+Sara Abdelaziz,+201177417832,sara.abdelaziz@gmail.com,Tanta Traders,Alexandria,Sea,695.57,2026-11-12
+Ali Hassan,+201260319723,ali.hassan@gmail.com,Suez Lines,Damietta,Sea,1223.67,2026-12-01
+Ali Kamel,+201190189423,ali.kamel@yahoo.com,Red Sea Shipping,Cairo,Air,1128.85,2026-11-07
+Mohamed Abdelaziz,+201102210266,mohamed.abdelaziz@yahoo.com,Alex Trans,Aswan,Air,1465.5,2026-12-01
+Sara El-Sayed,+201013514893,sara.elsayed@company.com.eg,Tanta Traders,Alexandria,Road,1778.48,2026-11-08
+Mohamed Fouad,+201571807751,mohamed.fouad@company.com.eg,Cairo Cargo,Cairo,Air,1797.25,2026-11-07
+Nour Hassan,+201021778215,nour.hassan@company.com.eg,Suez Lines,Aswan,Air,,2026-12-05
+Nour El-Sayed,+201150386905,nour.elsayed@gmail.com,Tanta Traders,Suez,Customs,567.36,2026-11-09
+Hoda Mostafa,+201223497888,hoda.mostafa@gmail.com,Cairo Cargo,Damietta,Customs,455.03,2026-12-03
+Nour El-Sayed,+201115833406,nour.elsayed@gmail.com,Aswan Air Cargo,Suez,Air,336.15,2026-11-26
+Youssef El-Sayed,+201207683672,youssef.elsayed@gmail.com,Red Sea Shipping,Damietta,Sea,914.48,2026-12-10
+Mohamed Ibrahim,+201531970753,mohamed.ibrahim@company.com.eg,Delta Logistics,Damietta,Air,2227.0,2026-12-02
+Mona Ibrahim,+201097697067,mona.ibrahim@yahoo.com,Red Sea Shipping,Alexandria,Air,627.9,2026-11-12
+Mona Ibrahim,+201131723621,mona.ibrahim@company.com.eg,Cairo Cargo,Alexandria,Customs,1182.11,2026-11-06
+Rana Fathy,+201037769132,rana.fathy@gmail.com,Suez Lines,Damietta,Sea,2013.85,2026-11-02
+Ahmed Ibrahim,+201011406431,ahmed.ibrahim@yahoo.com,Red Sea Shipping,Port Said,Road,1312.38,2026-12-10
+Mona Rashad,+201280905787,mona.rashad@yahoo.com,Cairo Cargo,Aswan,Sea,2124.23,2026-11-17
+Sara Hassan,+201546518652,sara.hassan@company.com.eg,Cairo Cargo,Alexandria,Customs,2090.67,2026-11-20
+Nour Fouad,+201024962888,nour.fouad@gmail.com,Giza Movers,Port Said,Road,1228.85,2026-11-23
+Nour Sami,+201520951215,nour.sami@gmail.com,Delta Logistics,Tanta,Sea,1899.3,2026-12-10
+Ahmed Mostafa,+201097406225,ahmed.mostafa@yahoo.com,Red Sea Shipping,Damietta,Air,611.52,2026-12-07
+Dina Mostafa,+201006283944,dina.mostafa@gmail.com,Nile Freight,Giza,Customs,2120.0,2026-11-30
+Nour Mostafa,+201024393647,nour.mostafa@yahoo.com,Suez Lines,Damietta,Air,1399.34,2026-11-13
+Nour Hassan,+201044479016,nour.hassan@yahoo.com,Giza Movers,Port Said,Road,2155.51,2026-12-05
+Sara Fouad,+201041492060,sara.fouad@yahoo.com,Tanta Traders,Port Said,Sea,1145.46,2026-11-22
+Ali Mostafa,+201130763485,ali.mostafa@company.com.eg,Delta Logistics,Giza,Air,699.16,2026-11-03
+Khaled Hassan,+201264341811,khaled.hassan@gmail.com,Red Sea Shipping,Suez,Customs,2296.62,2026-11-17
+Mohamed Ibrahim,+201200307464,mohamed.ibrahim@company.com.eg,Cairo Cargo,Aswan,Road,458.43,2026-12-02
+Mahmoud Hassan,+201056828180,mahmoud.hassan@company.com.eg,Giza Movers,Aswan,Air,1044.02,2026-12-02
+Mohamed Fathy,+201549097200,mohamed.fathy@gmail.com,Aswan Air Cargo,Port Said,Sea,2220.11,2026-11-16
+Sara Hassan,+201155399458,sara.hassan@gmail.com,Giza Movers,Damietta,Sea,409.78,2026-12-04
+Mohamed Sami,+201525757907,mohamed.sami@company.com.eg,Mansoura Express,Cairo,Customs,26.05,2026-12-04
+Sara Fouad,+201046631207,sara.fouad@company.com.eg,Nile Freight,Giza,Road,2307.09,2026-11-22
+Mohamed Rashad,+201254387367,mohamed.rashad@company.com.eg,Tanta Traders,Aswan,Road,,2026-11-29
+Ahmed Hassan,+201042952937,ahmed.hassan@gmail.com,Alex Trans,Damietta,Road,538.68,2026-11-17
+Hoda Abdelaziz,+201548453028,hoda.abdelaziz@yahoo.com,Alex Trans,Giza,Customs,1608.65,2026-11-24
+Nour Ibrahim,+201234684249,nour.ibrahim@gmail.com,Aswan Air Cargo,Aswan,Road,1555.73,2026-11-20
+Rana Fathy,+201520989406,rana.fathy@gmail.com,Giza Movers,Suez,Customs,1662.64,2026-11-17
+Youssef Rashad,+201059676199,youssef.rashad@gmail.com,Aswan Air Cargo,Suez,Sea,1350.39,2026-11-16
+Dina Fathy,+201192902452,dina.fathy@yahoo.com,Giza Movers,Cairo,Sea,517.98,2026-12-03
+Ali Fathy,+201218465696,ali.fathy@yahoo.com,Aswan Air Cargo,Aswan,Customs,452.36,2026-11-29
+Nour Ibrahim,+201051311127,nour.ibrahim@yahoo.com,Giza Movers,Aswan,Air,372.87,2026-11-01
+Rana Hassan,+201157137320,rana.hassan@yahoo.com,Nile Freight,Tanta,Air,229.38,2026-11-02
+Dina Hassan,+201172561818,dina.hassan@yahoo.com,Red Sea Shipping,Suez,Customs,585.97,2026-11-03
+Dina Sami,+201128013275,dina.sami@gmail.com,Nile Freight,Port Said,Road,1866.07,2026-12-02
+Dina Kamel,+201173037156,dina.kamel@gmail.com,Nile Freight,Cairo,Sea,,2026-11-18
+Youssef Kamel,+201135585731,youssef.kamel@company.com.eg,Nile Freight,Giza,Customs,1521.51,2026-11-11
+Rana Hassan,+201136016213,rana.hassan@yahoo.com,Suez Lines,Alexandria,Customs,642.69,2026-12-07
+Khaled Hassan,+201148328230,khaled.hassan@gmail.com,Red Sea Shipping,Port Said,Sea,2312.75,2026-11-16
+Sara Rashad,+201510112055,sara.rashad@gmail.com,Giza Movers,Port Said,Air,1699.54,2026-11-19
+Mona Abdelaziz,+201277241653,mona.abdelaziz@yahoo.com,Suez Lines,Cairo,Air,1775.5,2026-11-22
+Sara Kamel,+201278618739,sara.kamel@gmail.com,Nile Freight,Tanta,Customs,228.63,2026-11-07
+Nour Hassan,+201520654263,nour.hassan@gmail.com,Nile Freight,Giza,Road,2004.68,2026-11-29
+Nour Hassan,+201533279212,nour.hassan@yahoo.com,Red Sea Shipping,Giza,Sea,1981.72,2026-11-07
+Sara Kamel,+201500212727,sara.kamel@yahoo.com,Delta Logistics,Cairo,Air,2274.37,2026-11-15
+Hoda Abdelaziz,+201174956765,hoda.abdelaziz@company.com.eg,Aswan Air Cargo,Alexandria,Customs,689.17,2026-11-07
+Ahmed Abdelaziz,+201213283897,ahmed.abdelaziz@gmail.com,Nile Freight,Alexandria,Sea,1944.47,2026-11-14
+Mona Mostafa,+201247142817,mona.mostafa@gmail.com,Suez Lines,Suez,Air,1792.0,2026-12-09
+Sara El-Sayed,+201267908015,sara.elsayed@company.com.eg,Tanta Traders,Port Said,Sea,556.98,2026-12-04
+Youssef El-Sayed,+201204716722,youssef.elsayed@company.com.eg,Cairo Cargo,Damietta,Road,1781.48,2026-11-29
+Ali Rashad,+201257960445,ali.rashad@company.com.eg,Red Sea Shipping,Tanta,Sea,144.87,2026-11-09
+Ahmed Kamel,+201199319015,ahmed.kamel@company.com.eg,Suez Lines,Alexandria,Customs,1641.07,2026-11-05
+Ali Hassan,+201211582233,ali.hassan@company.com.eg,Suez Lines,Port Said,Sea,348.31,2026-12-11
+Mona Abdelaziz,+201531167236,mona.abdelaziz@yahoo.com,Cairo Cargo,Suez,Customs,443.97,2026-11-07
+Mahmoud Sami,+201526114978,mahmoud.sami@company.com.eg,Alex Trans,Giza,Air,2366.33,2026-11-14
+Ali El-Sayed,+201172701936,ali.elsayed@gmail.com,Cairo Cargo,Cairo,Customs,489.15,2026-11-23
+Ahmed Fouad,+201557140582,ahmed.fouad@gmail.com,Red Sea Shipping,Tanta,Road,1535.51,2026-11-06
+Hoda Hassan,+201279661692,hoda.hassan@yahoo.com,Cairo Cargo,Port Said,Customs,1938.55,2026-11-09
+Ahmed El-Sayed,+201040955241,ahmed.elsayed@gmail.com,Alex Trans,Damietta,Air,424.88,2026-12-04
+Sara Fathy,+201029355558,sara.fathy@yahoo.com,Mansoura Express,Tanta,Sea,1758.73,2026-11-23
+Ali Abdelaziz,+201053537911,ali.abdelaziz@yahoo.com,Cairo Cargo,Aswan,Air,421.76,2026-11-20
+Mohamed Fouad,+201231474718,mohamed.fouad@yahoo.com,Mansoura Express,Suez,Customs,1950.46,2026-11-04
+Rana Hassan,+201112395516,rana.hassan@company.com.eg,Giza Movers,Cairo,Air,219.52,2026-11-09
+Khaled Mostafa,+201590122101,khaled.mostafa@yahoo.com,Tanta Traders,Suez,Air,873.2,2026-11-22
+Dina Hassan,+201131559711,dina.hassan@yahoo.com,Tanta Traders,Damietta,Road,26.15,2026-11-20
+Rana Hassan,+201034526282,rana.hassan@gmail.com,Giza Movers,Alexandria,Customs,1445.04,2026-11-17
+Dina El-Sayed,+201274448495,dina.elsayed@yahoo.com,Suez Lines,Cairo,Road,2042.41,2026-11-30
+Ahmed Rashad,+201059628111,ahmed.rashad@yahoo.com,Mansoura Express,Tanta,Sea,1402.8,2026-11-20
+Youssef Mostafa,+201522841851,youssef.mostafa@company.com.eg,Mansoura Express,Damietta,Customs,1967.54,2026-12-06
+Nour Rashad,+201085003335,nour.rashad@company.com.eg,Delta Logistics,Damietta,Customs,1222.48,2026-11-03
+Nour Rashad,+201590205606,nour.rashad@company.com.eg,Giza Movers,Alexandria,Air,428.45,2026-11-19
+Nour El-Sayed,+201178268256,nour.elsayed@company.com.eg,Aswan Air Cargo,Giza,Customs,2258.47,2026-11-24
+Dina El-Sayed,+201182370631,dina.elsayed@company.com.eg,Alex Trans,Damietta,Air,1558.74,2026-12-06
+Rana Sami,+201555532730,rana.sami@company.com.eg,Cairo Cargo,Alexandria,Air,2036.6,2026-11-27
+Ahmed Hassan,+201048248346,ahmed.hassan@gmail.com,Tanta Traders,Alexandria,Customs,724.46,2026-11-06
+Rana Fathy,+201167132920,rana.fathy@yahoo.com,Alex Trans,Damietta,Air,1216.91,2026-11-28
+Youssef Mostafa,+201506333845,youssef.mostafa@gmail.com,Tanta Traders,Tanta,Air,1845.93,2026-12-08
+Sara Ibrahim,+201012261790,sara.ibrahim@yahoo.com,Aswan Air Cargo,Alexandria,Air,918.94,2026-11-08
+Mohamed Ibrahim,+201570635047,mohamed.ibrahim@gmail.com,Suez Lines,Alexandria,Sea,1694.52,2026-11-30
+Ali Hassan,+201220784392,ali.hassan@gmail.com,Red Sea Shipping,Cairo,Road,832.6,2026-12-10
+Mohamed Fathy,+201265675527,mohamed.fathy@gmail.com,Nile Freight,Suez,Sea,1650.7,2026-11-12
+Hoda Kamel,+201277869336,hoda.kamel@gmail.com,Tanta Traders,Suez,Road,2082.18,2026-11-18
+Khaled Abdelaziz,+201570949860,khaled.abdelaziz@company.com.eg,Mansoura Express,Aswan,Sea,1431.95,2026-12-05
+Dina El-Sayed,+201243368531,dina.elsayed@yahoo.com,Mansoura Express,Giza,Customs,917.54,2026-12-04
+Hoda Fathy,+201198640281,hoda.fathy@gmail.com,Alex Trans,Suez,Sea,836.9,2026-12-10
+Khaled Fathy,+201112116996,khaled.fathy@yahoo.com,Tanta Traders,Damietta,Customs,2006.06,2026-11-21
+Nour Kamel,+201147605872,nour.kamel@gmail.com,Aswan Air Cargo,Suez,Road,287.47,2026-11-26
+Khaled Hassan,+201125622658,khaled.hassan@gmail.com,Nile Freight,Cairo,Customs,90.73,2026-11-29
+Sara Abdelaziz,+201572004591,sara.abdelaziz@gmail.com,Giza Movers,Aswan,Sea,257.48,2026-12-06
+Hoda Rashad,+201272994310,hoda.rashad@gmail.com,Mansoura Express,Alexandria,Customs,1170.68,2026-11-28
+Mahmoud Hassan,+201025600426,mahmoud.hassan@company.com.eg,Alex Trans,Damietta,Road,842.26,2026-12-08
+Khaled Sami,+201154736186,khaled.sami@gmail.com,Delta Logistics,Cairo,Customs,313.86,2026-11-13
+Ahmed Rashad,+201112383885,ahmed.rashad@company.com.eg,Alex Trans,Damietta,Air,32.1,2026-12-09
+Hoda Kamel,+201086401411,hoda.kamel@company.com.eg,Nile Freight,Giza,Road,407.02,2026-11-08
+Dina Abdelaziz,+201559317375,dina.abdelaziz@company.com.eg,Aswan Air Cargo,Suez,Sea,139.9,2026-11-01
+Sara El-Sayed,+201031040804,sara.elsayed@gmail.com,Red Sea Shipping,Alexandria,Air,2309.39,2026-11-30
+Youssef Kamel,+201132240729,youssef.kamel@gmail.com,Red Sea Shipping,Suez,Air,320.47,2026-11-04
+Ahmed Mostafa,+201041953486,ahmed.mostafa@gmail.com,Cairo Cargo,Tanta,Road,1005.29,2026-11-16
+Rana Mostafa,+201297109565,rana.mostafa@yahoo.com,Giza Movers,Alexandria,Customs,413.12,2026-12-05
+Mahmoud Abdelaziz,+201084296218,mahmoud.abdelaziz@company.com.eg,Tanta Traders,Tanta,Road,2106.65,2026-11-26
+Rana Abdelaziz,+201554029688,rana.abdelaziz@gmail.com,Giza Movers,Aswan,Air,1474.77,2026-12-02
+Mahmoud Rashad,+201080931526,mahmoud.rashad@yahoo.com,Alex Trans,Suez,Customs,1487.58,2026-12-10
+Ali Ibrahim,+201524300923,ali.ibrahim@gmail.com,Nile Freight,Port Said,Sea,1932.85,2026-12-01
+Ali Sami,+201529093103,ali.sami@company.com.eg,Giza Movers,Giza,Customs,566.62,2026-11-16
+Youssef Kamel,+201150997892,youssef.kamel@company.com.eg,Giza Movers,Suez,Air,895.14,2026-11-09
+Hoda Hassan,+201038225922,hoda.hassan@yahoo.com,Aswan Air Cargo,Aswan,Air,618.01,2026-11-30
+Dina Mostafa,+201022668094,dina.mostafa@gmail.com,Giza Movers,Alexandria,Sea,2273.33,2026-11-18
+Khaled Ibrahim,+201002167031,khaled.ibrahim@company.com.eg,Giza Movers,Port Said,Air,1065.03,2026-11-19
+Ahmed Mostafa,+201296668320,ahmed.mostafa@company.com.eg,Tanta Traders,Port Said,Customs,220.25,2026-12-09
+Sara Hassan,+201230826488,sara.hassan@company.com.eg,Delta Logistics,Aswan,Road,1042.06,2026-11-06
+Mohamed Kamel,+201054999468,mohamed.kamel@yahoo.com,Tanta Traders,Damietta,Sea,1273.76,2026-12-03
+Nour Abdelaziz,+201096464351,nour.abdelaziz@yahoo.com,Aswan Air Cargo,Port Said,Road,336.07,2026-11-10
+Khaled Sami,+201025556943,khaled.sami@company.com.eg,Suez Lines,Damietta,Air,462.36,2026-11-10
+Mahmoud Hassan,+201229327600,mahmoud.hassan@company.com.eg,Mansoura Express,Damietta,Sea,1150.17,2026-11-13
+Mahmoud Kamel,+201014073989,mahmoud.kamel@gmail.com,Nile Freight,Damietta,Customs,290.14,2026-11-06
+Youssef Abdelaziz,+201170897580,youssef.abdelaziz@gmail.com,Alex Trans,Damietta,Road,1708.56,2026-11-26
+Youssef Fouad,+201169180670,youssef.fouad@yahoo.com,Nile Freight,Giza,Sea,431.0,2026-11-08
+Nour Abdelaziz,+201532088960,nour.abdelaziz@company.com.eg,Suez Lines,Aswan,Customs,210.72,2026-12-08
+Youssef Rashad,+201519363754,youssef.rashad@yahoo.com,Giza Movers,Port Said,Sea,22.49,2026-11-09
+Youssef Fouad,+201096751009,youssef.fouad@yahoo.com,Alex Trans,Port Said,Air,116.17,2026-12-07
+Sara El-Sayed,+201217064961,sara.elsayed@yahoo.com,Giza Movers,Alexandria,Sea,848.77,2026-11-05
+Hoda Fathy,+201157581601,hoda.fathy@company.com.eg,Mansoura Express,Cairo,Air,346.07,2026-11-23
+Khaled Fathy,+201203942839,khaled.fathy@gmail.com,Cairo Cargo,Damietta,Customs,636.84,2026-11-17
+Nour Ibrahim,+201531753837,nour.ibrahim@yahoo.com,Red Sea Shipping,Aswan,Air,2005.24,2026-11-03
+Ali Sami,+201240513954,ali.sami@gmail.com,Red Sea Shipping,Aswan,Customs,472.53,2026-11-11
+Khaled El-Sayed,+201046352097,khaled.elsayed@gmail.com,Delta Logistics,Giza,Sea,,2026-11-22
+Mohamed Ibrahim,+201193453463,mohamed.ibrahim@company.com.eg,Tanta Traders,Alexandria,Sea,,2026-11-20
+Rana Sami,+201529056195,rana.sami@yahoo.com,Tanta Traders,Suez,Air,842.57,2026-11-18
+Hoda Ibrahim,+201073433196,hoda.ibrahim@company.com.eg,Cairo Cargo,Tanta,Road,1153.0,2026-12-02
+Mona Abdelaziz,+201537423291,mona.abdelaziz@yahoo.com,Mansoura Express,Tanta,Customs,926.83,2026-11-09
+Ali Rashad,+201560082963,ali.rashad@company.com.eg,Giza Movers,Tanta,Sea,2137.99,2026-12-10
+Hoda Sami,+201127328511,hoda.sami@company.com.eg,Cairo Cargo,Tanta,Air,503.5,2026-11-05
+Rana Rashad,+201000635175,rana.rashad@yahoo.com,Alex Trans,Suez,Sea,1956.81,2026-11-29
+Youssef Abdelaziz,+201284585211,youssef.abdelaziz@gmail.com,Tanta Traders,Damietta,Road,707.59,2026-11-02
+Ahmed Hassan,+201255443377,ahmed.hassan@company.com.eg,Suez Lines,Port Said,Road,427.07,2026-12-07
+Ali Mostafa,+201015878820,ali.mostafa@yahoo.com,Delta Logistics,Damietta,Sea,1839.45,2026-11-21
+Ahmed Sami,+201135552487,ahmed.sami@yahoo.com,Cairo Cargo,Aswan,Road,1560.68,2026-11-30
+Nour Abdelaziz,+201264664229,nour.abdelaziz@gmail.com,Delta Logistics,Damietta,Road,2117.0,2026-11-09
+Sara Rashad,+201506399521,sara.rashad@yahoo.com,Suez Lines,Damietta,Customs,,2026-11-05
+Youssef Abdelaziz,+201011954309,youssef.abdelaziz@gmail.com,Tanta Traders,Giza,Road,,2026-12-01
+Khaled Abdelaziz,+201169056833,khaled.abdelaziz@yahoo.com,Tanta Traders,Aswan,Air,2387.86,2026-12-08
+Mohamed Ibrahim,+201185644623,mohamed.ibrahim@yahoo.com,Tanta Traders,Tanta,Customs,1627.08,2026-11-05
+Mahmoud Abdelaziz,+201551287089,mahmoud.abdelaziz@company.com.eg,Delta Logistics,Aswan,Air,2197.81,2026-11-30
+Youssef Fouad,+201267938176,youssef.fouad@gmail.com,Red Sea Shipping,Cairo,Road,189.15,2026-11-28
+Mohamed Mostafa,+201152251118,mohamed.mostafa@yahoo.com,Red Sea Shipping,Aswan,Road,1939.29,2026-11-07
+Dina Mostafa,+201576345086,dina.mostafa@gmail.com,Red Sea Shipping,Alexandria,Air,1443.33,2026-11-21
+Mohamed Hassan,+201590497409,mohamed.hassan@company.com.eg,Giza Movers,Cairo,Customs,2394.04,2026-12-10
+Mona El-Sayed,+201529188613,mona.elsayed@company.com.eg,Cairo Cargo,Alexandria,Customs,1967.62,2026-12-01
+Khaled Ibrahim,+201538183130,khaled.ibrahim@company.com.eg,Giza Movers,Damietta,Sea,1808.35,2026-11-23
+Hoda Rashad,+201282279534,hoda.rashad@company.com.eg,Aswan Air Cargo,Aswan,Road,1557.32,2026-11-03
+Khaled Abdelaziz,+201096437770,khaled.abdelaziz@company.com.eg,Red Sea Shipping,Giza,Sea,1978.53,2026-11-25
+Mohamed Sami,+201257819065,mohamed.sami@company.com.eg,Cairo Cargo,Suez,Air,218.95,2026-11-23
+Mahmoud Fathy,+201123666915,mahmoud.fathy@gmail.com,Tanta Traders,Tanta,Sea,1852.99,2026-11-03
+Ali El-Sayed,+201139385418,ali.elsayed@yahoo.com,Nile Freight,Port Said,Sea,883.02,2026-11-30
+Hoda Abdelaziz,+201009263658,hoda.abdelaziz@gmail.com,Alex Trans,Damietta,Sea,302.17,2026-12-07
+Hoda Fouad,+201516041696,hoda.fouad@yahoo.com,Red Sea Shipping,Suez,Customs,2104.28,2026-11-11
+Khaled Ibrahim,+201230265370,khaled.ibrahim@company.com.eg,Aswan Air Cargo,Tanta,Road,652.49,2026-11-08
+Dina Abdelaziz,+201295651396,dina.abdelaziz@yahoo.com,Giza Movers,Giza,Road,1301.31,2026-11-16
+Mohamed Mostafa,+201540461714,mohamed.mostafa@company.com.eg,Red Sea Shipping,Aswan,Sea,1331.24,2026-11-26
+Ali Ibrahim,+201568432214,ali.ibrahim@company.com.eg,Mansoura Express,Damietta,Air,573.15,2026-11-12
+Sara El-Sayed,+201595419459,sara.elsayed@yahoo.com,Delta Logistics,Alexandria,Customs,1082.03,2026-11-02
+Ahmed Rashad,+201273760894,ahmed.rashad@gmail.com,Alex Trans,Port Said,Customs,1430.99,2026-11-10
+Ahmed Ibrahim,+201530094450,ahmed.ibrahim@gmail.com,Suez Lines,Cairo,Air,2220.34,2026-11-09
+Mahmoud Sami,+201256751247,mahmoud.sami@company.com.eg,Nile Freight,Suez,Customs,2174.56,2026-11-06
+Nour Sami,+201246565368,nour.sami@company.com.eg,Mansoura Express,Alexandria,Customs,1682.7,2026-11-23
+Rana Fathy,+201264442950,rana.fathy@company.com.eg,Cairo Cargo,Cairo,Road,663.12,2026-11-18
+Mahmoud Abdelaziz,+201181237978,mahmoud.abdelaziz@yahoo.com,Aswan Air Cargo,Suez,Customs,1291.28,2026-12-03
+Hoda Rashad,+201171920339,hoda.rashad@company.com.eg,Nile Freight,Suez,Sea,545.82,2026-11-16
+Hoda Ibrahim,+201214288810,hoda.ibrahim@gmail.com,Giza Movers,Port Said,Customs,380.04,2026-11-01
+Nour Rashad,+201521403079,nour.rashad@yahoo.com,Aswan Air Cargo,Tanta,Air,359.98,2026-12-03
+Khaled Fathy,+201119468228,khaled.fathy@yahoo.com,Giza Movers,Port Said,Sea,1286.12,2026-11-20
+Nour Kamel,+201051588201,nour.kamel@yahoo.com,Alex Trans,Tanta,Sea,,2026-12-08
+Khaled Rashad,+201195137199,khaled.rashad@yahoo.com,Cairo Cargo,Alexandria,Air,,2026-12-07
+Nour Fathy,+201034868916,nour.fathy@gmail.com,Cairo Cargo,Cairo,Customs,1715.72,2026-11-18
+Sara Hassan,+201196292020,sara.hassan@company.com.eg,Tanta Traders,Alexandria,Sea,1772.82,2026-11-12
+Ahmed Ibrahim,+201058977903,ahmed.ibrahim@yahoo.com,Mansoura Express,Aswan,Air,69.77,2026-11-07
+Nour Fathy,+201189608804,nour.fathy@gmail.com,Tanta Traders,Damietta,Customs,1413.97,2026-12-07
+Nour Abdelaziz,+201139684905,nour.abdelaziz@yahoo.com,Tanta Traders,Damietta,Customs,208.76,2026-11-10
+Youssef Abdelaziz,+201045819399,youssef.abdelaziz@gmail.com,Giza Movers,Aswan,Customs,1236.04,2026-11-30
+Nour Abdelaziz,+201552241193,nour.abdelaziz@company.com.eg,Nile Freight,Cairo,Air,,2026-12-04
+Nour Abdelaziz,+201530627604,nour.abdelaziz@company.com.eg,Aswan Air Cargo,Aswan,Sea,669.03,2026-12-04
+Mona Hassan,+201146682445,mona.hassan@yahoo.com,Red Sea Shipping,Cairo,Customs,1842.25,2026-11-19
+Mohamed Ibrahim,+201580744463,mohamed.ibrahim@company.com.eg,Mansoura Express,Aswan,Air,1280.6,2026-11-14
+Khaled Hassan,+201298224417,khaled.hassan@yahoo.com,Aswan Air Cargo,Port Said,Sea,582.17,2026-11-11
+Ahmed Fouad,+201147442056,ahmed.fouad@gmail.com,Aswan Air Cargo,Cairo,Sea,1104.15,2026-11-10
+Hoda Sami,+201141516457,hoda.sami@company.com.eg,Tanta Traders,Suez,Air,1364.76,2026-11-01
+Khaled Ibrahim,+201178504287,khaled.ibrahim@gmail.com,Giza Movers,Port Said,Customs,1957.92,2026-11-20
+Hoda Ibrahim,+201193008792,hoda.ibrahim@yahoo.com,Cairo Cargo,Alexandria,Customs,78.73,2026-11-25
+Khaled Fathy,+201073585652,khaled.fathy@company.com.eg,Aswan Air Cargo,Damietta,Air,2.62,2026-11-25
+Ahmed Kamel,+201205042748,ahmed.kamel@yahoo.com,Aswan Air Cargo,Tanta,Sea,184.6,2026-11-29
